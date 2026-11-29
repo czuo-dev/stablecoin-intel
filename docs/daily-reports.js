@@ -4,6 +4,750 @@
 
 const dailyReports = [
     {
+        "date": "2026-11-29",
+        "title": "稳定币行业日报",
+        "file": "reports/daily/daily_brief_2026-11-29.md",
+        "newsItems": [
+            {
+                "id": "2026-11-29-competitor-0",
+                "title": "PayPal’s PYUSD stablecoin goes live on Sei with sub-second settlement",
+                "source": "Crypto Briefing",
+                "date": "2026-11-29",
+                "url": "https://cryptobriefing.com/paypal-pyusd-stablecoin-launches-on-sei/",
+                "category": "competitor",
+                "summary": "PayPal的PYUSD稳定币在Sei上线，具有快速结算能力。",
+                "threatLevel": "high",
+                "impact": [
+                    "产品竞争",
+                    "客户争夺",
+                    "市场定价"
+                ],
+                "action": "关注PayPal稳定币的市场动态，调整策略。",
+                "tickers": [
+                    "PayPal"
+                ]
+            },
+            {
+                "id": "2026-11-29-industry-0",
+                "title": "Israeli bank lets customers buy Bitcoin but charges them 2% to get in and 2% to get out",
+                "source": "CryptoSlate",
+                "date": "2026-11-29",
+                "url": "https://cryptoslate.com/israeli-bank-lets-customers-buy-bitcoin-but-charges-them-2-to-get-in-and-2-to-get-out/",
+                "category": "industry",
+                "summary": "以色列银行允许客户购买比特币，但收取手续费。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注手续费对市场的影响",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-11-29-industry-1",
+                "title": "USD1 Slips Below $1 on Three Exchanges After WLFI Selloff",
+                "source": "Bitcoinfoundation.org",
+                "date": "2026-11-29",
+                "url": "https://bitcoinfoundation.org/news/companies/usd1-slips-below-1-on-three-exchanges-after-wlfi-selloff/",
+                "category": "industry",
+                "summary": "USD1 稳定币价格下跌，影响市场情绪。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注稳定币市场动态，调整策略。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-11-29-industry-2",
+                "title": "Trump family’s USD1 stablecoin slips below its dollar peg",
+                "source": "Crypto Briefing",
+                "date": "2026-11-29",
+                "url": "https://cryptobriefing.com/trump-usd1-stablecoin-depegs-dollar/",
+                "category": "industry",
+                "summary": "特朗普家族的稳定币跌破美元锚定。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注稳定币市场动态，评估潜在影响。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-11-29-industry-3",
+                "title": "Unknown wallet sends 200M USDT back to Tether Treasury",
+                "source": "Crypto Briefing",
+                "date": "2026-11-29",
+                "url": "https://cryptobriefing.com/unknown-wallet-200m-usdt-tether-treasury/",
+                "category": "industry",
+                "summary": "未知钱包向Tether Treasury发送200M USDT。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注稳定币市场动态。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付",
+                "tickers": [
+                    "Tether"
+                ]
+            },
+            {
+                "id": "2026-11-29-industry-4",
+                "title": "Binance moves 210.2 million USDT to an unlabeled Solana wallet",
+                "source": "Crypto Briefing",
+                "date": "2026-11-29",
+                "url": "https://cryptobriefing.com/binance-210-million-usdt-solana-transfer/",
+                "category": "industry",
+                "summary": "Binance 转移大量 USDT 到未标记的 Solana 钱包。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注稳定币市场动态，评估潜在影响。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付",
+                "tickers": [
+                    "Binance"
+                ]
+            },
+            {
+                "id": "2026-11-29-industry-5",
+                "title": "Aave V4 USDC deposits hit a record $107.4 million on Ethereum Core Hub",
+                "source": "Crypto Briefing",
+                "date": "2026-11-29",
+                "url": "https://cryptobriefing.com/aave-v4-usdc-deposits-record-core-hub/",
+                "category": "industry",
+                "summary": "Aave V4的USDC存款创新高，反映市场趋势。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势"
+                ],
+                "action": "关注稳定币市场动态，调整策略。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-11-29-industry-6",
+                "title": "Justin Sun accuses World Liberty Financial of investor fraud, calls for WLFI and USD1 delisting",
+                "source": "Crypto Briefing",
+                "date": "2026-11-29",
+                "url": "https://cryptobriefing.com/justin-sun-accuses-world-liberty-financial-fraud/",
+                "category": "industry",
+                "summary": "Justin Sun指控WLFI投资者欺诈，呼吁下架USD1。",
+                "threatLevel": "medium",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注相关监管动态，评估潜在影响",
+                "subcategory": "funding_mna",
+                "subcategoryName": "融资并购",
+                "tickers": [
+                    "World Liberty Financial"
+                ]
+            },
+            {
+                "id": "2026-11-29-industry-7",
+                "title": "Binance Blockchain Week panel weighs who sets the rules for new financial hubs",
+                "source": "Crypto Briefing",
+                "date": "2026-11-29",
+                "url": "https://cryptobriefing.com/binance-blockchain-week-new-financial-hubs/",
+                "category": "industry",
+                "summary": "讨论金融中心的规则制定与监管政策。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注监管动态以调整策略。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-11-29-industry-8",
+                "title": "XRP Ledger nears launch of native lending feature with final vote pending",
+                "source": "Crypto Briefing",
+                "date": "2026-11-29",
+                "url": "https://cryptobriefing.com/xrp-ledger-nears-launch-of-native-lending-feature-with-final-vote-pending/",
+                "category": "industry",
+                "summary": "XRP Ledger即将推出原生借贷功能。",
+                "threatLevel": "medium",
+                "impact": [
+                    "技术发展",
+                    "竞争格局"
+                ],
+                "action": "关注借贷功能对市场的潜在影响。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-11-29-industry-9",
+                "title": "Russia Crypto Exam Allows One Wrong Answer, Even for Qualified Investors",
+                "source": "Dcforecasts.com",
+                "date": "2026-11-29",
+                "url": "https://www.dcforecasts.com/bitcoin-news/russia-crypto-exam-one-wrong-answer/",
+                "category": "industry",
+                "summary": "俄罗斯的加密考试允许一个错误答案，影响合格投资者。",
+                "threatLevel": "medium",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注俄罗斯加密监管动态",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-11-29-industry-10",
+                "title": "Binance Blockchain Week kicks off with live Trading Master Tournament in Bangkok",
+                "source": "Crypto Briefing",
+                "date": "2026-11-29",
+                "url": "https://cryptobriefing.com/binance-trading-master-tournament-bangkok/",
+                "category": "industry",
+                "summary": "Binance区块链周活动在曼谷举行。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注市场动态，评估竞争影响。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-11-29-industry-11",
+                "title": "World Liberty Financial’s WLFI token plunges 59% in 24 hours",
+                "source": "Crypto Briefing",
+                "date": "2026-11-29",
+                "url": "https://cryptobriefing.com/world-liberty-financial-wlfi-token-plunges-59-percent/",
+                "category": "industry",
+                "summary": "WLFI代币在24小时内暴跌59%。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势"
+                ],
+                "action": "关注市场波动对稳定币的影响。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-11-29-industry-12",
+                "title": "CoinMarketCap’s Fear and Greed Index sinks to 10 as extreme fear drags on",
+                "source": "Crypto Briefing",
+                "date": "2026-11-29",
+                "url": "https://cryptobriefing.com/coinmarketcap-fear-greed-index-extreme-fear-10/",
+                "category": "industry",
+                "summary": "市场极度恐惧情绪影响加密行业发展",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势"
+                ],
+                "action": "关注市场情绪变化，调整策略",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-11-29-industry-13",
+                "title": "Binance Withdrawal Suspension Ends Four Weeks and $6.34 Billion Later",
+                "source": "Dcforecasts.com",
+                "date": "2026-11-29",
+                "url": "https://www.dcforecasts.com/binance-news/binance-withdrawal-suspension-ends-four-weeks/",
+                "category": "industry",
+                "summary": "Binance暂停提款四周后恢复，影响市场动态。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注市场动态变化，调整策略。",
+                "subcategory": "other",
+                "subcategoryName": "其他",
+                "tickers": [
+                    "Binance"
+                ]
+            },
+            {
+                "id": "2026-11-29-industry-14",
+                "title": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
+                "source": "Biztoc.com",
+                "date": "2026-11-29",
+                "url": "https://biztoc.com/x/ecfe8080ffba64aa",
+                "category": "industry",
+                "summary": "比特币复苏需USDT供应增长",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "投资机会"
+                ],
+                "action": "关注USDT供应变化对市场的影响",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-11-29-industry-15",
+                "title": "Binance receives in-principle approval, plans Asia hub in Bhutan",
+                "source": "Cointelegraph",
+                "date": "2026-11-29",
+                "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan",
+                "category": "industry",
+                "summary": "Binance计划在不丹建立亚洲中心，获得监管批准。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注不丹的加密监管动态",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-11-29-industry-16",
+                "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+                "source": "Biztoc.com",
+                "date": "2026-11-29",
+                "url": "https://biztoc.com/x/3f161e6e66017432",
+                "category": "industry",
+                "summary": "与特朗普相关的加密代币WLFI大幅下跌。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势"
+                ],
+                "action": "关注市场动态，评估影响",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-11-29-industry-17",
+                "title": "BlackRock leads $389M Bitcoin ETF exodus as November outflows hit a record",
+                "source": "Crypto Briefing",
+                "date": "2026-11-29",
+                "url": "https://cryptobriefing.com/blackrock-bitcoin-ethereum-etf-outflows-november/",
+                "category": "industry",
+                "summary": "BlackRock引领比特币ETF流出，创下新纪录。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注市场动态，评估影响",
+                "subcategory": "other",
+                "subcategoryName": "其他",
+                "tickers": [
+                    "BlackRock"
+                ]
+            },
+            {
+                "id": "2026-11-29-industry-18",
+                "title": "Over $407M in crypto positions liquidated in 24 hours as longs take the hit",
+                "source": "Crypto Briefing",
+                "date": "2026-11-29",
+                "url": "https://cryptobriefing.com/crypto-liquidations-407-million-coinglass/",
+                "category": "industry",
+                "summary": "加密市场在24小时内遭遇大规模清算。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注市场波动对稳定币的影响。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-11-29-industry-19",
+                "title": "Binance gets in-principle approval to set up Asia hub in Bhutan's Gelephu Mindfulness City",
+                "source": "Economictimes.com",
+                "date": "2026-11-29",
+                "url": "https://m.economictimes.com/markets/cryptocurrency/crypto-news/binance-gets-in-principle-approval-to-set-up-asia-hub-in-bhutans-gelephu-mindfulness-city/articleshow/136240584.cms",
+                "category": "industry",
+                "summary": "币安在不丹设立亚洲中心获批。",
+                "threatLevel": "medium",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注不丹的加密监管政策变化。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-11-29-industry-20",
+                "title": "Gelephu Mindfulness City’s New Central Bank Gives Binance a Conditional Nod",
+                "source": "Dcforecasts.com",
+                "date": "2026-11-29",
+                "url": "https://www.dcforecasts.com/binance-news/gelephu-mindfulness-city-binance-approval/",
+                "category": "industry",
+                "summary": "Gelephu新中央银行对Binance的条件性支持。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注监管政策变化对市场的影响。",
+                "subcategory": "other",
+                "subcategoryName": "其他",
+                "tickers": [
+                    "Binance"
+                ]
+            },
+            {
+                "id": "2026-11-29-industry-21",
+                "title": "Binance secures in-principle approval for regulated operations and Asia hub in Bhutan",
+                "source": "Crypto Briefing",
+                "date": "2026-11-29",
+                "url": "https://cryptobriefing.com/binance-in-principle-approval-bhutan-asia-hub/",
+                "category": "industry",
+                "summary": "币安获得不丹的监管批准，影响行业发展。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注不丹的监管政策变化",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-11-29-industry-22",
+                "title": "Euro Breakdown",
+                "source": "Americanthinker.com",
+                "date": "2026-11-29",
+                "url": "https://www.americanthinker.com/articles/2026/11/euro-breakdown/",
+                "category": "industry",
+                "summary": "新闻涉及加密货币监管动态。",
+                "threatLevel": "medium",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注监管政策变化对业务的影响。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-11-29-industry-23",
+                "title": "Is The Steel Curtain Beginning To Crack?",
+                "source": "Americanthinker.com",
+                "date": "2026-11-29",
+                "url": "https://www.americanthinker.com/articles/2026/11/is-the-steel-curtain-beginning-to-crack/",
+                "category": "industry",
+                "summary": "文章讨论了加密货币监管的动态。",
+                "threatLevel": "medium",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注监管政策变化对业务的影响",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-11-29-industry-24",
+                "title": "Bullish expands equity tokenization services to Aptos and Ethereum",
+                "source": "Crypto Briefing",
+                "date": "2026-11-29",
+                "url": "https://cryptobriefing.com/bullish-equity-tokenization-aptos-ethereum/",
+                "category": "industry",
+                "summary": "Bullish 扩展了其股权代币化服务。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注股权代币化技术的发展动态。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-11-29-industry-25",
+                "title": "FPIs can trade in physically settled non-agri commodity derivatives",
+                "source": "Economictimes.com",
+                "date": "2026-11-29",
+                "url": "https://m.economictimes.com/markets/stocks/news/fpis-can-trade-in-physically-settled-non-agri-commodity-derivatives/articleshow/136238156.cms",
+                "category": "industry",
+                "summary": "FPIs可以交易实物结算的非农业商品衍生品。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注商品衍生品市场变化",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-11-29-industry-26",
+                "title": "Top 10 Casinos en Ligne (2026) – Sites Fiables & Légaux",
+                "source": "Learningjquery.com",
+                "date": "2026-11-29",
+                "url": "https://learningjquery.com/2026/11/top-10-casinos-en-ligne-2026-sites-fiables-legaux",
+                "category": "industry",
+                "summary": "",
+                "threatLevel": "neutral",
+                "impact": [],
+                "action": "",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-11-29-industry-27",
+                "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+                "source": "The Block",
+                "date": "2026-11-29",
+                "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+                "category": "industry",
+                "summary": "WLFI 稳定币价格大幅波动，影响市场情绪。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注稳定币市场动态，评估潜在影响。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-11-29-industry-28",
+                "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+                "source": "Decrypt",
+                "date": "2026-11-29",
+                "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+                "category": "industry",
+                "summary": "日本央行探索稳定币与传统银行结合的可能性。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注日本稳定币监管动态。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-11-29-industry-29",
+                "title": "Issuing Won Stablecoins Won’t Make Foreign Customers Change Their Payment Currency - KoreaTechDesk",
+                "source": "Google News (stablecoin payment)",
+                "date": "2026-11-29",
+                "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYlFNWmFGYnN4WjUwT0dQVDMxVzFYa25XamZTRFhZeHVxTV80akQ0NlAzckV3b0ZMNUgycEIwVl81enJ4M0hsdWRkTElYR0IwX3EtNml5YTNVWFdOZWtHSDFnb2RvZ0hDSzMzNFRPbUczVXc4WVo0ektoaERnZzJmNFZOZw?oc=5",
+                "category": "industry",
+                "summary": "外币客户对韩元稳定币的支付态度分析。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注稳定币对支付市场的影响。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-11-29-industry-30",
+                "title": "BNB Chain Names Woori Bank in Planned Stablecoin Pilot - The Defiant",
+                "source": "Google News (stablecoin payment)",
+                "date": "2026-11-29",
+                "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWFLZXpfUFlsX1BBSWhjYzdrQ19GemtGWUdQUmFUQWw5UFliUldZOHA3ZTUwdmNpSldIUkJjcWpfYTI1V19mOWdxT1F1cFdpbEV3RnZRaWo0NWFnSW9lWEIxRkRhZmdkU19SU1NJcE5vMzRDbVV4MEdmTEtxUUVtYjU4WnVBZGY4RkNLRkxLaTViaG1WbkZIWjdqUl9aTHQ3X1ZoUGM4aw?oc=5",
+                "category": "industry",
+                "summary": "BNB Chain与Woori Bank合作进行稳定币试点。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "技术发展",
+                    "竞争格局"
+                ],
+                "action": "关注稳定币市场动态，评估潜在影响。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付",
+                "tickers": [
+                    "Woori Bank"
+                ]
+            },
+            {
+                "id": "2026-11-29-industry-31",
+                "title": "Norwegian Digital Asset Platform NBX Teams Up with Visa for Stablecoin linked Payments Card - Crowdf",
+                "source": "Google News (stablecoin payment)",
+                "date": "2026-11-29",
+                "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV3dqN0FFcXZVeVEtN180eVVSUEIxYUhQR1Z6emZ1QnBOalVjTkY1bTBCZ193VzBISDZ0TXZ0elIxdm5RSlFkQUhaODJIUGNFMEh6Zi1kb1FJcHc2OGpzMmJRMi1yTzVtQW1YcGg3SnFha3huc3BXVjgxQ0NHeE94RXphQ09kYjZEYWRTc3hvdzlxb3ZRRFdqZTFTaXBGQnNzaVZOTnhsdDVvTXdoWHNfTmFGNlhtc2EtLWlfd0NkY1FveW45bjNZcUltTWNjRWtCNXRxc19lNA?oc=5",
+                "category": "industry",
+                "summary": "NBX与Visa合作推出稳定币支付卡。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注稳定币支付市场动态",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付",
+                "tickers": [
+                    "Visa",
+                    "NBX"
+                ]
+            },
+            {
+                "id": "2026-11-29-industry-32",
+                "title": "Sui vs. Solana: Which Blockchain Is Winning the Race for Mainstream Crypto Payments? - Coinpaper",
+                "source": "Google News (stablecoin payment)",
+                "date": "2026-11-29",
+                "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUU3MnlGM2tvSGxNSVhaMHQ5dlBOUlljYlJZS3VEY29VRmJhbEJQNVl6TGRKM3BnVnJEeUF2czJZclhRbm9yek54MDVvOC1teEV3Zzd3MDQzMmxLNjdKRlpNa2RETXpmeGpOLWoyNi0tSUdndW53Q2Q5eUJNdEoxdnNKcEx6YWZrWC02T3JWaVB0YTlTb2RJUk4xUDFkbXhPb0lCM0tmTkJlMElEVEE?oc=5",
+                "category": "industry",
+                "summary": "Sui与Solana在加密支付领域的竞争分析。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注市场动态，调整策略。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-11-29-industry-33",
+                "title": "BNB Chain, Woori Bank and BPN reportedly plan cross-border stablecoin pilot - Crypto Briefing",
+                "source": "Google News (cross-border stablecoin)",
+                "date": "2026-11-29",
+                "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYWxvLXhRR3FJNkZxSlhLQkQ4RWp1Vk5hWW5jSU5mM2VIQ1N3a2NPblAtbGxXRlh1WlFxaGNfVTNlRk42Q1Bmbl8yM2xfbUY5QVhGcUtFSnA0ek5BbkVBNDBZTV9iT3dtOE5DUW5hVlJSZFFGVFFnRw?oc=5",
+                "category": "industry",
+                "summary": "BNB Chain与Woori Bank计划进行跨境稳定币试点。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "技术发展",
+                    "竞争格局"
+                ],
+                "action": "关注跨境稳定币的市场动态和技术进展。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照",
+                "tickers": [
+                    "BNB Chain",
+                    "Woori Bank",
+                    "BPN"
+                ]
+            },
+            {
+                "id": "2026-11-29-industry-34",
+                "title": "BNB Chain, Woori Bank and BPN to Launch Pilot for Cross-Border Stablecoin Payments - bloomingbit",
+                "source": "Google News (cross-border stablecoin)",
+                "date": "2026-11-29",
+                "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HU3FZY1BVZWkya0Z3bEZXWF9Lc1ZOOWVRMTdHazBvOEhDU0UwWFlNcXZkZDJVNEpsZFoxZTBVMDJEcUhNNXl6WUlxWmg5TUlrVXItVQ?oc=5",
+                "category": "industry",
+                "summary": "BNB Chain与Woori Bank联合推出跨境稳定币支付试点。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "技术发展",
+                    "竞争格局"
+                ],
+                "action": "关注稳定币支付的市场动态与技术进展。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付",
+                "tickers": [
+                    "BNB Chain",
+                    "Woori Bank",
+                    "BPN"
+                ]
+            }
+        ],
+        "stats": {
+            "totalThreats": 1,
+            "highThreats": 1,
+            "mediumThreats": 0,
+            "lowThreats": 0,
+            "competitorUpdates": 1,
+            "customerUpdates": 0,
+            "industryUpdates": 35
+        },
+        "dailySummary": {
+            "competitorThreat": "今日最大的竞争威胁来自PayPal，其PYUSD稳定币在Sei平台上线，具备亚秒级结算能力，这将显著提升其市场竞争力。PayPal的这一举措可能吸引大量用户，威胁到现有稳定币的市场份额。建议其他稳定币项目加快技术迭代，提升结算速度，同时加强用户体验和安全性，以应对PayPal带来的竞争压力。此外，可以考虑与DeFi平台合作，扩展应用场景，增强用户粘性。",
+            "industryTrend": "今日行业热点集中在USD1稳定币的价格下跌及其背后的市场情绪影响，特别是特朗普家族的稳定币跌破美元锚定，显示出市场对某些稳定币的信心不足。此外，Aave V4的USDC存款创新高，反映出用户对稳定币存款需求的增加。值得关注的是，Tether Treasury和Binance的USDT转移，可能暗示市场流动性变化及交易所间的资金流动。整体来看，稳定币托管和支付基础设施面临更严格的监管要求，需提高透明度和信任度，以适应市场对稳定性和安全性的愈发关注。"
+        },
+        "highlights": {
+            "competitors": [
+                {
+                    "id": "2026-11-29-competitor-0",
+                    "title": "PayPal’s PYUSD stablecoin goes live on Sei with sub-second settlement",
+                    "source": "Crypto Briefing",
+                    "date": "2026-11-29",
+                    "url": "https://cryptobriefing.com/paypal-pyusd-stablecoin-launches-on-sei/",
+                    "category": "competitor",
+                    "summary": "PayPal的PYUSD稳定币在Sei上线，具有快速结算能力。",
+                    "threatLevel": "high",
+                    "impact": [
+                        "产品竞争",
+                        "客户争夺",
+                        "市场定价"
+                    ],
+                    "action": "关注PayPal稳定币的市场动态，调整策略。",
+                    "tickers": [
+                        "PayPal"
+                    ]
+                }
+            ],
+            "clients": [],
+            "industry": [
+                {
+                    "id": "2026-11-29-industry-0",
+                    "title": "Israeli bank lets customers buy Bitcoin but charges them 2% to get in and 2% to get out",
+                    "source": "CryptoSlate",
+                    "date": "2026-11-29",
+                    "url": "https://cryptoslate.com/israeli-bank-lets-customers-buy-bitcoin-but-charges-them-2-to-get-in-and-2-to-get-out/",
+                    "category": "industry",
+                    "summary": "以色列银行允许客户购买比特币，但收取手续费。",
+                    "threatLevel": "medium",
+                    "impact": [
+                        "市场趋势",
+                        "竞争格局"
+                    ],
+                    "action": "关注手续费对市场的影响",
+                    "subcategory": "other",
+                    "subcategoryName": "其他"
+                },
+                {
+                    "id": "2026-11-29-industry-1",
+                    "title": "USD1 Slips Below $1 on Three Exchanges After WLFI Selloff",
+                    "source": "Bitcoinfoundation.org",
+                    "date": "2026-11-29",
+                    "url": "https://bitcoinfoundation.org/news/companies/usd1-slips-below-1-on-three-exchanges-after-wlfi-selloff/",
+                    "category": "industry",
+                    "summary": "USD1 稳定币价格下跌，影响市场情绪。",
+                    "threatLevel": "high",
+                    "impact": [
+                        "市场趋势",
+                        "竞争格局"
+                    ],
+                    "action": "关注稳定币市场动态，调整策略。",
+                    "subcategory": "other",
+                    "subcategoryName": "其他"
+                },
+                {
+                    "id": "2026-11-29-industry-2",
+                    "title": "Trump family’s USD1 stablecoin slips below its dollar peg",
+                    "source": "Crypto Briefing",
+                    "date": "2026-11-29",
+                    "url": "https://cryptobriefing.com/trump-usd1-stablecoin-depegs-dollar/",
+                    "category": "industry",
+                    "summary": "特朗普家族的稳定币跌破美元锚定。",
+                    "threatLevel": "medium",
+                    "impact": [
+                        "市场趋势",
+                        "竞争格局"
+                    ],
+                    "action": "关注稳定币市场动态，评估潜在影响。",
+                    "subcategory": "stablecoin_payments",
+                    "subcategoryName": "稳定币支付"
+                }
+            ]
+        }
+    },
+    {
         "date": "2026-11-28",
         "title": "稳定币行业日报",
         "file": "reports/daily/daily_brief_2026-11-28.md",
@@ -88389,514 +89133,6 @@ const dailyReports = [
                         "Payward",
                         "Kraken"
                     ]
-                }
-            ]
-        }
-    },
-    {
-        "date": "2026-08-31",
-        "title": "稳定币行业日报",
-        "file": "reports/daily/daily_brief_2026-08-31.md",
-        "newsItems": [
-            {
-                "id": "2026-08-31-competitor-0",
-                "title": "iTrustCapital vs Caleb and Brown",
-                "source": "Themattwalshblog.com",
-                "date": "2026-08-31",
-                "url": "https://themattwalshblog.com/itrustcapital-vs-caleb-and-brown/",
-                "category": "competitor",
-                "summary": "iTrustCapital与Caleb and Brown的竞争动态分析。",
-                "threatLevel": "medium",
-                "impact": [
-                    "产品竞争",
-                    "客户争夺",
-                    "市场定价"
-                ],
-                "action": "关注竞争对手动态，优化自身服务。",
-                "tickers": [
-                    "iTrustCapital",
-                    "Caleb and Brown"
-                ]
-            },
-            {
-                "id": "2026-08-31-competitor-1",
-                "title": "Nium Debuts USDC Funding for Client Payouts - PYMNTS.com",
-                "source": "Google News (stablecoin payment)",
-                "date": "2026-08-31",
-                "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTUk2RHFyVjlreFhwbFl0R1BQWWFfcy15WkFkZE51aDQtcUpHWlRkcFRQbE1ocFFpN0VJaXF0SlE4WHYtbEJNRUFfa1BWM2l4SjNjMGQ4QThPcW1HcENMbmFqWkhtZ3FBNjJKRWFibWdDdzRBOTh1TG9YYlQtdlhET2VjaS00Yl9sVy1zckRpYi0?oc=5",
-                "category": "competitor",
-                "summary": "Nium推出USDC资金用于客户支付，直接影响稳定币支付市场。",
-                "threatLevel": "medium",
-                "impact": [
-                    "产品竞争",
-                    "客户争夺",
-                    "市场定价"
-                ],
-                "action": "关注Nium的市场动向，优化自身支付产品。",
-                "tickers": [
-                    "Nium"
-                ]
-            },
-            {
-                "id": "2026-08-31-industry-0",
-                "title": "The Five-Pillar Regulatory Stack — What Institutions Should Build Now",
-                "source": "Forkast.news",
-                "date": "2026-08-31",
-                "url": "https://forkast.news/the-five-pillar-regulatory-stack-what-institutions-should-build-now/",
-                "category": "industry",
-                "summary": "文章讨论了机构应建立的监管框架。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注监管动态，调整合规策略。",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-1",
-                "title": "How do you treat aquarium plants for snails?",
-                "source": "Lifesciencesworld.com",
-                "date": "2026-08-31",
-                "url": "https://www.lifesciencesworld.com/how-do-you-treat-aquarium-plants-for-snails/",
-                "category": "industry",
-                "summary": "",
-                "threatLevel": "neutral",
-                "impact": [],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-2",
-                "title": "Stablecoins not a credible means of payment at scale, BIS chief says - Reuters",
-                "source": "Slashdot.org",
-                "date": "2026-08-31",
-                "url": "https://slashdot.org/firehose.pl?op=view&amp;id=185287978",
-                "category": "industry",
-                "summary": "BIS负责人表示稳定币在大规模支付中不可靠。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注稳定币的监管动态和市场接受度",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            },
-            {
-                "id": "2026-08-31-industry-3",
-                "title": "algorand-x402-client added to PyPI",
-                "source": "Pypi.org",
-                "date": "2026-08-31",
-                "url": "https://pypi.org/project/algorand-x402-client/",
-                "category": "industry",
-                "summary": "Algorand X402客户端被添加到PyPI，涉及区块链技术发展。",
-                "threatLevel": "medium",
-                "impact": [
-                    "技术发展"
-                ],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-4",
-                "title": "Trezor’s head of security warns of rising phishing and AI threats targeting crypto users",
-                "source": "Crypto Briefing",
-                "date": "2026-08-31",
-                "url": "https://cryptobriefing.com/trezor-security-head-phishing-ai-threats/",
-                "category": "industry",
-                "summary": "Trezor安全负责人警告加密用户面临钓鱼和AI威胁。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注安全技术发展，提升用户防护措施。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-08-31-industry-5",
-                "title": "President Trump Says the CFTC Is Working to Bring Hyperliquid to the United States. Does That Make I",
-                "source": "Biztoc.com",
-                "date": "2026-08-31",
-                "url": "https://biztoc.com/x/124becbc85ffb5a3",
-                "category": "industry",
-                "summary": "特朗普提到CFTC与Hyperliquid的合作动态。",
-                "threatLevel": "medium",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注CFTC的监管动向",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-6",
-                "title": "Binance’s CZ admits underestimating growth of real-world assets",
-                "source": "Crypto Briefing",
-                "date": "2026-08-31",
-                "url": "https://cryptobriefing.com/cz-underestimated-rwa-growth/",
-                "category": "industry",
-                "summary": "CZ承认低估了现实资产的增长潜力。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注市场对现实资产的监管动态",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-7",
-                "title": "Northern states record 185,502 rise in child malnutrition cases",
-                "source": "The Punch",
-                "date": "2026-08-31",
-                "url": "https://punchng.com/northern-states-record-185502-rise-in-child-malnutrition-cases/",
-                "category": "industry",
-                "summary": "",
-                "threatLevel": "neutral",
-                "impact": [],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-8",
-                "title": "The Collection Plate and the Ballot Box",
-                "source": "Americanthinker.com",
-                "date": "2026-08-31",
-                "url": "https://www.americanthinker.com/articles/2026/08/the-collection-plate-and-the-ballot-box/",
-                "category": "industry",
-                "summary": "讨论了加密货币的监管政策和影响。",
-                "threatLevel": "medium",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-9",
-                "title": "Meckler Adds Home-Run Robbery To His Growing Angels Resume",
-                "source": "Roundtable.io",
-                "date": "2026-08-31",
-                "url": "https://roundtable.io/sports/mlb/angels/news/meckler-adds-home-run-robbery-to-his-growing-angels-resume",
-                "category": "industry",
-                "summary": "",
-                "threatLevel": "neutral",
-                "impact": [],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-10",
-                "title": "Arisa Health names new chief financial officer - Talk Business & Politics",
-                "source": "talkbusiness.net",
-                "date": "2026-08-31",
-                "url": "https://talkbusiness.net/2026/08/arisa-health-names-new-chief-financial-officer/",
-                "category": "industry",
-                "summary": "",
-                "threatLevel": "neutral",
-                "impact": [],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-11",
-                "title": "24 Meets Money Heist In Apple TV's New 8-Part Crime Series",
-                "source": "Screen Rant",
-                "date": "2026-08-31",
-                "url": "https://screenrant.com/12-12-12-apple-tv-series-money-heist-24/",
-                "category": "industry",
-                "summary": "",
-                "threatLevel": "neutral",
-                "impact": [],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-12",
-                "title": "AEW All In 2026 live results: Updates, grades, awards, analysis for Kenny Omega vs. Will Ospreay",
-                "source": "Yahoo Entertainment",
-                "date": "2026-08-31",
-                "url": "https://sports.yahoo.com/wrestling/live/aew-all-in-2026-live-results-updates-grades-awards-analysis-for-kenny-omega-vs-will-ospreay-060000765.html",
-                "category": "industry",
-                "summary": "",
-                "threatLevel": "neutral",
-                "impact": [],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-13",
-                "title": "The West Bank’s Ultra-Apartheid and the Collusive International Silence",
-                "source": "Juancole.com",
-                "date": "2026-08-31",
-                "url": "https://www.juancole.com/2026/08/apartheid-collusive-international.html",
-                "category": "industry",
-                "summary": "",
-                "threatLevel": "neutral",
-                "impact": [],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-14",
-                "title": "John Corley: ‘Our first attempt to build product was a spectacular failure’",
-                "source": "The Irish Times",
-                "date": "2026-08-31",
-                "url": "https://www.irishtimes.com/business/2026/08/30/john-corley-our-first-attempt-to-build-product-was-a-spectacular-failure/",
-                "category": "industry",
-                "summary": "产品开发失败可能影响行业信心。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注产品开发动态，调整策略。",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-15",
-                "title": "The Arday Tragedy: A Story Of Institutional Failure, Not A Witch Hunt",
-                "source": "Biztoc.com",
-                "date": "2026-08-31",
-                "url": "https://biztoc.com/x/9dbe2cf128cfaf71",
-                "category": "industry",
-                "summary": "",
-                "threatLevel": "neutral",
-                "impact": [],
-                "action": "",
-                "subcategory": "custody_mpc_risk",
-                "subcategoryName": "托管与风险"
-            },
-            {
-                "id": "2026-08-31-industry-16",
-                "title": "getanyapi 0.31.0",
-                "source": "Pypi.org",
-                "date": "2026-08-31",
-                "url": "https://pypi.org/project/getanyapi/0.31.0/",
-                "category": "industry",
-                "summary": "",
-                "threatLevel": "neutral",
-                "impact": [],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-17",
-                "title": "getanyapi 0.32.1",
-                "source": "Pypi.org",
-                "date": "2026-08-31",
-                "url": "https://pypi.org/project/getanyapi/0.32.1/",
-                "category": "industry",
-                "summary": "",
-                "threatLevel": "neutral",
-                "impact": [],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-18",
-                "title": "EIP-8141: What Is an Ethereum Frame Transaction and How Native Account Abstraction Works",
-                "source": "C-sharpcorner.com",
-                "date": "2026-08-31",
-                "url": "https://www.c-sharpcorner.com/article/eip-8141-what-is-an-ethereum-frame-transaction-and-how-native-account-abstracti/",
-                "category": "industry",
-                "summary": "讨论以太坊框架交易及账户抽象技术的进展。",
-                "threatLevel": "medium",
-                "impact": [
-                    "技术发展"
-                ],
-                "action": "关注以太坊技术对支付业务的潜在影响",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-08-31-industry-19",
-                "title": "Crypto.com-linked Cronos network halts after Tectonic exploit estimated at $75 million",
-                "source": "The Block",
-                "date": "2026-08-31",
-                "url": "https://www.theblock.co/news/defi/2026-08-30-crypto-com-linked-cronos-network-halts-after-tectonic-exploit-estimated-at-75-million-413069",
-                "category": "industry",
-                "summary": "Crypto.com关联的Cronos网络因Tectonic漏洞停运。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注DeFi安全性提升的趋势。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照",
-                "tickers": [
-                    "Crypto.com",
-                    "Tectonic"
-                ]
-            },
-            {
-                "id": "2026-08-31-industry-20",
-                "title": "Chainalysis accuses ICE of unfairly steering $95 million blockchain contract to TRM Labs",
-                "source": "The Block",
-                "date": "2026-08-31",
-                "url": "https://www.theblock.co/news/business/2026-08-30-chainalysis-accuses-ice-of-unfairly-steering-95-million-blockchain-contract-to-trm-labs-413066",
-                "category": "industry",
-                "summary": "Chainalysis指控ICE不公正地将合同授予TRM Labs。",
-                "threatLevel": "medium",
-                "impact": [
-                    "竞争格局",
-                    "市场趋势"
-                ],
-                "action": "关注合同竞争对市场的影响",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照",
-                "tickers": [
-                    "Chainalysis",
-                    "ICE",
-                    "TRM Labs"
-                ]
-            },
-            {
-                "id": "2026-08-31-industry-21",
-                "title": "South Korea's Shinhan signs for Visa stablecoin platform - Finextra Research",
-                "source": "Google News (stablecoin payment)",
-                "date": "2026-08-31",
-                "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWpyUnpPVldOeGt6YjBaRkVGakd6b3BDTmRyejVZVGs5UHFKNV9CVFJsYllxbjlfRGItc1h1enBtaEkxSjFVRlN6TnF3UnhEOUhuMkFnV1pORUdsdGxaNWhaZ0dIZ2YyanZIcTdlWmRmcWgxQlJSc1dNbGl6cXBOTDJrWi1yYnNTUlJfaHI2X0t6dlY4SnV6dlBKdTJ4Z28?oc=5",
-                "category": "industry",
-                "summary": "韩国新韩银行签署Visa稳定币平台协议。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注稳定币市场动态，评估潜在影响。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照",
-                "tickers": [
-                    "Shinhan",
-                    "Visa"
-                ]
-            }
-        ],
-        "stats": {
-            "totalThreats": 2,
-            "highThreats": 0,
-            "mediumThreats": 2,
-            "lowThreats": 0,
-            "competitorUpdates": 2,
-            "customerUpdates": 0,
-            "industryUpdates": 22
-        },
-        "dailySummary": {
-            "competitorThreat": "今日最大的竞争威胁来自Nium，其推出USDC资金用于客户支付，可能直接影响稳定币支付市场的格局。同时，iTrustCapital与Caleb and Brown之间的竞争也在加剧，表明市场竞争正在加深。建议稳定币企业关注Nium的动态，探索与其合作或竞争的策略，同时加强自身支付解决方案的创新，以提升市场竞争力。",
-            "industryTrend": "今日行业热点主要集中在稳定币的支付可靠性以及监管框架的建立。国际清算银行（BIS）负责人指出，稳定币在大规模支付中并不可靠，这一观点可能会影响市场对稳定币作为支付手段的信心。同时，机构应建立五大监管支柱以应对不断变化的行业环境，反映出监管合规的重要性。此外，Binance的CZ承认低估现实资产的增长潜力，暗示稳定币与现实资产结合的趋势可能加速发展。这些信号表明，稳定币托管和支付基础设施需加强，以应对潜在的合规挑战和市场信任危机。"
-        },
-        "highlights": {
-            "competitors": [
-                {
-                    "id": "2026-08-31-competitor-0",
-                    "title": "iTrustCapital vs Caleb and Brown",
-                    "source": "Themattwalshblog.com",
-                    "date": "2026-08-31",
-                    "url": "https://themattwalshblog.com/itrustcapital-vs-caleb-and-brown/",
-                    "category": "competitor",
-                    "summary": "iTrustCapital与Caleb and Brown的竞争动态分析。",
-                    "threatLevel": "medium",
-                    "impact": [
-                        "产品竞争",
-                        "客户争夺",
-                        "市场定价"
-                    ],
-                    "action": "关注竞争对手动态，优化自身服务。",
-                    "tickers": [
-                        "iTrustCapital",
-                        "Caleb and Brown"
-                    ]
-                },
-                {
-                    "id": "2026-08-31-competitor-1",
-                    "title": "Nium Debuts USDC Funding for Client Payouts - PYMNTS.com",
-                    "source": "Google News (stablecoin payment)",
-                    "date": "2026-08-31",
-                    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTUk2RHFyVjlreFhwbFl0R1BQWWFfcy15WkFkZE51aDQtcUpHWlRkcFRQbE1ocFFpN0VJaXF0SlE4WHYtbEJNRUFfa1BWM2l4SjNjMGQ4QThPcW1HcENMbmFqWkhtZ3FBNjJKRWFibWdDdzRBOTh1TG9YYlQtdlhET2VjaS00Yl9sVy1zckRpYi0?oc=5",
-                    "category": "competitor",
-                    "summary": "Nium推出USDC资金用于客户支付，直接影响稳定币支付市场。",
-                    "threatLevel": "medium",
-                    "impact": [
-                        "产品竞争",
-                        "客户争夺",
-                        "市场定价"
-                    ],
-                    "action": "关注Nium的市场动向，优化自身支付产品。",
-                    "tickers": [
-                        "Nium"
-                    ]
-                }
-            ],
-            "clients": [],
-            "industry": [
-                {
-                    "id": "2026-08-31-industry-0",
-                    "title": "The Five-Pillar Regulatory Stack — What Institutions Should Build Now",
-                    "source": "Forkast.news",
-                    "date": "2026-08-31",
-                    "url": "https://forkast.news/the-five-pillar-regulatory-stack-what-institutions-should-build-now/",
-                    "category": "industry",
-                    "summary": "文章讨论了机构应建立的监管框架。",
-                    "threatLevel": "high",
-                    "impact": [
-                        "监管影响",
-                        "市场趋势"
-                    ],
-                    "action": "关注监管动态，调整合规策略。",
-                    "subcategory": "other",
-                    "subcategoryName": "其他"
-                },
-                {
-                    "id": "2026-08-31-industry-1",
-                    "title": "How do you treat aquarium plants for snails?",
-                    "source": "Lifesciencesworld.com",
-                    "date": "2026-08-31",
-                    "url": "https://www.lifesciencesworld.com/how-do-you-treat-aquarium-plants-for-snails/",
-                    "category": "industry",
-                    "summary": "",
-                    "threatLevel": "neutral",
-                    "impact": [],
-                    "action": "",
-                    "subcategory": "other",
-                    "subcategoryName": "其他"
-                },
-                {
-                    "id": "2026-08-31-industry-2",
-                    "title": "Stablecoins not a credible means of payment at scale, BIS chief says - Reuters",
-                    "source": "Slashdot.org",
-                    "date": "2026-08-31",
-                    "url": "https://slashdot.org/firehose.pl?op=view&amp;id=185287978",
-                    "category": "industry",
-                    "summary": "BIS负责人表示稳定币在大规模支付中不可靠。",
-                    "threatLevel": "high",
-                    "impact": [
-                        "监管影响",
-                        "市场趋势"
-                    ],
-                    "action": "关注稳定币的监管动态和市场接受度",
-                    "subcategory": "stablecoin_payments",
-                    "subcategoryName": "稳定币支付"
                 }
             ]
         }

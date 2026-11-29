@@ -1,0 +1,1881 @@
+{
+  "competitors": [
+    {
+      "id": "news_a27a9ca700cb",
+      "title": "PayPal’s PYUSD stablecoin goes live on Sei with sub-second settlement",
+      "content": "PayPal's PYUSD on Sei could boost blockchain credibility and transaction volume, but reliance on bridging infrastructure poses trust challenges.\nThe post PayPal’s PYUSD stablecoin goes live on Sei with sub-second settlement appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/paypal-pyusd-stablecoin-launches-on-sei/",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "author": "Kaye Quema",
+      "published_at": "2026-11-28T01:04:28Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Crypto Briefing"
+        },
+        "author": "Kaye Quema",
+        "title": "PayPal’s PYUSD stablecoin goes live on Sei with sub-second settlement",
+        "description": "PayPal's PYUSD on Sei could boost blockchain credibility and transaction volume, but reliance on bridging infrastructure poses trust challenges.\nThe post PayPal’s PYUSD stablecoin goes live on Sei with sub-second settlement appeared first on Crypto Briefing.",
+        "url": "https://cryptobriefing.com/paypal-pyusd-stablecoin-launches-on-sei/",
+        "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/27200421/library-paypal-s-pyusd-stablecoin-goes-live-on-sei-with-sub-seco-800x450.jpg",
+        "publishedAt": "2026-11-28T01:04:28Z",
+        "content": "A LayerZero-bridged version called PYUSD0 brings PayPal's digital dollar to a Layer 1 chain built for fast tradingPayPal’s dollar-backed stablecoin is now on Sei. PYUSD has launched there in a bridge… [+2476 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "competitors",
+      "business_category_cn": "竞争对手",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [
+        "PayPal"
+      ],
+      "importance_score": 8,
+      "ai_summary": "PayPal的PYUSD稳定币在Sei上线，具有快速结算能力。",
+      "business_relevance": 0.9,
+      "relevance_reason": "提到稳定币及支付",
+      "threat_level": "high",
+      "impact_areas": [
+        "产品竞争",
+        "客户争夺",
+        "市场定价"
+      ],
+      "suggested_action": "关注PayPal稳定币的市场动态，调整策略。",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": ""
+    }
+  ],
+  "clients": [],
+  "industry": [
+    {
+      "id": "news_8bd825d29708",
+      "title": "Israeli bank lets customers buy Bitcoin but charges them 2% to get in and 2% to get out",
+      "content": "The app blocks transfers to outside wallets and institutions and charges 2% on each buy or sell.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "url": "https://cryptoslate.com/israeli-bank-lets-customers-buy-bitcoin-but-charges-them-2-to-get-in-and-2-to-get-out/",
+      "source": "CryptoSlate",
+      "source_type": "news",
+      "author": "Liam Akiba Wright",
+      "published_at": "2026-11-28T00:50:45Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "CryptoSlate"
+        },
+        "author": "Liam Akiba Wright",
+        "title": "Israeli bank lets customers buy Bitcoin but charges them 2% to get in and 2% to get out",
+        "description": "The app blocks transfers to outside wallets and institutions and charges 2% on each buy or sell.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+        "url": "https://cryptoslate.com/israeli-bank-lets-customers-buy-bitcoin-but-charges-them-2-to-get-in-and-2-to-get-out/",
+        "urlToImage": "https://cryptoslate.com/wp-content/uploads/2026/11/01-discount-bitcoin-trading-counter-960x720.webp",
+        "publishedAt": "2026-11-28T00:50:45Z",
+        "content": "Israel Discount Bank opened Bitcoin and Ethereum trading in its retail banking app on Nov. 26, letting eligible customers buy, hold, and sell the two assets through their securities account.\r\nThe ser… [+3179 chars]",
+        "priority_weight": 1.5,
+        "search_keyword": "Fireblocks",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "以色列银行允许客户购买比特币，但收取手续费。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币交易",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注手续费对市场的影响",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_449759ed0ce2",
+      "title": "USD1 Slips Below $1 on Three Exchanges After WLFI Selloff",
+      "content": "The USD1 peg weakened after a WLFI selloff, with prices below $1 on Coinbase and below parity with USDT on Binance and OKX across three exchanges.\nThe post USD1 Slips Below $1 on Three Exchanges After WLFI Selloff appeared first on Bitcoin Foundation.",
+      "url": "https://bitcoinfoundation.org/news/companies/usd1-slips-below-1-on-three-exchanges-after-wlfi-selloff/",
+      "source": "Bitcoinfoundation.org",
+      "source_type": "news",
+      "author": "Eddie Muller",
+      "published_at": "2026-11-28T08:50:32Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Bitcoinfoundation.org"
+        },
+        "author": "Eddie Muller",
+        "title": "USD1 Slips Below $1 on Three Exchanges After WLFI Selloff",
+        "description": "The USD1 peg weakened after a WLFI selloff, with prices below $1 on Coinbase and below parity with USDT on Binance and OKX across three exchanges.\nThe post USD1 Slips Below $1 on Three Exchanges After WLFI Selloff appeared first on Bitcoin Foundation.",
+        "url": "https://bitcoinfoundation.org/news/companies/usd1-slips-below-1-on-three-exchanges-after-wlfi-selloff/",
+        "urlToImage": "https://bitcoinfoundation.org/wp-content/uploads/2026/11/usd1-slips-below-1-on-three-exchanges-after-wlfi-selloff.webp",
+        "publishedAt": "2026-11-28T08:50:32Z",
+        "content": "The USD1$0.9957 peg came under pressure on November 28 after a WLFI$0.0195 selloff, with World Liberty Financials stablecoin slipping to $0.9967 on Coinbase, according to The Defiant. The discount wa… [+9296 chars]",
+        "priority_weight": 1.5,
+        "search_keyword": "BitGo",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "USD1 稳定币价格下跌，影响市场情绪。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到稳定币价格波动",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注稳定币市场动态，调整策略。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_522f7b849490",
+      "title": "Trump family’s USD1 stablecoin slips below its dollar peg",
+      "content": "The stablecoin's de-pegging highlights vulnerabilities in crypto markets, potentially undermining trust in fiat-backed digital currencies.\nThe post Trump family’s USD1 stablecoin slips below its dollar peg appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/trump-usd1-stablecoin-depegs-dollar/",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "author": "Kaye Quema",
+      "published_at": "2026-11-28T07:28:18Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Crypto Briefing"
+        },
+        "author": "Kaye Quema",
+        "title": "Trump family’s USD1 stablecoin slips below its dollar peg",
+        "description": "The stablecoin's de-pegging highlights vulnerabilities in crypto markets, potentially undermining trust in fiat-backed digital currencies.\nThe post Trump family’s USD1 stablecoin slips below its dollar peg appeared first on Crypto Briefing.",
+        "url": "https://cryptobriefing.com/trump-usd1-stablecoin-depegs-dollar/",
+        "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28022811/library-trump-family-s-usd1-stablecoin-slips-below-its-dollar-pe-800x450.jpg",
+        "publishedAt": "2026-11-28T07:28:18Z",
+        "content": "World Liberty Financial's USD1 traded between $0.94 and $0.96 as the project's WLFI token fell by about 50% in a matter of hoursA stablecoin has one job: be worth a dollar. On November 28, 2026, Worl… [+3136 chars]",
+        "priority_weight": 1.5,
+        "search_keyword": "BitGo",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "特朗普家族的稳定币跌破美元锚定。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到稳定币价格波动",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注稳定币市场动态，评估潜在影响。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "id": "news_256e40f48bc0",
+      "title": "Unknown wallet sends 200M USDT back to Tether Treasury",
+      "content": "The unidentified USDT transfers highlight the opacity in stablecoin transactions, raising concerns about transparency and market stability.\nThe post Unknown wallet sends 200M USDT back to Tether Treasury appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/unknown-wallet-200m-usdt-tether-treasury/",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "author": "Kaye Quema",
+      "published_at": "2026-11-28T00:25:16Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Crypto Briefing"
+        },
+        "author": "Kaye Quema",
+        "title": "Unknown wallet sends 200M USDT back to Tether Treasury",
+        "description": "The unidentified USDT transfers highlight the opacity in stablecoin transactions, raising concerns about transparency and market stability.\nThe post Unknown wallet sends 200M USDT back to Tether Treasury appeared first on Crypto Briefing.",
+        "url": "https://cryptobriefing.com/unknown-wallet-200m-usdt-tether-treasury/",
+        "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/27192509/library-unknown-wallet-sends-200m-usdt-back-to-tether-treasury-800x450.jpg",
+        "publishedAt": "2026-11-28T00:25:16Z",
+        "content": "A roughly $199.8 million transfer on Tron is the latest in a series of large Tether treasury flows tracked this monthSomebody just handed Tether roughly 200 million USDT. We don’t know who.\r\nAccordin… [+3222 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [
+        "Tether"
+      ],
+      "importance_score": 7,
+      "ai_summary": "未知钱包向Tether Treasury发送200M USDT。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及稳定币USDT",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注稳定币市场动态。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "id": "news_f65f3ee5f423",
+      "title": "Binance moves 210.2 million USDT to an unlabeled Solana wallet",
+      "content": "Increased scrutiny on Binance's transactions highlights the growing importance of transparency and security in crypto asset management.\nThe post Binance moves 210.2 million USDT to an unlabeled Solana wallet appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/binance-210-million-usdt-solana-transfer/",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "author": "Kaye Quema",
+      "published_at": "2026-11-28T00:17:39Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Crypto Briefing"
+        },
+        "author": "Kaye Quema",
+        "title": "Binance moves 210.2 million USDT to an unlabeled Solana wallet",
+        "description": "Increased scrutiny on Binance's transactions highlights the growing importance of transparency and security in crypto asset management.\nThe post Binance moves 210.2 million USDT to an unlabeled Solana wallet appeared first on Crypto Briefing.",
+        "url": "https://cryptobriefing.com/binance-210-million-usdt-solana-transfer/",
+        "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/27191728/library-binance-moves-210-2-million-usdt-to-an-unlabeled-solana--800x450.jpg",
+        "publishedAt": "2026-11-28T00:17:39Z",
+        "content": "A nine-figure stablecoin transfer from Binance set off on-chain alerts, but unlabeled wallets usually signal routine business rather than troubleA wallet tied to Binance just sent 210.2 million USDT … [+3208 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Binance"
+      ],
+      "importance_score": 7,
+      "ai_summary": "Binance 转移大量 USDT 到未标记的 Solana 钱包。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及稳定币转移",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注稳定币市场动态，评估潜在影响。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "id": "news_6ebd654d819c",
+      "title": "Aave V4 USDC deposits hit a record $107.4 million on Ethereum Core Hub",
+      "content": "Aave V4's record USDC deposits highlight growing confidence in decentralized finance, potentially accelerating broader DeFi adoption and innovation.\nThe post Aave V4 USDC deposits hit a record $107.4 million on Ethereum Core Hub appeared first on Crypto Brief…",
+      "url": "https://cryptobriefing.com/aave-v4-usdc-deposits-record-core-hub/",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "author": "Estefano Gomez",
+      "published_at": "2026-11-28T02:04:19Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Crypto Briefing"
+        },
+        "author": "Estefano Gomez",
+        "title": "Aave V4 USDC deposits hit a record $107.4 million on Ethereum Core Hub",
+        "description": "Aave V4's record USDC deposits highlight growing confidence in decentralized finance, potentially accelerating broader DeFi adoption and innovation.\nThe post Aave V4 USDC deposits hit a record $107.4 million on Ethereum Core Hub appeared first on Crypto Brief…",
+        "url": "https://cryptobriefing.com/aave-v4-usdc-deposits-record-core-hub/",
+        "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/27210409/library-aave-v4-usdc-deposits-hit-a-record-107-4-million-on-ethe-800x450.jpg",
+        "publishedAt": "2026-11-28T02:04:19Z",
+        "content": "Stablecoin demand is helping the newest version of Aave grow, even as V3 still handles most of the protocol's activityUSDC deposits in Aave V4’s Core Hub on Ethereum reached a record $107.4 million o… [+1778 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "Aave V4的USDC存款创新高，反映市场趋势。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到稳定币USDC的存款",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势"
+      ],
+      "industry_action": "关注稳定币市场动态，调整策略。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "id": "news_450963ea55bc",
+      "title": "Justin Sun accuses World Liberty Financial of investor fraud, calls for WLFI and USD1 delisting",
+      "content": "The accusations and market reaction highlight the fragility of trust in DeFi projects, potentially prompting stricter regulatory scrutiny.\nThe post Justin Sun accuses World Liberty Financial of investor fraud, calls for WLFI and USD1 delisting appeared first …",
+      "url": "https://cryptobriefing.com/justin-sun-accuses-world-liberty-financial-fraud/",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "author": "John Chen",
+      "published_at": "2026-11-28T07:48:48Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Crypto Briefing"
+        },
+        "author": "John Chen",
+        "title": "Justin Sun accuses World Liberty Financial of investor fraud, calls for WLFI and USD1 delisting",
+        "description": "The accusations and market reaction highlight the fragility of trust in DeFi projects, potentially prompting stricter regulatory scrutiny.\nThe post Justin Sun accuses World Liberty Financial of investor fraud, calls for WLFI and USD1 delisting appeared first …",
+        "url": "https://cryptobriefing.com/justin-sun-accuses-world-liberty-financial-fraud/",
+        "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28024840/library-justin-sun-accuses-world-liberty-financial-of-investor-f-800x450.jpg",
+        "publishedAt": "2026-11-28T07:48:48Z",
+        "content": "The Tron founder alleges insider circular lending and unauthorized asset freezes as WLFI falls more than 50% in a dayJustin Sun has escalated his feud with World Liberty Financial. On November 28, 20… [+2749 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [
+        "World Liberty Financial"
+      ],
+      "importance_score": 6,
+      "ai_summary": "Justin Sun指控WLFI投资者欺诈，呼吁下架USD1。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及投资者欺诈",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注相关监管动态，评估潜在影响",
+      "industry_subcategory": "funding_mna",
+      "industry_subcategory_name": "融资并购"
+    },
+    {
+      "id": "news_480fd29b6967",
+      "title": "Binance Blockchain Week panel weighs who sets the rules for new financial hubs",
+      "content": "Emerging financial hubs leveraging blockchain could disrupt traditional power centers, fostering economic growth and inclusivity globally.\nThe post Binance Blockchain Week panel weighs who sets the rules for new financial hubs appeared first on Crypto Briefin…",
+      "url": "https://cryptobriefing.com/binance-blockchain-week-new-financial-hubs/",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "author": "John Chen",
+      "published_at": "2026-11-28T04:35:23Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Crypto Briefing"
+        },
+        "author": "John Chen",
+        "title": "Binance Blockchain Week panel weighs who sets the rules for new financial hubs",
+        "description": "Emerging financial hubs leveraging blockchain could disrupt traditional power centers, fostering economic growth and inclusivity globally.\nThe post Binance Blockchain Week panel weighs who sets the rules for new financial hubs appeared first on Crypto Briefin…",
+        "url": "https://cryptobriefing.com/binance-blockchain-week-new-financial-hubs/",
+        "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/27233515/library-binance-blockchain-week-panel-weighs-who-sets-the-rules-1-1-800x450.jpg",
+        "publishedAt": "2026-11-28T04:35:23Z",
+        "content": "Speakers from Kazakhstan, Bhutan and Ghana discussed how blockchain and digital assets could help emerging jurisdictions compete as financial centersThe world’s financial capitals have been the same … [+2923 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "讨论金融中心的规则制定与监管政策。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管动态以调整策略。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_aac1ddaa67d9",
+      "title": "XRP Ledger nears launch of native lending feature with final vote pending",
+      "content": "The XRP Ledger's native lending feature could boost utility and adoption, but market confidence hinges on concrete developments and validator approval.\nThe post XRP Ledger nears launch of native lending feature with final vote pending appeared first on Crypto…",
+      "url": "https://cryptobriefing.com/xrp-ledger-nears-launch-of-native-lending-feature-with-final-vote-pending/",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "author": "Estefano Gomez",
+      "published_at": "2026-11-28T03:25:04Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Crypto Briefing"
+        },
+        "author": "Estefano Gomez",
+        "title": "XRP Ledger nears launch of native lending feature with final vote pending",
+        "description": "The XRP Ledger's native lending feature could boost utility and adoption, but market confidence hinges on concrete developments and validator approval.\nThe post XRP Ledger nears launch of native lending feature with final vote pending appeared first on Crypto…",
+        "url": "https://cryptobriefing.com/xrp-ledger-nears-launch-of-native-lending-feature-with-final-vote-pending/",
+        "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/27222500/cb-image-GmpXCsXj-800x450.jpg",
+        "publishedAt": "2026-11-28T03:25:04Z",
+        "content": "The XRP Ledger is on the verge of launching its native lending feature, as reported by Clearpool Finance. The amendment for lending vaults could potentially go live on December 9, pending one more va… [+1989 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "XRP Ledger即将推出原生借贷功能。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到区块链技术发展",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "竞争格局"
+      ],
+      "industry_action": "关注借贷功能对市场的潜在影响。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_4e16a917a94a",
+      "title": "Russia Crypto Exam Allows One Wrong Answer, Even for Qualified Investors",
+      "content": "The Bank of Russia's new base standards require every crypto buyer, qualified or not, to pass a free 8-question test drawn from a 40-question bank, with 7 correct answers needed.",
+      "url": "https://www.dcforecasts.com/bitcoin-news/russia-crypto-exam-one-wrong-answer/",
+      "source": "Dcforecasts.com",
+      "source_type": "news",
+      "author": "Andrew",
+      "published_at": "2026-11-28T02:43:35Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Dcforecasts.com"
+        },
+        "author": "Andrew",
+        "title": "Russia Crypto Exam Allows One Wrong Answer, Even for Qualified Investors",
+        "description": "The Bank of Russia's new base standards require every crypto buyer, qualified or not, to pass a free 8-question test drawn from a 40-question bank, with 7 correct answers needed.",
+        "url": "https://www.dcforecasts.com/bitcoin-news/russia-crypto-exam-one-wrong-answer/",
+        "urlToImage": "https://www.dcforecasts.com/wp-content/uploads/2026/11/russia-crypto-exam-one-wrong-answer.webp",
+        "publishedAt": "2026-11-28T02:43:35Z",
+        "content": "Russia crypto buyers now have a hard gate in front of their first trade: an eight-question exam where only one wrong answer is allowed.\r\nOn Nov. 26, the Bank of Russia approved the first base standar… [+5932 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "俄罗斯的加密考试允许一个错误答案，影响合格投资者。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注俄罗斯加密监管动态",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_f6cd5f271434",
+      "title": "Binance Blockchain Week kicks off with live Trading Master Tournament in Bangkok",
+      "content": "The event highlights the growing intersection of digital finance and traditional markets, emphasizing both opportunities and risks in trading.\nThe post Binance Blockchain Week kicks off with live Trading Master Tournament in Bangkok appeared first on Crypto B…",
+      "url": "https://cryptobriefing.com/binance-trading-master-tournament-bangkok/",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "author": "John Chen",
+      "published_at": "2026-11-28T05:47:49Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Crypto Briefing"
+        },
+        "author": "John Chen",
+        "title": "Binance Blockchain Week kicks off with live Trading Master Tournament in Bangkok",
+        "description": "The event highlights the growing intersection of digital finance and traditional markets, emphasizing both opportunities and risks in trading.\nThe post Binance Blockchain Week kicks off with live Trading Master Tournament in Bangkok appeared first on Crypto B…",
+        "url": "https://cryptobriefing.com/binance-trading-master-tournament-bangkok/",
+        "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28004739/library-binance-blockchain-week-kicks-off-with-live-trading-mast-1-800x450.jpg",
+        "publishedAt": "2026-11-28T05:47:49Z",
+        "content": "Ten traders get identical futures accounts, 90 minutes, up to 150x leverage, and a $170,000 prize pool, all streamed live on Binance SquareBinance Blockchain Week Bangkok opens with a scoreboard. The… [+2408 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "Binance区块链周活动在曼谷举行。",
+      "business_relevance": 0.5,
+      "relevance_reason": "加密货币活动相关",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注市场动态，评估竞争影响。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_43120cf68b7d",
+      "title": "World Liberty Financial’s WLFI token plunges 59% in 24 hours",
+      "content": "The WLFI token's sharp decline highlights the volatility and financial instability in DeFi projects, raising concerns about investor confidence.\nThe post World Liberty Financial’s WLFI token plunges 59% in 24 hours appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/world-liberty-financial-wlfi-token-plunges-59-percent/",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "author": "Estefano Gomez",
+      "published_at": "2026-11-28T06:21:14Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Crypto Briefing"
+        },
+        "author": "Estefano Gomez",
+        "title": "World Liberty Financial’s WLFI token plunges 59% in 24 hours",
+        "description": "The WLFI token's sharp decline highlights the volatility and financial instability in DeFi projects, raising concerns about investor confidence.\nThe post World Liberty Financial’s WLFI token plunges 59% in 24 hours appeared first on Crypto Briefing.",
+        "url": "https://cryptobriefing.com/world-liberty-financial-wlfi-token-plunges-59-percent/",
+        "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28012106/library-world-liberty-financial-s-wlfi-token-plunges-59-in-24-ho-800x450.jpg",
+        "publishedAt": "2026-11-28T06:21:14Z",
+        "content": "The Trump-backed DeFi token hit lows near $0.017 before a partial rebound, as liquidations topped $10 million and a linked wallet sold ETH at a steep lossWLFI, the governance token for World Liberty … [+2071 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "WLFI代币在24小时内暴跌59%。",
+      "business_relevance": 0.5,
+      "relevance_reason": "一般加密货币新闻",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势"
+      ],
+      "industry_action": "关注市场波动对稳定币的影响。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_9b3ca92bc6e8",
+      "title": "CoinMarketCap’s Fear and Greed Index sinks to 10 as extreme fear drags on",
+      "content": "Prolonged extreme fear in the crypto market may deter new investments, heighten volatility, and challenge market recovery efforts.\nThe post CoinMarketCap’s Fear and Greed Index sinks to 10 as extreme fear drags on appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/coinmarketcap-fear-greed-index-extreme-fear-10/",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "author": "John Chen",
+      "published_at": "2026-11-28T06:58:58Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Crypto Briefing"
+        },
+        "author": "John Chen",
+        "title": "CoinMarketCap’s Fear and Greed Index sinks to 10 as extreme fear drags on",
+        "description": "Prolonged extreme fear in the crypto market may deter new investments, heighten volatility, and challenge market recovery efforts.\nThe post CoinMarketCap’s Fear and Greed Index sinks to 10 as extreme fear drags on appeared first on Crypto Briefing.",
+        "url": "https://cryptobriefing.com/coinmarketcap-fear-greed-index-extreme-fear-10/",
+        "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28015851/library-coinmarketcap-s-fear-and-greed-index-sinks-to-10-as-extr-800x450.jpg",
+        "publishedAt": "2026-11-28T06:58:58Z",
+        "content": "The crypto sentiment gauge has sat below 25 for roughly 16 straight days while Bitcoin slid toward $60,000CoinMarketCap’s Fear and Greed Index printed a score of 10 on November 28, 2026. That puts it… [+3366 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "市场极度恐惧情绪影响加密行业发展",
+      "business_relevance": 0.5,
+      "relevance_reason": "市场情绪影响行业",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势"
+      ],
+      "industry_action": "关注市场情绪变化，调整策略",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_e849e19ef0d5",
+      "title": "Binance Withdrawal Suspension Ends Four Weeks and $6.34 Billion Later",
+      "content": "Binance says its hack-related withdrawal suspension is fully lifted, after covering more than $6.34 billion with its own funds and expanding Proof of Reserves from 10 to 198 tokens.",
+      "url": "https://www.dcforecasts.com/binance-news/binance-withdrawal-suspension-ends-four-weeks/",
+      "source": "Dcforecasts.com",
+      "source_type": "news",
+      "author": "Andrew",
+      "published_at": "2026-11-28T04:45:53Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Dcforecasts.com"
+        },
+        "author": "Andrew",
+        "title": "Binance Withdrawal Suspension Ends Four Weeks and $6.34 Billion Later",
+        "description": "Binance says its hack-related withdrawal suspension is fully lifted, after covering more than $6.34 billion with its own funds and expanding Proof of Reserves from 10 to 198 tokens.",
+        "url": "https://www.dcforecasts.com/binance-news/binance-withdrawal-suspension-ends-four-weeks/",
+        "urlToImage": "https://www.dcforecasts.com/wp-content/uploads/2026/11/binance-withdrawal-suspension-ends-four-weeks.webp",
+        "publishedAt": "2026-11-28T04:45:53Z",
+        "content": "The Binance withdrawal suspension is officially over. In a notice dated Nov. 26, the exchange said its “withdrawal recovery work is completed” and that the freeze triggered by its October security in… [+5788 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDC",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Binance"
+      ],
+      "importance_score": 7,
+      "ai_summary": "Binance暂停提款四周后恢复，影响市场动态。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及交易所动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注市场动态变化，调整策略。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_b9b4cee5befa",
+      "title": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
+      "content": "In today's newsletter, CryptoQuant says bitcoin price recovery needs USDT supply growth; K33 assesses AI's growing threat to Bitcoin security; and more.",
+      "url": "https://biztoc.com/x/ecfe8080ffba64aa",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-11-28T04:16:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
+        "description": "In today's newsletter, CryptoQuant says bitcoin price recovery needs USDT supply growth; K33 assesses AI's growing threat to Bitcoin security; and more.",
+        "url": "https://biztoc.com/x/ecfe8080ffba64aa",
+        "urlToImage": "https://cdn.biztoc.com/ecfe8080ffba64aa_s.webp",
+        "publishedAt": "2026-11-28T04:16:00Z",
+        "content": "In today's newsletter, CryptoQuant says bitcoin price recovery needs USDT supply growth; K33 assesses AI's growing threat to Bitcoin security; and more.\r\nThis story appeared on theblock.co, 2026-11-2… [+10 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDT",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "比特币复苏需USDT供应增长",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到稳定币USDT",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "投资机会"
+      ],
+      "industry_action": "关注USDT供应变化对市场的影响",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "id": "news_7405e7c2c65a",
+      "title": "Binance receives in-principle approval, plans Asia hub in Bhutan",
+      "content": "The agreement is a milestone in Binance’s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025.",
+      "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan",
+      "source": "Cointelegraph",
+      "source_type": "news",
+      "author": "Cointelegraph by Michael Millard",
+      "published_at": "2026-11-28T07:43:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Michael Millard",
+        "title": "Binance receives in-principle approval, plans Asia hub in Bhutan",
+        "description": "The agreement is a milestone in Binance’s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025.",
+        "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8GHPP2BJM5QSYM4XB8W5TP3/hi-gate-bhutan2-1280x853.webp",
+        "publishedAt": "2026-11-28T07:43:00Z",
+        "content": "Binance has received in-principle approval from the Gelephu Central Bank (GCB) to establish regulated digital-asset operations in Bhutans Gelephu Mindfulness City (GMC).\r\nBinance signed an agreement … [+2127 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "high"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "Binance计划在不丹建立亚洲中心，获得监管批准。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注不丹的加密监管动态",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_9dae08a158b4",
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "content": "Vercel Security Checkpoint\ncle1::1795858466-tWiqSm05kQTDU3fDPhOj27wFdvTem8En-834415776b7f",
+      "url": "https://biztoc.com/x/3f161e6e66017432",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-11-28T09:34:49Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+        "description": "Vercel Security Checkpoint\ncle1::1795858466-tWiqSm05kQTDU3fDPhOj27wFdvTem8En-834415776b7f",
+        "url": "https://biztoc.com/x/3f161e6e66017432",
+        "urlToImage": "https://cdn.biztoc.com/3f161e6e66017432_s.webp",
+        "publishedAt": "2026-11-28T09:34:49Z",
+        "content": "Vercel Security Checkpointcle1::1795858466-tWiqSm05kQTDU3fDPhOj27wFdvTem8En-834415776b7f\r\nThis story appeared on coindesk.com, 2026-11-28 09:32:51.",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "与特朗普相关的加密代币WLFI大幅下跌。",
+      "business_relevance": 0.5,
+      "relevance_reason": "加密货币价格波动",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势"
+      ],
+      "industry_action": "关注市场动态，评估影响",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_7f931024b74b",
+      "title": "BlackRock leads $389M Bitcoin ETF exodus as November outflows hit a record",
+      "content": "Record ETF outflows in November highlight increased investor caution, potentially adding pressure and volatility to crypto markets.\nThe post BlackRock leads $389M Bitcoin ETF exodus as November outflows hit a record appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/blackrock-bitcoin-ethereum-etf-outflows-november/",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "author": "Vivian Nguyen",
+      "published_at": "2026-11-28T05:27:38Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Crypto Briefing"
+        },
+        "author": "Vivian Nguyen",
+        "title": "BlackRock leads $389M Bitcoin ETF exodus as November outflows hit a record",
+        "description": "Record ETF outflows in November highlight increased investor caution, potentially adding pressure and volatility to crypto markets.\nThe post BlackRock leads $389M Bitcoin ETF exodus as November outflows hit a record appeared first on Crypto Briefing.",
+        "url": "https://cryptobriefing.com/blackrock-bitcoin-ethereum-etf-outflows-november/",
+        "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28002728/library-blackrock-leads-389m-bitcoin-etf-exodus-as-november-outf-800x450.png",
+        "publishedAt": "2026-11-28T05:27:38Z",
+        "content": "US spot Bitcoin and Ethereum ETFs shed $389 million and $69.27 million on November 27, with BlackRock's IBIT accounting for most of the Bitcoin redemptionsUS spot Bitcoin ETFs had $389 million in net… [+2305 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "BlackRock"
+      ],
+      "importance_score": 6,
+      "ai_summary": "BlackRock引领比特币ETF流出，创下新纪录。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及比特币ETF流出",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注市场动态，评估影响",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_2f3005e60137",
+      "title": "Over $407M in crypto positions liquidated in 24 hours as longs take the hit",
+      "content": "The rapid unwinding of leveraged positions highlights market volatility and the risks of speculative trading, potentially deterring future investments.\nThe post Over $407M in crypto positions liquidated in 24 hours as longs take the hit appeared first on Cryp…",
+      "url": "https://cryptobriefing.com/crypto-liquidations-407-million-coinglass/",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "author": "John Chen",
+      "published_at": "2026-11-28T06:05:03Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Crypto Briefing"
+        },
+        "author": "John Chen",
+        "title": "Over $407M in crypto positions liquidated in 24 hours as longs take the hit",
+        "description": "The rapid unwinding of leveraged positions highlights market volatility and the risks of speculative trading, potentially deterring future investments.\nThe post Over $407M in crypto positions liquidated in 24 hours as longs take the hit appeared first on Cryp…",
+        "url": "https://cryptobriefing.com/crypto-liquidations-407-million-coinglass/",
+        "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28010453/library-over-407m-in-crypto-positions-liquidated-in-24-hours-as--800x450.jpg",
+        "publishedAt": "2026-11-28T06:05:03Z",
+        "content": "CoinGlass data shows long positions accounted for $314 million of the wipeout, capping a rough stretch for leveraged tradersLeveraged crypto traders had another bad day. According to CoinGlass, over … [+2537 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "加密市场在24小时内遭遇大规模清算。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及加密货币市场动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注市场波动对稳定币的影响。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_04c25dfd66ae",
+      "title": "Binance gets in-principle approval to set up Asia hub in Bhutan's Gelephu Mindfulness City",
+      "content": "Binance has received in-principle approval to establish regulated digital-asset operations in Bhutan’s Gelephu Mindfulness City. The partnership aims to create jobs, develop local talent and strengthen digital-asset capabilities, positioning Bhutan as an Asia…",
+      "url": "https://m.economictimes.com/markets/cryptocurrency/crypto-news/binance-gets-in-principle-approval-to-set-up-asia-hub-in-bhutans-gelephu-mindfulness-city/articleshow/136240584.cms",
+      "source": "Economictimes.com",
+      "source_type": "news",
+      "author": "Kshitij Anand",
+      "published_at": "2026-11-28T06:34:46Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Economictimes.com"
+        },
+        "author": "Kshitij Anand",
+        "title": "Binance gets in-principle approval to set up Asia hub in Bhutan's Gelephu Mindfulness City",
+        "description": "Binance has received in-principle approval to establish regulated digital-asset operations in Bhutan’s Gelephu Mindfulness City. The partnership aims to create jobs, develop local talent and strengthen digital-asset capabilities, positioning Bhutan as an Asia…",
+        "url": "https://m.economictimes.com/markets/cryptocurrency/crypto-news/binance-gets-in-principle-approval-to-set-up-asia-hub-in-bhutans-gelephu-mindfulness-city/articleshow/136240584.cms",
+        "urlToImage": "https://img.etimg.com/thumb/msid-136240612,resizemode-4,width-1200,height-900,imgsize-297862,overlay-etmarkets/articleshow.jpg",
+        "publishedAt": "2026-11-28T06:34:46Z",
+        "content": "Binance will establish a substantive operational presence in Bhutan, with plans to create jobs, develop local talent and build digital-asset capabilities. The approval is subject to the exchange fulf… [+4057 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto regulation",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "币安在不丹设立亚洲中心获批。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注不丹的加密监管政策变化。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_e6ab346d274b",
+      "title": "Gelephu Mindfulness City’s New Central Bank Gives Binance a Conditional Nod",
+      "content": "Binance won in-principle approval from the Gelephu Central Bank, created by Royal Decree on Nov. 1, to build an Asia hub in Bhutan. A full licence still requires local capital, offices and staff.",
+      "url": "https://www.dcforecasts.com/binance-news/gelephu-mindfulness-city-binance-approval/",
+      "source": "Dcforecasts.com",
+      "source_type": "news",
+      "author": "Andrew",
+      "published_at": "2026-11-28T08:39:08Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Dcforecasts.com"
+        },
+        "author": "Andrew",
+        "title": "Gelephu Mindfulness City’s New Central Bank Gives Binance a Conditional Nod",
+        "description": "Binance won in-principle approval from the Gelephu Central Bank, created by Royal Decree on Nov. 1, to build an Asia hub in Bhutan. A full licence still requires local capital, offices and staff.",
+        "url": "https://www.dcforecasts.com/binance-news/gelephu-mindfulness-city-binance-approval/",
+        "urlToImage": "https://www.dcforecasts.com/wp-content/uploads/2026/11/gelephu-mindfulness-city-binance-approval.webp",
+        "publishedAt": "2026-11-28T08:39:08Z",
+        "content": "Gelephu Mindfulness City has given Binance a conditional green light, and the regulator behind it was handed central bank powers only four weeks ago.\r\nBinance announced on Nov. 28 that it had receive… [+6028 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto regulation",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Binance"
+      ],
+      "importance_score": 7,
+      "ai_summary": "Gelephu新中央银行对Binance的条件性支持。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管政策变化对市场的影响。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_47842e4a3774",
+      "title": "Binance secures in-principle approval for regulated operations and Asia hub in Bhutan",
+      "content": "Binance's approval in Bhutan could catalyze the region's digital asset market, influencing regulatory frameworks and attracting global exchanges.\nThe post Binance secures in-principle approval for regulated operations and Asia hub in Bhutan appeared first on …",
+      "url": "https://cryptobriefing.com/binance-in-principle-approval-bhutan-asia-hub/",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "author": "John Chen",
+      "published_at": "2026-11-28T05:03:19Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Crypto Briefing"
+        },
+        "author": "John Chen",
+        "title": "Binance secures in-principle approval for regulated operations and Asia hub in Bhutan",
+        "description": "Binance's approval in Bhutan could catalyze the region's digital asset market, influencing regulatory frameworks and attracting global exchanges.\nThe post Binance secures in-principle approval for regulated operations and Asia hub in Bhutan appeared first on …",
+        "url": "https://cryptobriefing.com/binance-in-principle-approval-bhutan-asia-hub/",
+        "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28000312/library-binance-secures-in-principle-approval-for-regulated-oper-800x450.jpg",
+        "publishedAt": "2026-11-28T05:03:19Z",
+        "content": "The Gelephu Central Bank's green light gives the exchange a regulated foothold in Gelephu Mindfulness City, weeks after the regulator itself was upgraded by royal decreeBinance has received in-princi… [+3500 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto license",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "币安获得不丹的监管批准，影响行业发展。",
+      "business_relevance": 0.7,
+      "relevance_reason": "加密货币监管动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注不丹的监管政策变化",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_01eac5413b07",
+      "title": "Euro Breakdown",
+      "content": "Photo Credit:\n \n ChatGPTBy Kenneth R. TimmermanThe EU and the Democrats -- always entertaining despite themselves.",
+      "url": "https://www.americanthinker.com/articles/2026/11/euro-breakdown/",
+      "source": "Americanthinker.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-11-28T05:00:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Americanthinker.com"
+        },
+        "author": null,
+        "title": "Euro Breakdown",
+        "description": "Photo Credit:\n \n ChatGPTBy Kenneth R. TimmermanThe EU and the Democrats -- always entertaining despite themselves.",
+        "url": "https://www.americanthinker.com/articles/2026/11/euro-breakdown/",
+        "urlToImage": "https://images.americanthinker.com/xn/xnh82boxxahahmflpvhp_1200.jpg",
+        "publishedAt": "2026-11-28T05:00:00Z",
+        "content": "Sometimes the news makes me smile. \r\nNot often, mind. But there are some subjects, some events, that are just too choice. And this week, it happened twice. \r\nThe first was the Euros. \r\nTheir budget s… [+4998 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "funding",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "新闻涉及加密货币监管动态。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管政策变化对业务的影响。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_420f7168bd9c",
+      "title": "Is The Steel Curtain Beginning To Crack?",
+      "content": "Photo Credit:\n \n AI for American ThinkerBy Will O'TooleThe Aaron Rodgers kerfuffle raises a bigger question about the Pittsburgh Steelers: Is the franchise abandoning the formula that made it great?",
+      "url": "https://www.americanthinker.com/articles/2026/11/is-the-steel-curtain-beginning-to-crack/",
+      "source": "Americanthinker.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-11-28T05:00:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Americanthinker.com"
+        },
+        "author": null,
+        "title": "Is The Steel Curtain Beginning To Crack?",
+        "description": "Photo Credit:\n \n AI for American ThinkerBy Will O'TooleThe Aaron Rodgers kerfuffle raises a bigger question about the Pittsburgh Steelers: Is the franchise abandoning the formula that made it great?",
+        "url": "https://www.americanthinker.com/articles/2026/11/is-the-steel-curtain-beginning-to-crack/",
+        "urlToImage": "https://images.americanthinker.com/rb/rbuimbcyfgtikgkavlnh_1200.jpg",
+        "publishedAt": "2026-11-28T05:00:00Z",
+        "content": "Aaron Rodgers’ tell-all, National Enquirer-like, come-clean interview on The Pat McAfee Show sent seismic tremors of 9.0-plus on the NFL Richter scale this past week, disseminating information about … [+6445 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "raises",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "文章讨论了加密货币监管的动态。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管政策变化对业务的影响",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_25b5a1754f07",
+      "title": "Bullish expands equity tokenization services to Aptos and Ethereum",
+      "content": "Bullish's expansion into multi-chain equity tokenization could revolutionize trading efficiency and flexibility, impacting traditional finance dynamics.\nThe post Bullish expands equity tokenization services to Aptos and Ethereum appeared first on Crypto Brief…",
+      "url": "https://cryptobriefing.com/bullish-equity-tokenization-aptos-ethereum/",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "author": "Vivian Nguyen",
+      "published_at": "2026-11-28T02:05:42Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Crypto Briefing"
+        },
+        "author": "Vivian Nguyen",
+        "title": "Bullish expands equity tokenization services to Aptos and Ethereum",
+        "description": "Bullish's expansion into multi-chain equity tokenization could revolutionize trading efficiency and flexibility, impacting traditional finance dynamics.\nThe post Bullish expands equity tokenization services to Aptos and Ethereum appeared first on Crypto Brief…",
+        "url": "https://cryptobriefing.com/bullish-equity-tokenization-aptos-ethereum/",
+        "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/27210535/library-bullish-expands-equity-tokenization-services-to-aptos-an-800x450.jpg",
+        "publishedAt": "2026-11-28T02:05:42Z",
+        "content": "The NYSE-listed digital asset platform names Solana, Aptos and Ethereum as its first networks for issuer-sponsored tokenized sharesBullish wants public companies to put their shares on a blockchain. … [+3651 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "acquisition",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "Bullish 扩展了其股权代币化服务。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到区块链基础设施",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "技术发展"
+      ],
+      "industry_action": "关注股权代币化技术的发展动态。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_3d76ec28785c",
+      "title": "FPIs can trade in physically settled non-agri commodity derivatives",
+      "content": "The Securities and Exchange Board of India has made significant adjustments to its regulations, allowing foreign portfolio investors to conduct trades in physically settled non-agricultural commodity derivatives for the first time. Previously, such investors …",
+      "url": "https://m.economictimes.com/markets/stocks/news/fpis-can-trade-in-physically-settled-non-agri-commodity-derivatives/articleshow/136238156.cms",
+      "source": "Economictimes.com",
+      "source_type": "news",
+      "author": "ET Bureau",
+      "published_at": "2026-11-28T04:17:11Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Economictimes.com"
+        },
+        "author": "ET Bureau",
+        "title": "FPIs can trade in physically settled non-agri commodity derivatives",
+        "description": "The Securities and Exchange Board of India has made significant adjustments to its regulations, allowing foreign portfolio investors to conduct trades in physically settled non-agricultural commodity derivatives for the first time. Previously, such investors …",
+        "url": "https://m.economictimes.com/markets/stocks/news/fpis-can-trade-in-physically-settled-non-agri-commodity-derivatives/articleshow/136238156.cms",
+        "urlToImage": "https://img.etimg.com/thumb/msid-136238266,resizemode-4,width-1200,height-900,imgsize-218910,overlay-etmarkets/articleshow.jpg",
+        "publishedAt": "2026-11-28T04:17:11Z",
+        "content": "(What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets. Also, ETMarkets.com is now on Telegram. For fastest new… [+330 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "institutional",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "FPIs可以交易实物结算的非农业商品衍生品。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到商品衍生品交易",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注商品衍生品市场变化",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_5ea3acf6d836",
+      "title": "Top 10 Casinos en Ligne (2026) – Sites Fiables & Légaux",
+      "content": "Top 10 Casinos en Ligne (2026) – Sites Fiables & Légaux ?? JOUER ?????????? Critères de sélection des casinos fiables Licence et conformité Qualité des jeux Comparatif des Bonus de Bienvenue 2026 Critères d’évaluation Méthodes de Paiement Sécurisées Portefeui…",
+      "url": "https://learningjquery.com/2026/11/top-10-casinos-en-ligne-2026-sites-fiables-legaux",
+      "source": "Learningjquery.com",
+      "source_type": "news",
+      "author": "JÃ¶rn Zaefferer",
+      "published_at": "2026-11-28T00:35:13Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Learningjquery.com"
+        },
+        "author": "JÃ¶rn Zaefferer",
+        "title": "Top 10 Casinos en Ligne (2026) – Sites Fiables & Légaux",
+        "description": "Top 10 Casinos en Ligne (2026) – Sites Fiables & Légaux ?? JOUER ?????????? Critères de sélection des casinos fiables Licence et conformité Qualité des jeux Comparatif des Bonus de Bienvenue 2026 Critères d’évaluation Méthodes de Paiement Sécurisées Portefeui…",
+        "url": "https://learningjquery.com/2026/11/top-10-casinos-en-ligne-2026-sites-fiables-legaux",
+        "urlToImage": null,
+        "publishedAt": "2026-11-28T00:35:13Z",
+        "content": "Le meilleur casino en ligne pour les joueurs français en 2026 est Casino Étoile. Il possède une licence délivrée par lAutorité Nationale des Jeux, une offre de bienvenue de 200?% jusquà 1?000?, et pl… [+10761 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "wallet",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+      "description": "Hours after World Liberty defended the loan, massive sales on Binance pushed WLFI to record lows, and its USD1 stablecoin briefly depegged.",
+      "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+      "source": "The Block",
+      "source_category": "media",
+      "published_at": "2026-11-28T20:33:47",
+      "data_type": "rss",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "WLFI 稳定币价格大幅波动，影响市场情绪。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到稳定币价格波动",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注稳定币市场动态，评估潜在影响。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+      "description": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
+      "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+      "source": "Decrypt",
+      "source_category": "media",
+      "published_at": "2026-11-28T17:01:02",
+      "data_type": "rss",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "日本央行探索稳定币与传统银行结合的可能性。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及稳定币与支付",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势",
+        "技术发展"
+      ],
+      "industry_action": "关注日本稳定币监管动态。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "title": "Issuing Won Stablecoins Won’t Make Foreign Customers Change Their Payment Currency - KoreaTechDesk",
+      "description": "Issuing Won Stablecoins Won’t Make Foreign Customers Change Their Payment Currency&nbsp;&nbsp;KoreaTechDesk",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYlFNWmFGYnN4WjUwT0dQVDMxVzFYa25XamZTRFhZeHVxTV80akQ0NlAzckV3b0ZMNUgycEIwVl81enJ4M0hsdWRkTElYR0IwX3EtNml5YTNVWFdOZWtHSDFnb2RvZ0hDSzMzNFRPbUczVXc4WVo0ektoaERnZzJmNFZOZw?oc=5",
+      "source": "Google News (stablecoin payment)",
+      "source_category": "google_news",
+      "published_at": "2026-11-29T00:33:55",
+      "data_type": "rss",
+      "search_keyword": "stablecoin payment",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "外币客户对韩元稳定币的支付态度分析。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及稳定币支付",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注稳定币对支付市场的影响。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "title": "BNB Chain Names Woori Bank in Planned Stablecoin Pilot - The Defiant",
+      "description": "BNB Chain Names Woori Bank in Planned Stablecoin Pilot&nbsp;&nbsp;The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWFLZXpfUFlsX1BBSWhjYzdrQ19GemtGWUdQUmFUQWw5UFliUldZOHA3ZTUwdmNpSldIUkJjcWpfYTI1V19mOWdxT1F1cFdpbEV3RnZRaWo0NWFnSW9lWEIxRkRhZmdkU19SU1NJcE5vMzRDbVV4MEdmTEtxUUVtYjU4WnVBZGY4RkNLRkxLaTViaG1WbkZIWjdqUl9aTHQ3X1ZoUGM4aw?oc=5",
+      "source": "Google News (stablecoin payment)",
+      "source_category": "google_news",
+      "published_at": "2026-11-28T13:12:28",
+      "data_type": "rss",
+      "search_keyword": "stablecoin payment",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [
+        "Woori Bank"
+      ],
+      "importance_score": 8,
+      "ai_summary": "BNB Chain与Woori Bank合作进行稳定币试点。",
+      "business_relevance": 0.9,
+      "relevance_reason": "涉及稳定币试点",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "技术发展",
+        "竞争格局"
+      ],
+      "industry_action": "关注稳定币市场动态，评估潜在影响。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "title": "Norwegian Digital Asset Platform NBX Teams Up with Visa for Stablecoin linked Payments Card - Crowdfund Insider",
+      "description": "Norwegian Digital Asset Platform NBX Teams Up with Visa for Stablecoin linked Payments Card&nbsp;&nbsp;Crowdfund Insider",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV3dqN0FFcXZVeVEtN180eVVSUEIxYUhQR1Z6emZ1QnBOalVjTkY1bTBCZ193VzBISDZ0TXZ0elIxdm5RSlFkQUhaODJIUGNFMEh6Zi1kb1FJcHc2OGpzMmJRMi1yTzVtQW1YcGg3SnFha3huc3BXVjgxQ0NHeE94RXphQ09kYjZEYWRTc3hvdzlxb3ZRRFdqZTFTaXBGQnNzaVZOTnhsdDVvTXdoWHNfTmFGNlhtc2EtLWlfd0NkY1FveW45bjNZcUltTWNjRWtCNXRxc19lNA?oc=5",
+      "source": "Google News (stablecoin payment)",
+      "source_category": "google_news",
+      "published_at": "2026-11-28T18:44:05",
+      "data_type": "rss",
+      "search_keyword": "stablecoin payment",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [
+        "Visa",
+        "NBX"
+      ],
+      "importance_score": 8,
+      "ai_summary": "NBX与Visa合作推出稳定币支付卡。",
+      "business_relevance": 0.9,
+      "relevance_reason": "涉及稳定币支付",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注稳定币支付市场动态",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "title": "Sui vs. Solana: Which Blockchain Is Winning the Race for Mainstream Crypto Payments? - Coinpaper",
+      "description": "Sui vs. Solana: Which Blockchain Is Winning the Race for Mainstream Crypto Payments?&nbsp;&nbsp;Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUU3MnlGM2tvSGxNSVhaMHQ5dlBOUlljYlJZS3VEY29VRmJhbEJQNVl6TGRKM3BnVnJEeUF2czJZclhRbm9yek54MDVvOC1teEV3Zzd3MDQzMmxLNjdKRlpNa2RETXpmeGpOLWoyNi0tSUdndW53Q2Q5eUJNdEoxdnNKcEx6YWZrWC02T3JWaVB0YTlTb2RJUk4xUDFkbXhPb0lCM0tmTkJlMElEVEE?oc=5",
+      "source": "Google News (stablecoin payment)",
+      "source_category": "google_news",
+      "published_at": "2026-11-28T20:51:28",
+      "data_type": "rss",
+      "search_keyword": "stablecoin payment",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "Sui与Solana在加密支付领域的竞争分析。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密支付竞争",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注市场动态，调整策略。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "title": "BNB Chain, Woori Bank and BPN reportedly plan cross-border stablecoin pilot - Crypto Briefing",
+      "description": "BNB Chain, Woori Bank and BPN reportedly plan cross-border stablecoin pilot&nbsp;&nbsp;Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xYWxvLXhRR3FJNkZxSlhLQkQ4RWp1Vk5hWW5jSU5mM2VIQ1N3a2NPblAtbGxXRlh1WlFxaGNfVTNlRk42Q1Bmbl8yM2xfbUY5QVhGcUtFSnA0ek5BbkVBNDBZTV9iT3dtOE5DUW5hVlJSZFFGVFFnRw?oc=5",
+      "source": "Google News (cross-border stablecoin)",
+      "source_category": "google_news",
+      "published_at": "2026-11-28T12:05:50",
+      "data_type": "rss",
+      "search_keyword": "cross-border stablecoin",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [
+        "BNB Chain",
+        "Woori Bank",
+        "BPN"
+      ],
+      "importance_score": 7,
+      "ai_summary": "BNB Chain与Woori Bank计划进行跨境稳定币试点。",
+      "business_relevance": 0.8,
+      "relevance_reason": "涉及跨境稳定币试点",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "技术发展",
+        "竞争格局"
+      ],
+      "industry_action": "关注跨境稳定币的市场动态和技术进展。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "title": "BNB Chain, Woori Bank and BPN to Launch Pilot for Cross-Border Stablecoin Payments - bloomingbit",
+      "description": "BNB Chain, Woori Bank and BPN to Launch Pilot for Cross-Border Stablecoin Payments&nbsp;&nbsp;bloomingbit",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HU3FZY1BVZWkya0Z3bEZXWF9Lc1ZOOWVRMTdHazBvOEhDU0UwWFlNcXZkZDJVNEpsZFoxZTBVMDJEcUhNNXl6WUlxWmg5TUlrVXItVQ?oc=5",
+      "source": "Google News (cross-border stablecoin)",
+      "source_category": "google_news",
+      "published_at": "2026-11-28T12:22:19",
+      "data_type": "rss",
+      "search_keyword": "cross-border stablecoin",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [
+        "BNB Chain",
+        "Woori Bank",
+        "BPN"
+      ],
+      "importance_score": 8,
+      "ai_summary": "BNB Chain与Woori Bank联合推出跨境稳定币支付试点。",
+      "business_relevance": 0.9,
+      "relevance_reason": "涉及跨境稳定币支付",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "技术发展",
+        "竞争格局"
+      ],
+      "industry_action": "关注稳定币支付的市场动态与技术进展。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    }
+  ]
+}
