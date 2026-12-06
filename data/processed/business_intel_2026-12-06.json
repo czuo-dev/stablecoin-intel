@@ -1,0 +1,1716 @@
+{
+  "competitors": [
+    {
+      "id": "news_f85e6e60eed4",
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "content": "Vercel Security Checkpoint\ncle1::1796428963-Wkj4iKZOuUzqG3LZ2aWK4t6HDIpv4wGz-8bd4ed5fd44c",
+      "url": "https://biztoc.com/x/39038be0a2b01d97",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-05T00:03:05Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+        "description": "Vercel Security Checkpoint\ncle1::1796428963-Wkj4iKZOuUzqG3LZ2aWK4t6HDIpv4wGz-8bd4ed5fd44c",
+        "url": "https://biztoc.com/x/39038be0a2b01d97",
+        "urlToImage": "https://cdn.biztoc.com/39038be0a2b01d97_s.webp",
+        "publishedAt": "2026-12-05T00:03:05Z",
+        "content": "Vercel Security Checkpointcle1::1796428963-Wkj4iKZOuUzqG3LZ2aWK4t6HDIpv4wGz-8bd4ed5fd44c\r\nThis story appeared on coindesk.com, 2026-12-04 23:59:34.",
+        "priority_weight": 0.5,
+        "search_keyword": "custody",
+        "source_quality": "medium"
+      },
+      "business_category": "competitors",
+      "business_category_cn": "竞争对手",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [
+        "Anchorage"
+      ],
+      "importance_score": 7,
+      "ai_summary": "Anchorage否认与特朗普媒体的比特币托管关系。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及托管公司动态",
+      "threat_level": "medium",
+      "impact_areas": [
+        "品牌影响",
+        "合规优势"
+      ],
+      "suggested_action": "关注竞争对手的合规动态。",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": ""
+    }
+  ],
+  "clients": [],
+  "industry": [
+    {
+      "id": "news_6fa53991c5f1",
+      "title": "Hyperliquid ETF Race Draws Fidelity After Three Rivals Gathered 5.4M HYPE",
+      "content": "Fidelity filed for a Hyperliquid ETF that can stake all its HYPE, after three rival funds gathered 5.42M tokens. Here is what the S-1 reveals.",
+      "url": "https://www.dcforecasts.com/altcoin-news/hyperliquid-etf-fidelity-filing-staking/",
+      "source": "Dcforecasts.com",
+      "source_type": "news",
+      "author": "Andrew",
+      "published_at": "2026-12-05T02:40:07Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Dcforecasts.com"
+        },
+        "author": "Andrew",
+        "title": "Hyperliquid ETF Race Draws Fidelity After Three Rivals Gathered 5.4M HYPE",
+        "description": "Fidelity filed for a Hyperliquid ETF that can stake all its HYPE, after three rival funds gathered 5.42M tokens. Here is what the S-1 reveals.",
+        "url": "https://www.dcforecasts.com/altcoin-news/hyperliquid-etf-fidelity-filing-staking/",
+        "urlToImage": "https://www.dcforecasts.com/wp-content/uploads/2026/12/hyperliquid-etf-fidelity-filing-staking.webp",
+        "publishedAt": "2026-12-05T02:40:07Z",
+        "content": "Fidelity has filed for a Hyperliquid ETF, bringing one of the biggest names in asset management to a fund for HYPE, the token of the Hyperliquid trading network.\r\nThe S-1 for the Fidelity Hyperliquid… [+6083 chars]",
+        "priority_weight": 1.5,
+        "search_keyword": "BitGo",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [
+        "Fidelity"
+      ],
+      "importance_score": 5,
+      "ai_summary": "Fidelity参与ETF竞争，影响市场动态。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密货币市场动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注ETF市场动态，评估潜在影响。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_2e0b021e38db",
+      "title": "Basel Committee Pushes Its Crypto Review to 2027, and the 1,250% Charge Stays",
+      "content": "The Basel Committee said on December 3 that its review of bank crypto rules will report in the first quarter of 2027, after promising an update by year-end.",
+      "url": "https://www.dcforecasts.com/regulation/basel-committee-crypto-review-2027/",
+      "source": "Dcforecasts.com",
+      "source_type": "news",
+      "author": "Andrew",
+      "published_at": "2026-12-05T04:40:26Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Dcforecasts.com"
+        },
+        "author": "Andrew",
+        "title": "Basel Committee Pushes Its Crypto Review to 2027, and the 1,250% Charge Stays",
+        "description": "The Basel Committee said on December 3 that its review of bank crypto rules will report in the first quarter of 2027, after promising an update by year-end.",
+        "url": "https://www.dcforecasts.com/regulation/basel-committee-crypto-review-2027/",
+        "urlToImage": "https://www.dcforecasts.com/wp-content/uploads/2026/12/basel-committee-crypto-review-2027.webp",
+        "publishedAt": "2026-12-05T04:40:26Z",
+        "content": "The Basel Committee has pushed back its review of how banks must treat crypto, so the global standard that asks lenders to hold a dollar of capital for every dollar of unhedged bitcoin will stay in p… [+6031 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "巴塞尔委员会推迟加密审查至2027年。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管动态，调整合规策略。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_a9a7c0eb4c1d",
+      "title": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan",
+      "content": "On the original first due date, Maple’s marks put the tighter loan about a 2.2% XRP decline from its reported trigger if balances stayed fixed.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalys…",
+      "url": "https://cryptoslate.com/xrp-is-just-2-2-away-from-triggering-a-margin-call-on-a-41-6-million-maple-finance-loan/",
+      "source": "CryptoSlate",
+      "source_type": "news",
+      "author": "Liam Akiba Wright",
+      "published_at": "2026-12-05T00:50:11Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "CryptoSlate"
+        },
+        "author": "Liam Akiba Wright",
+        "title": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan",
+        "description": "On the original first due date, Maple’s marks put the tighter loan about a 2.2% XRP decline from its reported trigger if balances stayed fixed.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalys…",
+        "url": "https://cryptoslate.com/xrp-is-just-2-2-away-from-triggering-a-margin-call-on-a-41-6-million-maple-finance-loan/",
+        "urlToImage": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-margin-clearance-960x720.webp",
+        "publishedAt": "2026-12-05T00:50:11Z",
+        "content": "Maple Finance now lists May 8, 2027, maturities for two loans backed by XRP with 96.6 million USDC outstanding.\r\nThe first was originally due Dec. 4. At the collateral values Maple displayed that day… [+4373 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDC",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Maple Finance"
+      ],
+      "importance_score": 6,
+      "ai_summary": "XRP价格接近触发贷款保证金追缴。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密货币贷款",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注XRP价格波动对市场的影响。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_2e7164bb43cd",
+      "title": "HiAnime Operators Sentenced to Up to 10 Years in Prison After Making $12.85 Million",
+      "content": "The operators behind the popular anime piracy website HiAnime have been sentenced to lengthy prison terms in Vietnam, though it was ultimately the laundering of their multimillion-dollar advertising revenue rather than the distribution of anime that accounted…",
+      "url": "https://news.sankakucomplex.com/n/v6v93zrvSlJEFr-JwzjlEg",
+      "source": "Sankakucomplex.com",
+      "source_type": "news",
+      "author": "BlackAshes",
+      "published_at": "2026-12-05T05:00:10Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Sankakucomplex.com"
+        },
+        "author": "BlackAshes",
+        "title": "HiAnime Operators Sentenced to Up to 10 Years in Prison After Making $12.85 Million",
+        "description": "The operators behind the popular anime piracy website HiAnime have been sentenced to lengthy prison terms in Vietnam, though it was ultimately the laundering of their multimillion-dollar advertising revenue rather than the distribution of anime that accounted…",
+        "url": "https://news.sankakucomplex.com/n/v6v93zrvSlJEFr-JwzjlEg",
+        "urlToImage": "https://news.sankakucomplex.com/wp-content/uploads/2024/03/KisaragiChihaya-Gyaru-Art-by-JabaraTornado-2024-Thumb.jpg",
+        "publishedAt": "2026-12-05T05:00:10Z",
+        "content": "The operators behind the popular anime piracy website HiAnime have been sentenced to lengthy prison terms in Vietnam, though it was ultimately the laundering of their multimillion-dollar advertising … [+1594 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDT",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "HiAnime运营商因诈骗被判刑。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及加密货币相关案件",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注加密行业的合规动态",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_d359b75a7aa2",
+      "title": "Post Quantum Cryptography",
+      "content": "The threat is now AI and new quantum and other algorithms. Grover’s algorithm takes the square root of brute-force search time. AES-128 drops to about 2^64 operations, which starts to get uncomfortable. The fix is simple: AES-256 drops to 2^128, which is stil…",
+      "url": "https://www.nextbigfuture.com/2026/12/post-quantum-cryptography.html",
+      "source": "Next Big Future",
+      "source_type": "news",
+      "author": "Brian Wang",
+      "published_at": "2026-12-05T00:55:28Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": "next-big-future",
+          "name": "Next Big Future"
+        },
+        "author": "Brian Wang",
+        "title": "Post Quantum Cryptography",
+        "description": "The threat is now AI and new quantum and other algorithms. Grover’s algorithm takes the square root of brute-force search time. AES-128 drops to about 2^64 operations, which starts to get uncomfortable. The fix is simple: AES-256 drops to 2^128, which is stil…",
+        "url": "https://www.nextbigfuture.com/2026/12/post-quantum-cryptography.html",
+        "urlToImage": null,
+        "publishedAt": "2026-12-05T00:55:28Z",
+        "content": "The threat is now AI and new quantum and other algorithms.\r\nGrover’s algorithm takes the square root of brute-force search time. AES-128 drops to about 2^64 operations, which starts to get uncomforta… [+2606 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "量子密码学对加密行业的影响值得关注。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到量子密码学技术",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "关注量子密码学的进展，评估其对业务的潜在影响。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_eae5c28aab29",
+      "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
+      "content": "Dec 5 : Binance said on Saturday it has launched a $10 million program to help the crypto industry prepare for potential threats to encryption from advances in AI after an unusual call from US technology firms for stronger cryptography fueled concerns. \"The p…",
+      "url": "https://www.channelnewsasia.com/business/binance-launches-10-million-program-help-crypto-prepare-ai-driven-encryption-threats-6606686",
+      "source": "CNA",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-05T09:32:50Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "CNA"
+        },
+        "author": null,
+        "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
+        "description": "Dec 5 : Binance said on Saturday it has launched a $10 million program to help the crypto industry prepare for potential threats to encryption from advances in AI after an unusual call from US technology firms for stronger cryptography fueled concerns. \"The p…",
+        "url": "https://www.channelnewsasia.com/business/binance-launches-10-million-program-help-crypto-prepare-ai-driven-encryption-threats-6606686",
+        "urlToImage": "https://dam.mediacorp.sg/image/upload/s--8fkKXDM0--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-05T093250Z_1_LYNXMPEMB405L_RTROPTP_3_AI-ENCRYPTION.JPG?itok=zjlEJQOH",
+        "publishedAt": "2026-12-05T09:32:50Z",
+        "content": "Dec 5 : Binance said on Saturday it has launched a $10 million program to help the crypto industry prepare for potential threats to encryption from advances in AI after an unusual call from US techno… [+256 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Binance"
+      ],
+      "importance_score": 7,
+      "ai_summary": "Binance推出计划应对AI加密威胁。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到加密货币安全",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "竞争格局"
+      ],
+      "industry_action": "关注AI安全技术的进展。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_8d2f7c3726f8",
+      "title": "Tech Coalition Urges Rapid Shift to Post-Quantum Encryption After NSA Advisory",
+      "content": "Eight of the largest United States technology companies issued a joint statement on Wednesday, Dec. 2, supporting the federal government’s recommendation that organizations rapidly adopt post-quantum cryptography, according to the companies. The statement was…",
+      "url": "https://www.naturalnews.com/2026-12-05-tech-coalition-urges-shift-post-quantum-encryption.html",
+      "source": "Naturalnews.com",
+      "source_type": "news",
+      "author": "Chase Codewell",
+      "published_at": "2026-12-05T06:00:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Naturalnews.com"
+        },
+        "author": "Chase Codewell",
+        "title": "Tech Coalition Urges Rapid Shift to Post-Quantum Encryption After NSA Advisory",
+        "description": "Eight of the largest United States technology companies issued a joint statement on Wednesday, Dec. 2, supporting the federal government’s recommendation that organizations rapidly adopt post-quantum cryptography, according to the companies. The statement was…",
+        "url": "https://www.naturalnews.com/2026-12-05-tech-coalition-urges-shift-post-quantum-encryption.html",
+        "urlToImage": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/post-quantum-cryptography-nsa-advisory-ai-discoveries-7716-ad6a435b-original.jpg",
+        "publishedAt": "2026-12-05T06:00:00Z",
+        "content": "Eight of the largest United States technology companies issued a joint statement on Wednesday, Dec. 2, supporting the federal government's recommendation that organizations rapidly adopt post-quantum… [+5838 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "科技联盟呼吁快速转向后量子加密技术。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密技术发展",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "关注后量子加密技术进展",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_d2db1b2d1cdc",
+      "title": "Bronx Man Arrested in $6 Million Fake Coinbase Support Scam",
+      "content": "U.S. prosecutors charged a Bronx man in a fake Coinbase support scam that allegedly stole more than $6 million in crypto from over 50 Coinbase users.",
+      "url": "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
+      "source": "HackRead",
+      "source_type": "news",
+      "author": "Waqas",
+      "published_at": "2026-12-05T00:30:35Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "HackRead"
+        },
+        "author": "Waqas",
+        "title": "Bronx Man Arrested in $6 Million Fake Coinbase Support Scam",
+        "description": "U.S. prosecutors charged a Bronx man in a fake Coinbase support scam that allegedly stole more than $6 million in crypto from over 50 Coinbase users.",
+        "url": "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
+        "urlToImage": "https://hackread.com/wp-content/uploads/2026/12/bronx-man-arrested-fake-coinbase-support-scam.jpg",
+        "publishedAt": "2026-12-05T00:30:35Z",
+        "content": "US prosecutors have charged a 21-year-old Bronx man in an alleged scam that stole more than $6 million in cryptocurrency from over 50 Coinbase customers. Prosecutors say Christian Nieves and his acco… [+2384 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Coinbase"
+      ],
+      "importance_score": 6,
+      "ai_summary": "布朗克斯男子因虚假Coinbase支持诈骗被捕。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及加密货币诈骗",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注加密货币诈骗的监管动态",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_2f359641592a",
+      "title": "Binance: No proof of quantum computer threat to crypto",
+      "content": "Binance Holdings Ltd. addressed concerns raised by technology companies over the potential threat quantum computing poses to crypto security, stating on Saturday that there is \"no public evidence\" tha...",
+      "url": "https://biztoc.com/x/076ddc703b04601d",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-05T09:38:10Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "Binance: No proof of quantum computer threat to crypto",
+        "description": "Binance Holdings Ltd. addressed concerns raised by technology companies over the potential threat quantum computing poses to crypto security, stating on Saturday that there is \"no public evidence\" tha...",
+        "url": "https://biztoc.com/x/076ddc703b04601d",
+        "urlToImage": "https://cdn.biztoc.com/076ddc703b04601d_s.webp",
+        "publishedAt": "2026-12-05T09:38:10Z",
+        "content": "Binance Holdings Ltd. addressed concerns raised by technology companies over the potential threat quantum computing poses to crypto security, stating on Saturday that there is \"no public evidence\" th… [+69 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "币安表示尚无量子计算机对加密货币的威胁证据。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及加密货币安全性",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "竞争格局"
+      ],
+      "industry_action": "关注量子计算对加密安全的潜在影响",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_053d7cfea8bf",
+      "title": "In the wreckage of crypto, a warning for Wall Street’s tech boom",
+      "content": "Wall Street is currently experiencing a downturn in technology stocks as fresh concerns about artificial intelligence arise. Investors are cautious about the potential profitability of AI investments and the recent decline in cryptocurrency prices. Market ana…",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms",
+      "source": "Economictimes.com",
+      "source_type": "news",
+      "author": "Bloomberg",
+      "published_at": "2026-12-05T05:07:39Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Economictimes.com"
+        },
+        "author": "Bloomberg",
+        "title": "In the wreckage of crypto, a warning for Wall Street’s tech boom",
+        "description": "Wall Street is currently experiencing a downturn in technology stocks as fresh concerns about artificial intelligence arise. Investors are cautious about the potential profitability of AI investments and the recent decline in cryptocurrency prices. Market ana…",
+        "url": "https://m.economictimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms",
+        "urlToImage": "https://img.etimg.com/thumb/msid-136471516,resizemode-4,width-1200,height-900,imgsize-100952,overlay-etmarkets/articleshow.jpg",
+        "publishedAt": "2026-12-05T05:07:39Z",
+        "content": "Wall Streets technology trade came under renewed pressure Friday, capping a week in which investors confronted fresh doubts about the economics of artificial intelligence and new fears over the secur… [+5689 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "加密行业的警示对市场有影响。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到加密行业警示",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注市场动态，调整策略",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_655361414fa5",
+      "title": "‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning",
+      "content": "Cryptocurrency firms are scrambling to upgrade their systems in what some called one of the sector’s biggest tests to date, as looming AI threats to encryption wiped US$200 billion off digital assets.\nIndustry executives have rushed to allay investor concerns…",
+      "url": "https://biztoc.com/x/c53d4440edc8161a",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-05T06:06:24Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning",
+        "description": "Cryptocurrency firms are scrambling to upgrade their systems in what some called one of the sector’s biggest tests to date, as looming AI threats to encryption wiped US$200 billion off digital assets.\nIndustry executives have rushed to allay investor concerns…",
+        "url": "https://biztoc.com/x/c53d4440edc8161a",
+        "urlToImage": "https://cdn.biztoc.com/c53d4440edc8161a_s.webp",
+        "publishedAt": "2026-12-05T06:06:24Z",
+        "content": "Cryptocurrency firms are scrambling to upgrade their systems in what some called one of the sectors biggest tests to date, as looming AI threats to encryption wiped US$200 billion off digital assets.… [+135 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "加密市场因NSA警告出现极端恐慌。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提及加密货币市场动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "监管影响"
+      ],
+      "industry_action": "关注市场动态，评估潜在影响。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_89bd2cccc014",
+      "title": "ECONOMY BRIEF: Moscow’s magical assets",
+      "content": "Supporting Ukraine, funding its post-war reconstruction, and providing leverage in future talks with Putin. Is there anything Russia’s frozen funds can’t do?",
+      "url": "https://biztoc.com/x/3a0295ddbdeb276e",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-05T07:37:12Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "ECONOMY BRIEF: Moscow’s magical assets",
+        "description": "Supporting Ukraine, funding its post-war reconstruction, and providing leverage in future talks with Putin. Is there anything Russia’s frozen funds can’t do?",
+        "url": "https://biztoc.com/x/3a0295ddbdeb276e",
+        "urlToImage": "https://biztoc.com/cdn/996/og.png",
+        "publishedAt": "2026-12-05T07:37:12Z",
+        "content": "Supporting Ukraine, funding its post-war reconstruction, and providing leverage in future talks with Putin. Is there anything Russias frozen funds cant do?\r\nThis story appeared on rapporteur.com, 202… [+16 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "funding",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "文章提到与加密资产相关的监管动态。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管政策变化",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_9a974d1e565f",
+      "title": "Nebius Group Outlines Funding Plan for $45 Billion AI Build-Out Amid Capacity Delays",
+      "content": "Key Points\n- Interested in Nebius Group N.V.? Here are five stocks we like better.\n- Nebius plans $40 billion to $45 billion in capital expenditures, with 2027 spending largely funded by an expected $17 billion to $20 billion in customer prepayments and more …",
+      "url": "https://biztoc.com/x/2cd495a63ca87268",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-05T04:50:38Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "Nebius Group Outlines Funding Plan for $45 Billion AI Build-Out Amid Capacity Delays",
+        "description": "Key Points\n- Interested in Nebius Group N.V.? Here are five stocks we like better.\n- Nebius plans $40 billion to $45 billion in capital expenditures, with 2027 spending largely funded by an expected $17 billion to $20 billion in customer prepayments and more …",
+        "url": "https://biztoc.com/x/2cd495a63ca87268",
+        "urlToImage": "https://cdn.biztoc.com/2cd495a63ca87268_s.webp",
+        "publishedAt": "2026-12-05T04:50:38Z",
+        "content": "Key Points- Interested in Nebius Group N.V.? Here are five stocks we like better.- Nebius plans $40 billion to $45 billion in capital expenditures, with 2027 spending largely funded by an expected $1… [+140 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "funding",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "Nebius Group计划融资以推动AI发展。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到AI和融资动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "投资机会"
+      ],
+      "industry_action": "关注AI领域的投资动态",
+      "industry_subcategory": "funding_mna",
+      "industry_subcategory_name": "融资并购"
+    },
+    {
+      "id": "news_916e6de9fef4",
+      "title": "The Pawar paradox: A lifetime of political gambles meets its toughest test as his umpire unravels",
+      "content": "Sharad Pawar’s political influence in Maharashtra faces a fresh challenge as his party struggles with internal divisions, shrinking political space and pressure to align with the BJP-led NDA. The BJP’s growing control over cooperative institutions has weakene…",
+      "url": "https://m.economictimes.com/news/politics-and-nation/the-sharad-pawar-paradox-a-lifetime-of-political-gambles-meets-its-toughest-test-as-his-umpire-unravels/articleshow/136471574.cms",
+      "source": "Economictimes.com",
+      "source_type": "news",
+      "author": "Krishna Kumar",
+      "published_at": "2026-12-05T05:10:53Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Economictimes.com"
+        },
+        "author": "Krishna Kumar",
+        "title": "The Pawar paradox: A lifetime of political gambles meets its toughest test as his umpire unravels",
+        "description": "Sharad Pawar’s political influence in Maharashtra faces a fresh challenge as his party struggles with internal divisions, shrinking political space and pressure to align with the BJP-led NDA. The BJP’s growing control over cooperative institutions has weakene…",
+        "url": "https://m.economictimes.com/news/politics-and-nation/the-sharad-pawar-paradox-a-lifetime-of-political-gambles-meets-its-toughest-test-as-his-umpire-unravels/articleshow/136471574.cms",
+        "urlToImage": "https://img.etimg.com/thumb/msid-136471633,resizemode-4,width-1200,height-900,imgsize-28120,overlay-economictimes/articleshow.jpg",
+        "publishedAt": "2026-12-05T05:10:53Z",
+        "content": "In a quiet suite at Mumbais Breach Candy Hospital, 85-year-old Sharad Pawar rests under observation, recovering from dehydration and exhaustion after weeks of respiratory trouble. Outside the hospita… [+5281 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "merger",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_6fc5f8d91cd1",
+      "title": "Rooster Teeth's Forgotten Sci-Fi Comedy Series Is Streaming For Free",
+      "content": "Rooster Teeth is the same production company that made viewers laugh with its animated web series Red vs. Blue, which took place within the world of Halo.",
+      "url": "https://www.bgr.com/2335165/rooster-teeth-sci-fi-comedy-series-crunch-time-streaming-free/",
+      "source": "BGR",
+      "source_type": "news",
+      "author": "Kieran Fisher",
+      "published_at": "2026-12-05T01:47:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "BGR"
+        },
+        "author": "Kieran Fisher",
+        "title": "Rooster Teeth's Forgotten Sci-Fi Comedy Series Is Streaming For Free",
+        "description": "Rooster Teeth is the same production company that made viewers laugh with its animated web series Red vs. Blue, which took place within the world of Halo.",
+        "url": "https://www.bgr.com/2335165/rooster-teeth-sci-fi-comedy-series-crunch-time-streaming-free/",
+        "urlToImage": "https://www.bgr.com/img/gallery/rooster-teeths-forgotten-sci-fi-comedy-series-is-streaming-for-free/l-intro-1796322162.jpg",
+        "publishedAt": "2026-12-05T01:47:00Z",
+        "content": "What if Christopher Nolan's \"Inception\" was a comedy? That's basically the premise for \"Crunch Time,\" which puts a nerdier spin on the formula. Produced by Rooster Teeth which also gave fans a hidden… [+952 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "Series A",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_86575c19efc3",
+      "title": "I Put All the Mr. Darcys Together and Made Them Fight to the Death",
+      "content": "Which Mr. Darcy would win in a cage match? Which Mr. Darcy would ditch you to play GTA 6? Which Mr. Darcy would have a fish pic on his Tinder profile?",
+      "url": "https://www.jezebel.com/which-mr-darcy-would-win-in-a-cage-match",
+      "source": "Jezebel",
+      "source_type": "news",
+      "author": "Claire Guinan",
+      "published_at": "2026-12-05T07:00:29Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Jezebel"
+        },
+        "author": "Claire Guinan",
+        "title": "I Put All the Mr. Darcys Together and Made Them Fight to the Death",
+        "description": "Which Mr. Darcy would win in a cage match? Which Mr. Darcy would ditch you to play GTA 6? Which Mr. Darcy would have a fish pic on his Tinder profile?",
+        "url": "https://www.jezebel.com/which-mr-darcy-would-win-in-a-cage-match",
+        "urlToImage": "https://www.jezebel.com/wp-content/uploads/2026/12/04/mr-darcy-feat.jpg",
+        "publishedAt": "2026-12-05T07:00:29Z",
+        "content": "We have a new Mr. Darcy to add to the Darcy cinematic universe thanks to Netflixs latest 6-episode series adaptation of Pride and Prejudice, released Thursday. So naturally, I want to gather all the … [+3803 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "Series A",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_908bd9848cba",
+      "title": "Top Email Marketing Agencies In Australia In 2027 | REVERB",
+      "content": "Compare the top email marketing agencies in Australia in 2027, from Klaviyo Elite partners in Brisbane and Sydney to Melbourne retention specialists.",
+      "url": "https://reverbico.com/blog/top-email-marketing-agencies-in-australia/",
+      "source": "Reverbico.com",
+      "source_type": "news",
+      "author": "David Roberts",
+      "published_at": "2026-12-05T01:52:37Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Reverbico.com"
+        },
+        "author": "David Roberts",
+        "title": "Top Email Marketing Agencies In Australia In 2027 | REVERB",
+        "description": "Compare the top email marketing agencies in Australia in 2027, from Klaviyo Elite partners in Brisbane and Sydney to Melbourne retention specialists.",
+        "url": "https://reverbico.com/blog/top-email-marketing-agencies-in-australia/",
+        "urlToImage": "https://reverbico.com/wp-content/uploads/2026/12/top-email-marketing-agencies-in-australia-hero.jpg",
+        "publishedAt": "2026-12-05T01:52:37Z",
+        "content": "The best email marketing agencies in Australia in 2027 are Andzen, Email Experts, Growth Gurus, The Orchard Agency and Elephant Room. Andzen ranks first because it holds Klaviyo’s top Elite Master ti… [+8509 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "Series B",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_4dc5b8d4a1f7",
+      "title": "Legendary Isekai Reboot Drops New Trailer Ahead of Finale – Watch Now",
+      "content": "Image Courtesy of TMS Entertainment\n\nCLAMP is a Japanese manga group known for dozens of iconic works over the decades in the anime and manga industry. Apart from this beloved action fantasy, CLAMP also created renowned manga such as Cardcaptor Sakura, Blood-…",
+      "url": "https://comicbook.com/anime/news/legendary-isekai-reboot-drops-new-trailer-ahead-of-finale-watch-now/",
+      "source": "ComicBook.com",
+      "source_type": "news",
+      "author": "Tulisha Srivastava",
+      "published_at": "2026-12-05T02:27:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "ComicBook.com"
+        },
+        "author": "Tulisha Srivastava",
+        "title": "Legendary Isekai Reboot Drops New Trailer Ahead of Finale – Watch Now",
+        "description": "Image Courtesy of TMS Entertainment\n\nCLAMP is a Japanese manga group known for dozens of iconic works over the decades in the anime and manga industry. Apart from this beloved action fantasy, CLAMP also created renowned manga such as Cardcaptor Sakura, Blood-…",
+        "url": "https://comicbook.com/anime/news/legendary-isekai-reboot-drops-new-trailer-ahead-of-finale-watch-now/",
+        "urlToImage": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Magic-Knight-Rayearth-Reboot.jpg",
+        "publishedAt": "2026-12-05T02:27:00Z",
+        "content": "CLAMP is a Japanese manga group known for dozens of iconic works over the decades in the anime and manga industry. Apart from this beloved action fantasy, CLAMP also created renowned manga such as Ca… [+3130 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "Series C",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_38df2e435f5a",
+      "title": "20 Books LRC Readers Bought This Week on Amazon",
+      "content": "LewRockwell.com readers are supporting LRC and shopping at the same time. It’s easy and does not cost you a penny more than it would if you didn’t go through the LRC link. Just click on the Amazon link on LewRockwell.com’s homepage and add your items to your …",
+      "url": "https://www.lewrockwell.com/2026/12/no_author/20-books-lrc-readers-bought-this-week-on-amazon/",
+      "source": "Lewrockwell.com",
+      "source_type": "news",
+      "author": "Ray Dalio",
+      "published_at": "2026-12-05T05:01:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Lewrockwell.com"
+        },
+        "author": "Ray Dalio",
+        "title": "20 Books LRC Readers Bought This Week on Amazon",
+        "description": "LewRockwell.com readers are supporting LRC and shopping at the same time. It’s easy and does not cost you a penny more than it would if you didn’t go through the LRC link. Just click on the Amazon link on LewRockwell.com’s homepage and add your items to your …",
+        "url": "https://www.lewrockwell.com/2026/12/no_author/20-books-lrc-readers-bought-this-week-on-amazon/",
+        "urlToImage": "https://lrc-cdn.s3.amazonaws.com/assets/2021/02/LRC-share.jpg",
+        "publishedAt": "2026-12-05T05:01:00Z",
+        "content": "LewRockwell.com readers are supporting LRC and shopping at the same time. Its easy and does not cost you a penny more than it would if you didnt go through the LRC link. Just click on the Amazon link… [+3528 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "Series C",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_5187d3e454bd",
+      "title": "'Another Unprovoked Shooting by ICE Goons' Critically Injures Man in San Antonio",
+      "content": "A Honduran man was shot Friday by a US Immigration and Customs Enforcement officer in San Antonio, with eyewitnesses and the Texas city's mayor saying the victim appeared to have been shot in the back as he ran away from federal agents.The man, identified by …",
+      "url": "https://www.commondreams.org/news/another-ice-shooting-in-texas",
+      "source": "Common Dreams",
+      "source_type": "news",
+      "author": "Brett Wilkins",
+      "published_at": "2026-12-05T03:44:10Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Common Dreams"
+        },
+        "author": "Brett Wilkins",
+        "title": "'Another Unprovoked Shooting by ICE Goons' Critically Injures Man in San Antonio",
+        "description": "A Honduran man was shot Friday by a US Immigration and Customs Enforcement officer in San Antonio, with eyewitnesses and the Texas city's mayor saying the victim appeared to have been shot in the back as he ran away from federal agents.The man, identified by …",
+        "url": "https://www.commondreams.org/news/another-ice-shooting-in-texas",
+        "urlToImage": "https://www.commondreams.org/media-library/fbi-agents-work-the-scene-of-an-ice-shooting-in-san-antonio.jpg?id=68840941&width=1200&height=600&coordinates=0%2C130%2C0%2C130",
+        "publishedAt": "2026-12-05T03:44:10Z",
+        "content": "A Honduran man was shot Friday by a US Immigration and Customs Enforcement officer in San Antonio, with eyewitnesses and the Texas city's mayor saying the victim appeared to have been shot in the bac… [+6505 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "Series C",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_64937a73fbe8",
+      "title": "rigol-mcp added to PyPI",
+      "content": "MCP server for controlling Rigol oscilloscopes over USB or Ethernet",
+      "url": "https://pypi.org/project/rigol-mcp/",
+      "source": "Pypi.org",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-05T01:45:36Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Pypi.org"
+        },
+        "author": null,
+        "title": "rigol-mcp added to PyPI",
+        "description": "MCP server for controlling Rigol oscilloscopes over USB or Ethernet",
+        "url": "https://pypi.org/project/rigol-mcp/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-05T01:45:36Z",
+        "content": "Control a Rigol oscilloscope from Claude, Codex, Cursor, or another Model Context Protocol (MCP) client. You can configure the scope, take measurements, inspect the displayed waveform, and save a tri… [+8092 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "Series C",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "rigol-mcp 被添加到 PyPI，涉及区块链基础设施的技术进展。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到区块链基础设施",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "关注相关技术的应用与发展",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_b96c5d367565",
+      "title": "Athens Economy Forum: ECB officials leave door open to December rate rise as ministers debate joint EU borrowing",
+      "content": "Central bankers discussed inflation and a possible rate rise, while ministers and business leaders addressed Europe’s competitiveness, defence funding, energy security, infrastructure, shipping and the prospects for fresh investment in Greece\nThe post Athens …",
+      "url": "https://en.protothema.gr/2026/12/05/athens-economy-forum-ecb-officials-leave-door-open-to-december-rate-rise-as-ministers-debate-joint-eu-borrowing/",
+      "source": "Protothema.gr",
+      "source_type": "news",
+      "author": "Αλεξία Αμβράζη",
+      "published_at": "2026-12-05T09:22:39Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Protothema.gr"
+        },
+        "author": "Αλεξία Αμβράζη",
+        "title": "Athens Economy Forum: ECB officials leave door open to December rate rise as ministers debate joint EU borrowing",
+        "description": "Central bankers discussed inflation and a possible rate rise, while ministers and business leaders addressed Europe’s competitiveness, defence funding, energy security, infrastructure, shipping and the prospects for fresh investment in Greece\nThe post Athens …",
+        "url": "https://en.protothema.gr/2026/12/05/athens-economy-forum-ecb-officials-leave-door-open-to-december-rate-rise-as-ministers-debate-joint-eu-borrowing/",
+        "urlToImage": "https://en.protothema.gr/wp-content/uploads/2026/12/maketa-economic-forum-pierrakakis.jpg",
+        "publishedAt": "2026-12-05T09:22:39Z",
+        "content": "A possible European Central Bank interest rate rise in December, the challenges facing Europes competitiveness and investment opportunities in Greece dominated the inaugural Athens Economy Forum, org… [+8232 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "funding strategic investment",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "欧央行可能加息，影响市场环境。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到欧央行利率政策",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "监管影响"
+      ],
+      "industry_action": "关注利率变化对稳定币市场的影响",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_1e349e51340a",
+      "title": "Abu Dhabi Finance Week 2026 Grows to 530 Sessions Across Four Days",
+      "content": "ADFW runs from 7 to 10 December with more than 530 sessions, 80 events and 1,000 speakers. Here is how the four days compare with 2025 and where the programme has grown. Abu Dhabi Finance Week opens on Monday 7 December with more than 530 sessions, against ju…",
+      "url": "https://www.dubaichronicle.com/2026/12/05/abu-dhabi-finance-week-2026-agenda-speakers/",
+      "source": "Dubaichronicle.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-05T08:55:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Dubaichronicle.com"
+        },
+        "author": null,
+        "title": "Abu Dhabi Finance Week 2026 Grows to 530 Sessions Across Four Days",
+        "description": "ADFW runs from 7 to 10 December with more than 530 sessions, 80 events and 1,000 speakers. Here is how the four days compare with 2025 and where the programme has grown. Abu Dhabi Finance Week opens on Monday 7 December with more than 530 sessions, against ju…",
+        "url": "https://www.dubaichronicle.com/2026/12/05/abu-dhabi-finance-week-2026-agenda-speakers/",
+        "urlToImage": "https://www.dubaichronicle.com/wp-content/uploads/2026/12/ADFW-2026-The-Capital-Community-Powered-by-Partnerships-scaled.jpg",
+        "publishedAt": "2026-12-05T08:55:00Z",
+        "content": "ADFW runs from 7 to 10 December with more than 530 sessions, 80 events and 1,000 speakers. Here is how the four days compare with 2025 and where the programme has grown.\r\nAbu Dhabi Finance Week opens… [+3880 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "raises strategic investment",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "阿布扎比金融周将举办530场会议。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密货币行业动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势"
+      ],
+      "industry_action": "关注行业动态，寻找合作机会。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_a232ab604f35",
+      "title": "Foreign executives' concerns grow over China as US warns of risks",
+      "content": "Recent changes in Chinese laws and policies that could potentially impact foreign businesses' operations and planning have raised concerns",
+      "url": "https://abcnews.com/US/wireStory/foreign-executives-concerns-grow-china-us-warns-risks-138683954",
+      "source": "Abcnews.com",
+      "source_type": "news",
+      "author": "CHAN HO-HIM",
+      "published_at": "2026-12-05T04:57:27Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Abcnews.com"
+        },
+        "author": "CHAN HO-HIM",
+        "title": "Foreign executives' concerns grow over China as US warns of risks",
+        "description": "Recent changes in Chinese laws and policies that could potentially impact foreign businesses' operations and planning have raised concerns",
+        "url": "https://abcnews.com/US/wireStory/foreign-executives-concerns-grow-china-us-warns-risks-138683954",
+        "urlToImage": "https://i.abcnewsfe.com/a/89486483-4573-458c-9746-5784d7e95e90/wirestory_1cdfde65a713be2f74da37affd35b935_16x9.jpg?w=1600",
+        "publishedAt": "2026-12-05T04:57:27Z",
+        "content": "HONG KONG -- Recent changes to Chinese laws and policies are renewing concerns and appear to be raising the stakes for foreign companies in China, as Washington warns of increased risks from their op… [+6021 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "acquisition strategic investment",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "外企对中国的担忧加剧，涉及加密监管问题。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注中国的加密监管动态",
+      "industry_subcategory": "custody_mpc_risk",
+      "industry_subcategory_name": "托管与风险"
+    },
+    {
+      "id": "news_d339707a82b0",
+      "title": "NELFUND: NANS opens channels for complaints over delayed refunds, overcharging",
+      "content": "NANS has provided two email addresses for students to report delayed NELFUND refunds and alleged overcharging on the loan portal, with proof of payment.\n\nRead More: https://punchng.com/nelfund-nans-opens-channels-for-complaints-over-delayed-refunds-overchargi…",
+      "url": "https://punchng.com/nelfund-nans-opens-channels-for-complaints-over-delayed-refunds-overcharging/",
+      "source": "The Punch",
+      "source_type": "news",
+      "author": "Saheed Oyelakin",
+      "published_at": "2026-12-05T06:05:36Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "The Punch"
+        },
+        "author": "Saheed Oyelakin",
+        "title": "NELFUND: NANS opens channels for complaints over delayed refunds, overcharging",
+        "description": "NANS has provided two email addresses for students to report delayed NELFUND refunds and alleged overcharging on the loan portal, with proof of payment.\n\nRead More: https://punchng.com/nelfund-nans-opens-channels-for-complaints-over-delayed-refunds-overchargi…",
+        "url": "https://punchng.com/nelfund-nans-opens-channels-for-complaints-over-delayed-refunds-overcharging/",
+        "urlToImage": "https://punchng.com/wp-content/uploads/2026/07/NELFUND_1783343186-1079x630.webp",
+        "publishedAt": "2026-12-05T06:05:36Z",
+        "content": "The National Association of Nigerian Students has provided two email addresses for students to submit complaints over delayed refunds of school fees paid before the Nigerian Education Loan Fund remit… [+2353 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "institutional",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "NANS开放投诉渠道，涉及退款和收费问题。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及退款和收费问题",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注退款和收费问题对市场的影响",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_32b39fbdca1d",
+      "title": "The 2008 crisis never ended and a major sovereign will default because of its long tail. Just imagine France saying it can’t pay its debts",
+      "content": "Another rescue is easier than recognizing a loss.",
+      "url": "https://fortune.com/2026/12/05/2008-crisis-never-ended-sovereign-default-france-bonds/",
+      "source": "Fortune",
+      "source_type": "news",
+      "author": "James Lapushner",
+      "published_at": "2026-12-05T08:00:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": "fortune",
+          "name": "Fortune"
+        },
+        "author": "James Lapushner",
+        "title": "The 2008 crisis never ended and a major sovereign will default because of its long tail. Just imagine France saying it can’t pay its debts",
+        "description": "Another rescue is easier than recognizing a loss.",
+        "url": "https://fortune.com/2026/12/05/2008-crisis-never-ended-sovereign-default-france-bonds/",
+        "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/jl-headshot.jpg",
+        "publishedAt": "2026-12-05T08:00:00Z",
+        "content": "On Oct. 21, Frances 10-year borrowing cost rose above 5% for the first time since 2002, and investors demand more to lend to Paris than to Rome. Next year France must sell a record 340 billion of bon… [+5120 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "institutional",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "主权债务危机可能影响市场稳定性。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提及主权债务危机",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注市场动态，评估风险管理策略。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_e7487cd455a9",
+      "title": "Dubai's Pilot Holds Ten Tokenised Title Deeds. VARA's Warning Is About the Marketing Around Them. - 82shops",
+      "content": "VARA confirms the pilot's first phase is complete and Phase 2 is testing secondary-market mechanisms, and warns about promotions that claim participation without approvals.",
+      "url": "https://82shops.com/dubai-vara-real-estate-tokenisation-pilot-phase-2-warning-secondary-market/",
+      "source": "82shops.com",
+      "source_type": "news",
+      "author": "Shops",
+      "published_at": "2026-12-05T01:12:37Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "82shops.com"
+        },
+        "author": "Shops",
+        "title": "Dubai's Pilot Holds Ten Tokenised Title Deeds. VARA's Warning Is About the Marketing Around Them. - 82shops",
+        "description": "VARA confirms the pilot's first phase is complete and Phase 2 is testing secondary-market mechanisms, and warns about promotions that claim participation without approvals.",
+        "url": "https://82shops.com/dubai-vara-real-estate-tokenisation-pilot-phase-2-warning-secondary-market/",
+        "urlToImage": "https://82shops.com/wp-content/uploads/2026/12/c_cover.jpg",
+        "publishedAt": "2026-12-05T01:12:37Z",
+        "content": "Category: Global Property Insights | Post Specification: SV-AE-VARA-REPILOT-2026-V1 | Data as of: VARA consumer and marketplace alert, official notice (undated on the page), consulted 5 December 2026… [+20775 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "custody compliance",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "迪拜的代币化产权证书引发监管关注。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管动态以调整策略。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+      "description": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+      "source": "The Block",
+      "source_category": "media",
+      "published_at": "2026-12-05T21:31:28",
+      "data_type": "rss",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "OpenAI",
+        "Anthropic",
+        "Binance",
+        "River"
+      ],
+      "importance_score": 6,
+      "ai_summary": "AI模型发现互联网加密技术的弱点。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密货币安全问题",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "市场趋势"
+      ],
+      "industry_action": "关注加密技术的安全性和标准变化。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+      "description": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
+      "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+      "source": "Decrypt",
+      "source_category": "media",
+      "published_at": "2026-12-05T14:01:04",
+      "data_type": "rss",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "加密项目加速升级以应对量子威胁。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密技术发展",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "关注量子安全技术的进展。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "title": "GENIUS Act Stablecoin Rules for Credit Unions Reach White House - TradingView",
+      "description": "GENIUS Act Stablecoin Rules for Credit Unions Reach White House&nbsp;&nbsp;TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVGFqeVBydndTSklxRVQ2ZlN4d1JSb2xEcHNqZTN3SnhHZHlVdXo1LVd2UW5PeFpfM1Zxc3MxU3hhOW10c042aUNTWllHNXpPMFVTYy04STBPZkt1N3pEWVpDazNQRE1lald2TnE1LS1vbHNpVHM4aFEwSGRUem1qVUcxeWpwVjJuWG5mdkpyWDU5MVNKT0VMVW9pdW5rM1doUl9wZjltNmRLVjBoZXVWT3d2dGdmZF9PalF0cUV3?oc=5",
+      "source": "Google News (stablecoin payment)",
+      "source_category": "google_news",
+      "published_at": "2026-12-06T07:32:00",
+      "data_type": "rss",
+      "search_keyword": "stablecoin payment",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "GENIUS法案稳定币规则已送达白宫。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到稳定币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注稳定币监管动态，调整合规策略。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "title": "Chainalysis Says Generational Shift Could Add $508 Trillion to Annual Stablecoin Volume by 2035 - CCN.com",
+      "description": "Chainalysis Says Generational Shift Could Add $508 Trillion to Annual Stablecoin Volume by 2035&nbsp;&nbsp;CCN.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYzZNMW4zREJ3SVFYTnp6d0xaTFI1Y21TLVNoZklfQVF3OVFIc09qdm9jLTBmQlV5ekhjTFkwY2c5VWJuMzh6SDZrZzNOU1p2RWljZ28yelVOQms3djNTRWpjam5QOGJsUWVibE9abjZVUmJHMGJnd2RCTEZicEh3bXdVNnNmdmc?oc=5",
+      "source": "Google News (stablecoin settlement)",
+      "source_category": "google_news",
+      "published_at": "2026-12-05T12:05:08",
+      "data_type": "rss",
+      "search_keyword": "stablecoin settlement",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [],
+      "importance_score": 8,
+      "ai_summary": "Chainalysis 预测稳定币市场将大幅增长。",
+      "business_relevance": 0.8,
+      "relevance_reason": "提到稳定币市场趋势",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "投资机会"
+      ],
+      "industry_action": "关注稳定币市场的发展动态",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    }
+  ]
+}
