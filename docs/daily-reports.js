@@ -4,6 +4,1011 @@
 
 const dailyReports = [
     {
+        "date": "2026-12-08",
+        "title": "稳定币行业日报",
+        "file": "reports/daily/daily_brief_2026-12-08.md",
+        "newsItems": [
+            {
+                "id": "2026-12-08-competitor-0",
+                "title": "Payments firm iChange says card services still down after Dec 4 cybersecurity incident",
+                "source": "CNA",
+                "date": "2026-12-08",
+                "url": "https://www.channelnewsasia.com/singapore/ichange-card-services-cybersecurity-payments-6609166",
+                "category": "competitor",
+                "summary": "支付公司iChange因网络安全事件服务中断。",
+                "threatLevel": "medium",
+                "impact": [
+                    "客户争夺",
+                    "市场定价"
+                ],
+                "action": "关注竞争对手的恢复进展。",
+                "tickers": [
+                    "iChange"
+                ]
+            },
+            {
+                "id": "2026-12-08-industry-0",
+                "title": "Viewpoint: Claims Capabilities Matter When Choosing an Underwriting Partner",
+                "source": "Insurance Journal",
+                "date": "2026-12-08",
+                "url": "https://www.insurancejournal.com/news/national/2026/12/07/894711.htm",
+                "category": "industry",
+                "summary": "选择承保伙伴时需考虑能力。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注承保能力对市场的影响。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-1",
+                "title": "BIS Says $300 Billion Stablecoin Market Is Mostly Outside US",
+                "source": "pymnts.com",
+                "date": "2026-12-08",
+                "url": "https://www.pymnts.com/cryptocurrency/2026/bis-says-300-billion-stablecoin-market-is-mostly-outside-us/",
+                "category": "industry",
+                "summary": "BIS报告指出稳定币市场主要在美国之外。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注稳定币市场动态，调整策略。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-12-08-industry-2",
+                "title": "The Real Reason Bitcoin is Being Taken Down (And Who’s Behind It)",
+                "source": "Naturalnews.com",
+                "date": "2026-12-08",
+                "url": "https://www.naturalnews.com/2026-12-07-the-real-reason-bitcoin-being-taken-down.html",
+                "category": "industry",
+                "summary": "比特币被打压的原因分析",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注市场动态与监管变化",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-3",
+                "title": "UK Tokenized Assets Roadmap Starts With a Digital Gilt Due by March",
+                "source": "Dcforecasts.com",
+                "date": "2026-12-08",
+                "url": "https://www.dcforecasts.com/regulation/tokenized-assets-uk-roadmap-digital-gilt/",
+                "category": "industry",
+                "summary": "英国启动数字资产路线图，涉及监管政策。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注英国数字资产监管动态。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-4",
+                "title": "satsgate 0.7.0",
+                "source": "Pypi.org",
+                "date": "2026-12-08",
+                "url": "https://pypi.org/project/satsgate/0.7.0/",
+                "category": "industry",
+                "summary": "satsgate 0.7.0版本更新信息。",
+                "threatLevel": "medium",
+                "impact": [
+                    "技术发展"
+                ],
+                "action": "",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-5",
+                "title": "Upbit Fuels Quick Gains in Two Altcoins With Its Latest Listings",
+                "source": "Biztoc.com",
+                "date": "2026-12-08",
+                "url": "https://biztoc.com/x/c56d4cb3fcfaf631",
+                "category": "industry",
+                "summary": "Upbit 上线新币种推动市场活跃。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注市场动态，调整策略。",
+                "subcategory": "other",
+                "subcategoryName": "其他",
+                "tickers": [
+                    "Upbit"
+                ]
+            },
+            {
+                "id": "2026-12-08-industry-6",
+                "title": "BitFlasher Gen V3.5.0 crypto Lashing tool Flash USDT/BTC",
+                "source": "BleepingComputer",
+                "date": "2026-12-08",
+                "url": "https://www.bleepingcomputer.com/forums/t/820353/bitflasher-gen-v350-crypto-lashing-tool-flash-usdtbtc/",
+                "category": "industry",
+                "summary": "BitFlasher工具与USDT/BTC相关的加密工具发布。",
+                "threatLevel": "medium",
+                "impact": [
+                    "技术发展",
+                    "市场趋势"
+                ],
+                "action": "关注加密工具的发展动态。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-12-08-industry-7",
+                "title": "Plexbets Platform Explained: AI Sports Technology, Arena Network, and Cryptocurr",
+                "source": "BleepingComputer",
+                "date": "2026-12-08",
+                "url": "https://www.bleepingcomputer.com/forums/t/820349/plexbets-platform-explained-ai-sports-technology-arena-network-and-cryptocurr/",
+                "category": "industry",
+                "summary": "Plexbets平台介绍了AI体育技术和加密货币应用。",
+                "threatLevel": "medium",
+                "impact": [
+                    "技术发展",
+                    "市场趋势"
+                ],
+                "action": "",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-08-industry-8",
+                "title": "BN254 explained: What Ethereum’s warning means for crypto",
+                "source": "Cointelegraph",
+                "date": "2026-12-08",
+                "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto",
+                "category": "industry",
+                "summary": "以太坊的警告影响加密行业监管动态。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注监管政策变化，调整合规策略。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-08-industry-9",
+                "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+                "source": "Cointelegraph",
+                "date": "2026-12-08",
+                "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
+                "category": "industry",
+                "summary": "NSA考虑对AI加密研究进行限制，可能影响行业发展。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注相关政策变化，调整合规策略。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-08-industry-10",
+                "title": "UK targets near-final tokenized securities framework by mid-2028",
+                "source": "Cointelegraph",
+                "date": "2026-12-08",
+                "url": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028",
+                "category": "industry",
+                "summary": "英国计划在2028年前推出代币化证券框架。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注监管政策变化对业务的影响",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-11",
+                "title": "Police dismantle crypto laundering service used by Conti and Rhysida, freeze over €270 million",
+                "source": "Help Net Security",
+                "date": "2026-12-08",
+                "url": "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down/",
+                "category": "industry",
+                "summary": "警方 dismantle 了用于加密货币洗钱的服务，影响行业合规性。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注监管政策变化，增强合规措施。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-08-industry-12",
+                "title": "Keycloak Honeypot; G.SKILL Compromise; Crypto Updates for Chrome and OpenSSH (Dec 07th, 2026)",
+                "source": "Sans.edu",
+                "date": "2026-12-08",
+                "url": "https://isc.sans.edu/podcastdetail/10206",
+                "category": "industry",
+                "summary": "提到加密货币的技术更新动态。",
+                "threatLevel": "medium",
+                "impact": [
+                    "技术发展"
+                ],
+                "action": "关注技术更新对市场的影响。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-08-industry-13",
+                "title": "The ‘Broken’ Encryption Panic Is a Lie — Here’s What’s Really Going On",
+                "source": "Naturalnews.com",
+                "date": "2026-12-08",
+                "url": "https://www.naturalnews.com/2026-12-07-the-broken-encryption-panic-is-a-lie.html",
+                "category": "industry",
+                "summary": "加密货币安全性引发关注。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注加密安全技术的进展。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-14",
+                "title": "pqblocks-crypto-deprecation added to PyPI",
+                "source": "Pypi.org",
+                "date": "2026-12-08",
+                "url": "https://pypi.org/project/pqblocks-crypto-deprecation/",
+                "category": "industry",
+                "summary": "pqblocks-crypto-deprecation 相关的加密技术更新。",
+                "threatLevel": "medium",
+                "impact": [
+                    "技术发展"
+                ],
+                "action": "",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-08-industry-15",
+                "title": "coinlore-crypto-api added to PyPI",
+                "source": "Pypi.org",
+                "date": "2026-12-08",
+                "url": "https://pypi.org/project/coinlore-crypto-api/",
+                "category": "industry",
+                "summary": "Coinlore的API被添加到PyPI，涉及加密基础设施的动态。",
+                "threatLevel": "medium",
+                "impact": [
+                    "技术发展"
+                ],
+                "action": "",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-08-industry-16",
+                "title": "Show HN: KeronisEngine – C++20 trading engine for equities, crypto, Polymarket",
+                "source": "Github.com",
+                "date": "2026-12-08",
+                "url": "https://github.com/JNeuvonen/keronisengine",
+                "category": "industry",
+                "summary": "介绍了一款新的加密交易引擎",
+                "threatLevel": "medium",
+                "impact": [
+                    "技术发展",
+                    "竞争格局"
+                ],
+                "action": "关注交易引擎技术进展",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-08-industry-17",
+                "title": "The Fed is poised to raise rates again. The bigger question is how high they'll go.",
+                "source": "Yahoo Entertainment",
+                "date": "2026-12-08",
+                "url": "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html",
+                "category": "industry",
+                "summary": "美联储可能再次加息，影响市场动态。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注利率变化对稳定币市场的影响",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-18",
+                "title": "AI data startup Datology raises $100 million at $1 billion valuation",
+                "source": "CNA",
+                "date": "2026-12-08",
+                "url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+                "category": "industry",
+                "summary": "AI数据初创公司Datology融资1亿美元。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "投资机会"
+                ],
+                "action": "关注AI与加密领域的结合趋势。",
+                "subcategory": "funding_mna",
+                "subcategoryName": "融资并购"
+            },
+            {
+                "id": "2026-12-08-industry-19",
+                "title": "Judge Orders Character.AI to Reveal Bidder Behind $10 Million Data Sale as 42 Attorneys General Push",
+                "source": "Naturalnews.com",
+                "date": "2026-12-08",
+                "url": "https://www.naturalnews.com/2026-12-07-judge-orders-startup-reveal-bidder-data-auction.html",
+                "category": "industry",
+                "summary": "42位检察官推动阻止数据拍卖，涉及监管问题。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注监管动态，评估潜在影响。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-20",
+                "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+                "source": "InfoQ.com",
+                "date": "2026-12-08",
+                "url": "https://www.infoq.com/news/2026/12/google-a2ui-1/",
+                "category": "industry",
+                "summary": "Google发布新技术，可能影响行业发展。",
+                "threatLevel": "medium",
+                "impact": [
+                    "技术发展"
+                ],
+                "action": "",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-21",
+                "title": "Lions vs. Titans odds: Opening lines for Week 14 matchup",
+                "source": "Prideofdetroit.com",
+                "date": "2026-12-08",
+                "url": "https://www.prideofdetroit.com/detroit-lions-gambling-odds/183885/lions-vs-titans-odds-week-14-opening-lines-point-spread-total",
+                "category": "industry",
+                "summary": "",
+                "threatLevel": "neutral",
+                "impact": [],
+                "action": "",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-22",
+                "title": "Discovery of electrophilic degraders that exploit SNAr chemistry",
+                "source": "Nature.com",
+                "date": "2026-12-08",
+                "url": "https://www.nature.com/articles/s41557-026-02278-4",
+                "category": "industry",
+                "summary": "",
+                "threatLevel": "neutral",
+                "impact": [],
+                "action": "",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-08-industry-23",
+                "title": "Tesla and SpaceX terminate merger talks over largest deal of all time",
+                "source": "NBC News",
+                "date": "2026-12-08",
+                "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
+                "category": "industry",
+                "summary": "",
+                "threatLevel": "neutral",
+                "impact": [],
+                "action": "",
+                "subcategory": "funding_mna",
+                "subcategoryName": "融资并购"
+            },
+            {
+                "id": "2026-12-08-industry-24",
+                "title": "EU eases merger rules to help firms take on US, Chinese rivals",
+                "source": "Free Malaysia Today",
+                "date": "2026-12-08",
+                "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/eu-eases-merger-rules-to-help-firms-take-on-us-chinese-rivals",
+                "category": "industry",
+                "summary": "欧盟放宽合并规则以增强竞争力。",
+                "threatLevel": "high",
+                "impact": [
+                    "竞争格局",
+                    "市场趋势"
+                ],
+                "action": "关注政策变化对市场的影响",
+                "subcategory": "funding_mna",
+                "subcategoryName": "融资并购"
+            },
+            {
+                "id": "2026-12-08-industry-25",
+                "title": "EU adopts new merger guidelines",
+                "source": "Biztoc.com",
+                "date": "2026-12-08",
+                "url": "https://biztoc.com/x/c37196ec6e5f8877",
+                "category": "industry",
+                "summary": "欧盟通过新的合并指南，影响市场监管。",
+                "threatLevel": "medium",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注合并指南对加密行业的潜在影响。",
+                "subcategory": "funding_mna",
+                "subcategoryName": "融资并购"
+            },
+            {
+                "id": "2026-12-08-industry-26",
+                "title": "Pneumonia on a chest X-ray: what a good AUC hides, and what the model actually learnt",
+                "source": "R-bloggers.com",
+                "date": "2026-12-08",
+                "url": "https://www.r-bloggers.com/2026/12/pneumonia-on-a-chest-x-ray-what-a-good-auc-hides-and-what-the-model-actually-learnt/",
+                "category": "industry",
+                "summary": "",
+                "threatLevel": "neutral",
+                "impact": [],
+                "action": "",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-27",
+                "title": "Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Setur",
+                "source": "Biztoc.com",
+                "date": "2026-12-08",
+                "url": "https://biztoc.com/x/19521ac354aae2c3",
+                "category": "industry",
+                "summary": "SBI参与欧洲代币化结算平台Seturion的融资。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "投资机会"
+                ],
+                "action": "关注代币化结算技术的发展动态",
+                "subcategory": "funding_mna",
+                "subcategoryName": "融资并购",
+                "tickers": [
+                    "SBI",
+                    "Nasdaq",
+                    "Seturion"
+                ]
+            },
+            {
+                "id": "2026-12-08-industry-28",
+                "title": "Trackk to enter mutual funds after raising $8 million Series A",
+                "source": "Livemint",
+                "date": "2026-12-08",
+                "url": "https://www.livemint.com/companies/news/trackk-to-enter-mutual-funds-after-raising-8-million-series-a-11796550789530.html",
+                "category": "industry",
+                "summary": "Trackk完成800万美元A轮融资，进入共同基金市场。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "投资机会"
+                ],
+                "action": "关注共同基金市场动态",
+                "subcategory": "funding_mna",
+                "subcategoryName": "融资并购"
+            },
+            {
+                "id": "2026-12-08-industry-29",
+                "title": "Investing platform Trackk raises $8 million in Series A funding led by Z47",
+                "source": "BusinessLine",
+                "date": "2026-12-08",
+                "url": "https://www.thehindubusinessline.com/markets/investing-platform-trackk-raises-8-million-in-series-a-funding-led-by-z47/article71786320.ece",
+                "category": "industry",
+                "summary": "Trackk融资800万美元，影响行业动态。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "投资机会"
+                ],
+                "action": "关注市场融资动态，评估潜在影响。",
+                "subcategory": "funding_mna",
+                "subcategoryName": "融资并购"
+            },
+            {
+                "id": "2026-12-08-industry-30",
+                "title": "Central Bank to hold rate-setting meeting this week",
+                "source": "Hurriyet Daily News",
+                "date": "2026-12-08",
+                "url": "https://www.hurriyetdailynews.com/central-bank-to-hold-rate-setting-meeting-this-week-230237",
+                "category": "industry",
+                "summary": "中央银行将召开利率决策会议，可能影响市场趋势。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "监管影响"
+                ],
+                "action": "关注利率变化对市场的潜在影响",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-31",
+                "title": "Beyond the Transactional",
+                "source": "Inside Higher Ed",
+                "date": "2026-12-08",
+                "url": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/07/beyond-transactional",
+                "category": "industry",
+                "summary": "讨论了加密行业的趋势与发展。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-32",
+                "title": "Lloyds Lets Clients Explore Tokenization Via Digital Wallet",
+                "source": "pymnts.com",
+                "date": "2026-12-08",
+                "url": "https://www.pymnts.com/news/banking/2026/lloyds-lets-clients-explore-tokenization-via-digital-wallet/",
+                "category": "industry",
+                "summary": "Lloyds推出数字钱包以探索代币化。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注数字钱包技术发展动态。",
+                "subcategory": "custody_mpc_risk",
+                "subcategoryName": "托管与风险"
+            },
+            {
+                "id": "2026-12-08-industry-33",
+                "title": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
+                "source": "Biztoc.com",
+                "date": "2026-12-08",
+                "url": "https://biztoc.com/x/52d7d3eb203738e5",
+                "category": "industry",
+                "summary": "Lloyds推出区块链钱包用于代币化存款和货币市场基金。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注区块链技术在金融领域的应用动态。",
+                "subcategory": "custody_mpc_risk",
+                "subcategoryName": "托管与风险",
+                "tickers": [
+                    "Lloyds"
+                ]
+            },
+            {
+                "id": "2026-12-08-industry-34",
+                "title": "DBS launches tokenized physical gold from as little as 1 gram",
+                "source": "The Block",
+                "date": "2026-12-08",
+                "url": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+                "category": "industry",
+                "summary": "DBS推出代币化实物黄金，推动资产数字化。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注代币化资产的市场动态",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-35",
+                "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s se",
+                "source": "The Block",
+                "date": "2026-12-08",
+                "url": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
+                "category": "industry",
+                "summary": "马斯克表示比特币有时间应对量子威胁。",
+                "threatLevel": "high",
+                "impact": [
+                    "技术发展",
+                    "市场趋势"
+                ],
+                "action": "关注量子安全技术的发展动态",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照",
+                "tickers": [
+                    "BlackRock",
+                    "Coinbase"
+                ]
+            },
+            {
+                "id": "2026-12-08-industry-36",
+                "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
+                "source": "The Block",
+                "date": "2026-12-08",
+                "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+                "category": "industry",
+                "summary": "报道了椭圆曲线密码学的严重弱点。",
+                "threatLevel": "high",
+                "impact": [
+                    "技术发展",
+                    "竞争格局"
+                ],
+                "action": "关注技术安全性，评估潜在影响。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-08-industry-37",
+                "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clari",
+                "source": "The Block",
+                "date": "2026-12-08",
+                "url": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
+                "category": "industry",
+                "summary": "加密货币价格下跌对立法影响有限。",
+                "threatLevel": "medium",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注监管动态，评估潜在影响。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-08-industry-38",
+                "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
+                "source": "The Block",
+                "date": "2026-12-08",
+                "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+                "category": "industry",
+                "summary": "DTCC和Broadridge将实现链上代理投票。",
+                "threatLevel": "medium",
+                "impact": [
+                    "技术发展",
+                    "市场趋势"
+                ],
+                "action": "关注链上治理技术的进展。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-39",
+                "title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger ",
+                "source": "The Block",
+                "date": "2026-12-08",
+                "url": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+                "category": "industry",
+                "summary": "马斯克认为比特币有时间升级安全性。",
+                "threatLevel": "medium",
+                "impact": [
+                    "技术发展"
+                ],
+                "action": "关注比特币安全技术的进展",
+                "subcategory": "funding_mna",
+                "subcategoryName": "融资并购"
+            },
+            {
+                "id": "2026-12-08-industry-40",
+                "title": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds",
+                "source": "The Block",
+                "date": "2026-12-08",
+                "url": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
+                "category": "industry",
+                "summary": "Tom Lee批评市场对量子技术的恐慌反应。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势"
+                ],
+                "action": "",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照",
+                "tickers": [
+                    "Bitmine"
+                ]
+            },
+            {
+                "id": "2026-12-08-industry-41",
+                "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+                "source": "Decrypt",
+                "date": "2026-12-08",
+                "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+                "category": "industry",
+                "summary": "AI发现的椭圆曲线加密缺陷可能影响加密安全性。",
+                "threatLevel": "high",
+                "impact": [
+                    "技术发展",
+                    "竞争格局"
+                ],
+                "action": "关注加密技术的安全性变化",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-08-industry-42",
+                "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+                "source": "Decrypt",
+                "date": "2026-12-08",
+                "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+                "category": "industry",
+                "summary": "比特币大额转移引发关注",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注市场动态，评估影响",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-08-industry-43",
+                "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+                "source": "Decrypt",
+                "date": "2026-12-08",
+                "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+                "category": "industry",
+                "summary": "Binance因AI和量子安全威胁转移大量比特币。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注行业安全技术发展动态",
+                "subcategory": "custody_mpc_risk",
+                "subcategoryName": "托管与风险",
+                "tickers": [
+                    "Binance"
+                ]
+            },
+            {
+                "id": "2026-12-08-industry-44",
+                "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
+                "source": "Decrypt",
+                "date": "2026-12-08",
+                "url": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
+                "category": "industry",
+                "summary": "比特币价格反弹，但市场恐慌加剧。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注市场动态以调整策略。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-08-industry-45",
+                "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
+                "source": "Decrypt",
+                "date": "2026-12-08",
+                "url": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
+                "category": "industry",
+                "summary": "加密货币价格因谣言下跌，NSA介入。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注加密市场动态与技术进展",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-08-industry-46",
+                "title": "Instant payments and stablecoins: PNC - The Paypers",
+                "source": "Google News (stablecoin payment)",
+                "date": "2026-12-08",
+                "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMXh0RGFueXhOaTJmdWM3WUktNjRBVkhDTXBjQ1dSd1pLc3FESFcyLUpYZkhFQThyWE1ua00wV2oxUkMxcm1ZamFlMENMeW1FV3RPby13UUxsTWVmZEQ5cE10MTdWUUN2WEhCdEhYTndCcFNJN1RkNHo0UlZNcDgyNkhqaTA2aGpfTmtPU3RfaXZOcW5LcGZkOWlvMHMzZ01BVk1OZWJFekxINlp0YXFnb2hrM3VmX25SZ0lvQjJFVVlxVWJUT2xla1JIdkk?oc=5",
+                "category": "industry",
+                "summary": "报道涉及即时支付和稳定币的动态。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注稳定币支付技术的进展。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-12-08-industry-47",
+                "title": "DCS and ONEstore Global Launch Stablecoin Payments for Gamers in 122 Countries - FF News",
+                "source": "Google News (stablecoin payment)",
+                "date": "2026-12-08",
+                "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdGh2R05rLVI0SDUySk14Q0I4Z1I3Q2puNV94akRqeXVqQXdVMkVEZDZ4RUZLdzEzQS1HSG5GdzR5OGhuSmdYenNGUFl4b1BDQkJUMlFLQ3ZsYmVfU0lhd0J3T1RFUWZWN0hhaWpXcUpUa3d6T2tlQUdMWlN1eWx5OTliMFVidXVMMi1JUXVaQUVwanFESHc?oc=5",
+                "category": "industry",
+                "summary": "DCS与ONEstore在122国推出稳定币支付服务。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "技术发展",
+                    "竞争格局"
+                ],
+                "action": "关注稳定币支付的市场动态",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-12-08-industry-48",
+                "title": "$5 Million Just To Get Started: Two Big Questions Loom For CUs As NCUA Finalizes Stablecoin Rules - ",
+                "source": "Google News (stablecoin payment)",
+                "date": "2026-12-08",
+                "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1RIdnNZMnNBbU9sVXExcXc5RHdmLWdmamhoNm13cVpQWUc4R2RzRGxnNms3UTlSUjZKN0FzLVdWUzRsVURBY1haeHZFMXQzQ2djdVN0dGlrSGk5UWwwU19kVHJTZzlGeHpOdm91M09BM2ZWRm92SUpUa19xck1ndzJucDNBZFlxZ2J3dGg0QXFIN2xVNEU3M2J6UmU2eDA3Zl8zVEotYXZaeUhUdF9qVFNDbnFTY2hydFo5dFlEWU8xbXRaNmMwSnR6aUI?oc=5",
+                "category": "industry",
+                "summary": "NCUA 完成稳定币规则，影响行业发展。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注稳定币监管动态，调整合规策略。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-12-08-industry-49",
+                "title": "DCS lets South Korean gamers pay with stablecoins on ONEstore - Asian Banking & Finance",
+                "source": "Google News (stablecoin payment)",
+                "date": "2026-12-08",
+                "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkhDQlN1T0FZR1pTdnc5UGQzOUlzTlc0UklaMi1QWEtkMG5qcEtYTGItQXdGWGlCanphLVVkeDhTcFUtb3pLOFlpWjZoZjRHWHZwdUEtbTJfUG1qcFhFampMRVl3Vi0zSUFOeDNkNFlSWGxRUVBwVDgtZ2tTUnUxYk40WHk3OVhLblRtQXVDRW8zY0NTTkJUZ3JieVRYZFh5ZV9RSEM5ZFlmT213?oc=5",
+                "category": "industry",
+                "summary": "DCS允许韩国玩家使用稳定币支付。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注稳定币支付的市场动态。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-12-08-industry-50",
+                "title": "Which Blockchain Should a Financial Institution Use for Tokenization? A Six-Point Framework - Financ",
+                "source": "Google News (crypto custody institution)",
+                "date": "2026-12-08",
+                "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd2VQTk82YXVkSU8zVHl5bHJOd210SjRqeXpRTW1DUjF3SnpDc0RYS2Q2U2xsSm1XRlZRNTFWSF96NlVYbzVOa2d3VTVraFprT3ctcTlaTnIyTERtQWVpYm4yQnhYRkVhc1h4ZVROTHFYdjRSTzFxZHhIdXB4TU1pWG5HUFQ5Z2JyNlljS2ZFSlc2THBWV3NZWGxTY1p5VS1la1p5bFFCTzZMSzZuWXR5V0ZmWmdJeWY4d0lzVFRlYkVSUzZvaGNUMDJ4cjV4ZzE4cGRVakItQkUzZw?oc=5",
+                "category": "industry",
+                "summary": "探讨金融机构的代币化区块链选择",
+                "threatLevel": "medium",
+                "impact": [
+                    "技术发展",
+                    "市场趋势"
+                ],
+                "action": "关注区块链技术发展动态",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-08-industry-51",
+                "title": "Aracore, Rudiq explore stablecoin settlement for institutions - Tech in Asia",
+                "source": "Google News (stablecoin settlement)",
+                "date": "2026-12-08",
+                "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTXhvYS1abVlhMlRMa3FiSUFrTk12bG1oR05Rb1ExQzZEWkswbDNHVWphVkVkUHl0RldGSFU2NjFhS1FROW1LRmNWRWVRdVNFQjAzUVJpb1FscWtJSnJiYk9GeUVzNEdQc1RyTF81LWxmc2x5azM4dlV6Vi0zRnNzY1pMYWlyemg3WGVsSWlsVnZvQQ?oc=5",
+                "category": "industry",
+                "summary": "Aracore和Rudiq探索机构稳定币结算方案。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注稳定币结算技术的发展动态。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付",
+                "tickers": [
+                    "Aracore",
+                    "Rudiq"
+                ]
+            }
+        ],
+        "stats": {
+            "totalThreats": 1,
+            "highThreats": 0,
+            "mediumThreats": 1,
+            "lowThreats": 0,
+            "competitorUpdates": 1,
+            "customerUpdates": 0,
+            "industryUpdates": 52
+        },
+        "dailySummary": {
+            "competitorThreat": "今日最大的竞争威胁来自支付公司iChange，该公司因12月4日的网络安全事件导致卡服务仍处于中断状态。这一事件可能影响其用户信任和市场份额，进而对其他稳定币和支付服务公司构成间接压力。建议相关企业加强网络安全防护，提升系统韧性，并在客户沟通上保持透明，以维护用户信任。同时，考虑借此机会优化服务，吸引因iChange服务中断而流失的客户。",
+            "industryTrend": "今日稳定币行业的主要热点集中在国际市场的扩展和监管动态上。根据BIS报告，3000亿美元的稳定币市场大部分位于美国以外，表明全球需求正在上升。同时，英国启动的数字资产路线图将推动相关监管政策的落实，可能为稳定币的合规发展提供新机遇。值得关注的是，随着以太坊的警告及NSA对AI加密研究的潜在限制，行业监管环境可能趋严。这些变化将影响稳定币的托管与支付基础设施，促使行业参与者加快合规进程，以适应不断变化的市场和政策环境。"
+        },
+        "highlights": {
+            "competitors": [
+                {
+                    "id": "2026-12-08-competitor-0",
+                    "title": "Payments firm iChange says card services still down after Dec 4 cybersecurity incident",
+                    "source": "CNA",
+                    "date": "2026-12-08",
+                    "url": "https://www.channelnewsasia.com/singapore/ichange-card-services-cybersecurity-payments-6609166",
+                    "category": "competitor",
+                    "summary": "支付公司iChange因网络安全事件服务中断。",
+                    "threatLevel": "medium",
+                    "impact": [
+                        "客户争夺",
+                        "市场定价"
+                    ],
+                    "action": "关注竞争对手的恢复进展。",
+                    "tickers": [
+                        "iChange"
+                    ]
+                }
+            ],
+            "clients": [],
+            "industry": [
+                {
+                    "id": "2026-12-08-industry-0",
+                    "title": "Viewpoint: Claims Capabilities Matter When Choosing an Underwriting Partner",
+                    "source": "Insurance Journal",
+                    "date": "2026-12-08",
+                    "url": "https://www.insurancejournal.com/news/national/2026/12/07/894711.htm",
+                    "category": "industry",
+                    "summary": "选择承保伙伴时需考虑能力。",
+                    "threatLevel": "medium",
+                    "impact": [
+                        "市场趋势",
+                        "技术发展"
+                    ],
+                    "action": "关注承保能力对市场的影响。",
+                    "subcategory": "other",
+                    "subcategoryName": "其他"
+                },
+                {
+                    "id": "2026-12-08-industry-1",
+                    "title": "BIS Says $300 Billion Stablecoin Market Is Mostly Outside US",
+                    "source": "pymnts.com",
+                    "date": "2026-12-08",
+                    "url": "https://www.pymnts.com/cryptocurrency/2026/bis-says-300-billion-stablecoin-market-is-mostly-outside-us/",
+                    "category": "industry",
+                    "summary": "BIS报告指出稳定币市场主要在美国之外。",
+                    "threatLevel": "high",
+                    "impact": [
+                        "市场趋势",
+                        "竞争格局"
+                    ],
+                    "action": "关注稳定币市场动态，调整策略。",
+                    "subcategory": "stablecoin_payments",
+                    "subcategoryName": "稳定币支付"
+                },
+                {
+                    "id": "2026-12-08-industry-2",
+                    "title": "The Real Reason Bitcoin is Being Taken Down (And Who’s Behind It)",
+                    "source": "Naturalnews.com",
+                    "date": "2026-12-08",
+                    "url": "https://www.naturalnews.com/2026-12-07-the-real-reason-bitcoin-being-taken-down.html",
+                    "category": "industry",
+                    "summary": "比特币被打压的原因分析",
+                    "threatLevel": "medium",
+                    "impact": [
+                        "市场趋势",
+                        "竞争格局"
+                    ],
+                    "action": "关注市场动态与监管变化",
+                    "subcategory": "other",
+                    "subcategoryName": "其他"
+                }
+            ]
+        }
+    },
+    {
         "date": "2026-12-07",
         "title": "稳定币行业日报",
         "file": "reports/daily/daily_brief_2026-12-07.md",
@@ -91346,828 +92351,6 @@ const dailyReports = [
                     "action": "",
                     "subcategory": "other",
                     "subcategoryName": "其他"
-                }
-            ]
-        }
-    },
-    {
-        "date": "2026-09-08",
-        "title": "稳定币行业日报",
-        "file": "reports/daily/daily_brief_2026-09-08.md",
-        "newsItems": [
-            {
-                "id": "2026-09-08-industry-0",
-                "title": "How do you keep a deer water trough clean?",
-                "source": "Lifesciencesworld.com",
-                "date": "2026-09-08",
-                "url": "https://www.lifesciencesworld.com/how-do-you-keep-a-deer-water-trough-clean/",
-                "category": "industry",
-                "summary": "",
-                "threatLevel": "neutral",
-                "impact": [],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-1",
-                "title": "‘White hats’ take 4000 BTC from Liquid, ETFs see best week of 2026: Hodler’s Digest",
-                "source": "Cointelegraph",
-                "date": "2026-09-08",
-                "url": "https://cointelegraph.com/magazine/white-hats-take-4000-btc-from-liquid-btc-etfs-best-week-of-2026-hodlers-digest",
-                "category": "industry",
-                "summary": "白帽黑客从Liquid提取比特币的新闻。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注市场动态和安全事件。",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-2",
-                "title": "Bitcoin network says $320 million stolen in latest crypto hack",
-                "source": "Bloomberg",
-                "date": "2026-09-08",
-                "url": "https://www.bloomberg.com/news/articles/2026-09-07/bitcoin-network-says-320-million-stolen-in-latest-crypto-hack",
-                "category": "industry",
-                "summary": "比特币网络遭遇3.2亿美元黑客攻击。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注加密安全政策的变化",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-08-industry-3",
-                "title": "Bitcoin sidechain Liquid pauses after purported ‘white hats’ withdraw $320M in BTC",
-                "source": "Cointelegraph",
-                "date": "2026-09-08",
-                "url": "https://cointelegraph.com/news/liquid-network-pauses-320m-bitcoin-withdrawal",
-                "category": "industry",
-                "summary": "比特币侧链Liquid暂停，涉及资金安全问题。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注侧链技术对市场的影响",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-4",
-                "title": "Asia Fintech Forum 2026 to Convene Regulators, Bankers and Fintech Leaders in Kuala Lumpur on 2 Octo",
-                "source": "BusinessLine",
-                "date": "2026-09-08",
-                "url": "https://www.thehindubusinessline.com/brandhub/pr-release/asia-fintech-forum-2026-to-convene-regulators-bankers-and-fintech-leaders-in-kuala-lumpur-on-2-october/article71437282.ece",
-                "category": "industry",
-                "summary": "亚太金融科技论坛将讨论加密监管问题。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注监管动态，调整合规策略。",
-                "subcategory": "funding_mna",
-                "subcategoryName": "融资并购"
-            },
-            {
-                "id": "2026-09-08-industry-5",
-                "title": "HyperLabs redeems 433K HYPE after 7-day unstaking period",
-                "source": "Crypto Briefing",
-                "date": "2026-09-08",
-                "url": "https://cryptobriefing.com/hyperlabs-433k-hype-staking-yield/",
-                "category": "industry",
-                "summary": "HyperLabs 在解除质押后赎回 HYPE 代币。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势"
-                ],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-6",
-                "title": "mcp-server-agentpay added to PyPI",
-                "source": "Pypi.org",
-                "date": "2026-09-08",
-                "url": "https://pypi.org/project/mcp-server-agentpay/",
-                "category": "industry",
-                "summary": "mcp-server-agentpay被添加到PyPI，涉及区块链基础设施。",
-                "threatLevel": "medium",
-                "impact": [
-                    "技术发展"
-                ],
-                "action": "关注区块链基础设施的技术进展",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-7",
-                "title": "Binance Square adds Stock tab for market insights and discussions",
-                "source": "Crypto Briefing",
-                "date": "2026-09-08",
-                "url": "https://cryptobriefing.com/binance-square-stock-tab-market-insights/",
-                "category": "industry",
-                "summary": "Binance Square新增股票标签以提供市场洞察和讨论。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注市场动态，调整策略以应对竞争。",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-8",
-                "title": "Jensen Huang Saya AGI Has Arrived, Here’s What Crypto Bettors Think OpenAI Will Announce Before 2027",
-                "source": "Biztoc.com",
-                "date": "2026-09-08",
-                "url": "https://biztoc.com/x/20f2c4eb0e1ea54d",
-                "category": "industry",
-                "summary": "Jensen Huang谈及AGI与加密行业的关系",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注AGI对加密行业的潜在影响",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-08-industry-9",
-                "title": "Awen Network sets September 21 deadline for $STPT to $AWE migration",
-                "source": "Crypto Briefing",
-                "date": "2026-09-08",
-                "url": "https://cryptobriefing.com/awe-network-stpt-awe-migration-deadline/",
-                "category": "industry",
-                "summary": "Awen Network 设置了代币迁移的截止日期。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注代币迁移对市场的影响。",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-10",
-                "title": "Sunrise lists Arbitrum’s ARB token on Solana via Wormhole NTT",
-                "source": "Crypto Briefing",
-                "date": "2026-09-08",
-                "url": "https://cryptobriefing.com/sunrise-lists-arb-solana-wormhole-ntt/",
-                "category": "industry",
-                "summary": "Sunrise通过Wormhole在Solana上上市ARB代币。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注跨链技术的发展动态",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-11",
-                "title": "Capital B acquires 376 BTC for €25.3 million, total holdings reach 3,521 BTC",
-                "source": "Crypto Briefing",
-                "date": "2026-09-08",
-                "url": "https://cryptobriefing.com/capital-b-acquires-376-btc-treasury/",
-                "category": "industry",
-                "summary": "Capital B 收购比特币，持有量增加。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "投资机会"
-                ],
-                "action": "关注比特币市场动态，评估投资机会。",
-                "subcategory": "funding_mna",
-                "subcategoryName": "融资并购"
-            },
-            {
-                "id": "2026-09-08-industry-12",
-                "title": "Crypto vs gold vs stocks: Where should investors put money? Experts answer",
-                "source": "Business Standard",
-                "date": "2026-09-08",
-                "url": "https://www.business-standard.com/markets/news/crypto-vs-gold-vs-stocks-where-should-investors-put-money-experts-answer-126090700080_1.html",
-                "category": "industry",
-                "summary": "专家讨论投资选择，涉及加密货币市场趋势。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "投资机会"
-                ],
-                "action": "关注市场动态以调整策略。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-08-industry-13",
-                "title": "Claret Capital closes €575M Fund IV for European growth debt",
-                "source": "The Next Web",
-                "date": "2026-09-08",
-                "url": "https://thenextweb.com/news/claret-capital-fund-iv-575m-final-close",
-                "category": "industry",
-                "summary": "Claret Capital完成融资，促进欧洲增长债务市场发展。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "投资机会"
-                ],
-                "action": "关注欧洲市场融资动态，评估潜在影响。",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-14",
-                "title": "Breaking: Bathla stands down staff as it faces collapse",
-                "source": "ABC News (AU)",
-                "date": "2026-09-08",
-                "url": "https://www.abc.net.au/news/2026-09-07/bathla-group-stands-down-staff-as-it-faces-collapse/107123318",
-                "category": "industry",
-                "summary": "Bathla面临倒闭，影响加密行业动态。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注市场变化，评估潜在影响",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-15",
-                "title": "MathKernel: An evidence-aware multi-engine mathematics kernel and MCP server",
-                "source": "Github.com",
-                "date": "2026-09-08",
-                "url": "https://github.com/Staatsgeheim/MathKernel",
-                "category": "industry",
-                "summary": "MathKernel 提供数学内核技术的进展。",
-                "threatLevel": "medium",
-                "impact": [
-                    "技术发展"
-                ],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-16",
-                "title": "Why are deer only moving at night?",
-                "source": "Lifesciencesworld.com",
-                "date": "2026-09-08",
-                "url": "https://www.lifesciencesworld.com/why-are-deer-only-moving-at-night/",
-                "category": "industry",
-                "summary": "",
-                "threatLevel": "neutral",
-                "impact": [],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-17",
-                "title": "We are looking at opportunities to enter the tokenised assets market in India: Equiniti CEO",
-                "source": "BusinessLine",
-                "date": "2026-09-08",
-                "url": "https://www.thehindubusinessline.com/markets/we-are-looking-at-opportunities-to-enter-the-tokenised-assets-market-in-india-equiniti-ceo/article71435243.ece",
-                "category": "industry",
-                "summary": "Equiniti CEO 表示关注印度代币化资产市场机会。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "投资机会"
-                ],
-                "action": "关注印度市场动态，评估进入机会。",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-18",
-                "title": "A short gamma-ray burst has looked since 2006 like it went off in empty space, and archival Webb ima",
-                "source": "Space Daily",
-                "date": "2026-09-08",
-                "url": "https://spacedaily.com/s-a-short-gamma-ray-burst-has-looked-since-2006-like-it-went-off-in-empty-space-and-archival-webb-images-have-now-turned-up-a-faint-galaxy-two-arcseconds-away-that-if-it-is-the-bursts-real-home-would/",
-                "category": "industry",
-                "summary": "",
-                "threatLevel": "neutral",
-                "impact": [],
-                "action": "",
-                "subcategory": "funding_mna",
-                "subcategoryName": "融资并购"
-            },
-            {
-                "id": "2026-09-08-industry-19",
-                "title": "Demutualisation: The driver behind stock exchange IPOs",
-                "source": "The Times of India",
-                "date": "2026-09-08",
-                "url": "https://economictimes.indiatimes.com/markets/stocks/news/demutualisation-the-driver-behind-stock-exchange-ipos/articleshow/133857836.cms",
-                "category": "industry",
-                "summary": "股票交易所的去互助化趋势影响市场动态。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注股票市场动态对加密行业的影响",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-20",
-                "title": "Temasek emerges as sole contender for $100 million Blue Tokai stake",
-                "source": "Livemint",
-                "date": "2026-09-08",
-                "url": "https://www.livemint.com/companies/blue-tokai-temasek-tpg-chryscapital-blue-tokai-coffee-roasters-specialty-coffee-premium-coffee-caf-market-11788747642378.html",
-                "category": "industry",
-                "summary": "Temasek正在竞标Blue Tokai的股份。",
-                "threatLevel": "medium",
-                "impact": [
-                    "投资机会",
-                    "市场趋势"
-                ],
-                "action": "关注投资动态以把握市场机会",
-                "subcategory": "other",
-                "subcategoryName": "其他",
-                "tickers": [
-                    "Temasek",
-                    "Blue Tokai"
-                ]
-            },
-            {
-                "id": "2026-09-08-industry-21",
-                "title": "Revisiting Last Week: Rescue, Relief and Recovery",
-                "source": "Khabarhub.com",
-                "date": "2026-09-08",
-                "url": "https://english.khabarhub.com/2026/07/566785/",
-                "category": "industry",
-                "summary": "文章讨论了加密行业的救助与恢复动态。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注行业动态以调整策略",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-22",
-                "title": "Spot bitcoin ETFs pull in $987 million last week as institutional demand recovers",
-                "source": "Biztoc.com",
-                "date": "2026-09-08",
-                "url": "https://biztoc.com/x/61436434b4a76346",
-                "category": "industry",
-                "summary": "机构对比特币ETF的需求回升，反映市场趋势。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "投资机会"
-                ],
-                "action": "关注机构投资动态，调整市场策略。",
-                "subcategory": "custody_mpc_risk",
-                "subcategoryName": "托管与风险"
-            },
-            {
-                "id": "2026-09-08-industry-23",
-                "title": "Drivers of economic transformation (1)",
-                "source": "The Punch",
-                "date": "2026-09-08",
-                "url": "https://punchng.com/drivers-of-economic-transformation-1/",
-                "category": "industry",
-                "summary": "探讨经济转型的驱动因素",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-24",
-                "title": "Bitcoin-based Liquid Network says $320 million withdrawn in hack",
-                "source": "CNA",
-                "date": "2026-09-08",
-                "url": "https://www.channelnewsasia.com/business/bitcoin-based-liquid-network-says-320-million-withdrawn-in-hack-6366511",
-                "category": "industry",
-                "summary": "比特币基础设施遭遇黑客攻击，损失严重。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注安全性提升和风险管理",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-25",
-                "title": "20% off $30, $60 & $100 Nintendo eShop Cards @ Coles (In-Store Only)",
-                "source": "Ozbargain.com.au",
-                "date": "2026-09-08",
-                "url": "https://www.ozbargain.com.au/node/974145",
-                "category": "industry",
-                "summary": "",
-                "threatLevel": "neutral",
-                "impact": [],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-26",
-                "title": "black-market-sdk added to PyPI",
-                "source": "Pypi.org",
-                "date": "2026-09-08",
-                "url": "https://pypi.org/project/black-market-sdk/",
-                "category": "industry",
-                "summary": "黑市SDK的出现可能影响加密行业安全性。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注黑市工具对行业的潜在影响",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-27",
-                "title": "Hanwha builds tokenized securities platform on Avalanche as South Korea rewrites its digital asset r",
-                "source": "Crypto Briefing",
-                "date": "2026-09-08",
-                "url": "https://cryptobriefing.com/hanwha-tokenized-securities-avalanche-south-korea/",
-                "category": "industry",
-                "summary": "韩华在Avalanche上建立代币化证券平台，反映韩国数字资产监管新动态。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注韩国数字资产监管变化",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-28",
-                "title": "DBS, Citi say they completed first weekend USD payment between Singapore and US via tokenized deposi",
-                "source": "The Block",
-                "date": "2026-09-08",
-                "url": "https://www.theblock.co/news/business/2026-09-07-dbs-citi-say-they-completed-first-weekend-usd-payment-between-singapore-and-us-via-tokenized-deposits-413689",
-                "category": "industry",
-                "summary": "DBS和Citi完成了新加坡与美国之间的跨境美元结算。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展",
-                    "竞争格局"
-                ],
-                "action": "关注跨境支付技术的发展动态。",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付",
-                "tickers": [
-                    "DBS",
-                    "Citi"
-                ]
-            },
-            {
-                "id": "2026-09-08-industry-29",
-                "title": "Brazilian Banks Expand Crypto Offerings as Regulation Takes Hold",
-                "source": "Decrypt",
-                "date": "2026-09-08",
-                "url": "https://decrypt.co/377621/brazilian-banks-expand-crypto-offerings",
-                "category": "industry",
-                "summary": "巴西银行扩大加密产品，监管逐步落实。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注巴西市场的监管变化和机会",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照",
-                "tickers": [
-                    "Itaú",
-                    "Nubank",
-                    "Banco do Brasil"
-                ]
-            },
-            {
-                "id": "2026-09-08-industry-30",
-                "title": "Middle East Crypto Activity Triples to $350 Billion Amid Ongoing Conflict, Report Finds",
-                "source": "Decrypt",
-                "date": "2026-09-08",
-                "url": "https://decrypt.co/377597/middle-east-crypto-activity-350-billion",
-                "category": "industry",
-                "summary": "中东地区加密货币活动因冲突而增加。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注中东市场动态，评估潜在机会。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-08-industry-31",
-                "title": "Harmony Cites AI Threats in Proposed Blockchain Shutdown",
-                "source": "Decrypt",
-                "date": "2026-09-08",
-                "url": "https://decrypt.co/377579/harmony-ai-threats-blockchain-shutdown",
-                "category": "industry",
-                "summary": "Harmony计划关闭区块链并转型AI视频业务。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注区块链转型趋势，评估影响。",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-08-industry-32",
-                "title": "Bitcoin Starts the Week Flat, But Chainlink Is Flying—Here's Why",
-                "source": "Decrypt",
-                "date": "2026-09-08",
-                "url": "https://decrypt.co/377566/bitcoin-starts-flat-chainlink-price-flying",
-                "category": "industry",
-                "summary": "Chainlink 与银行区块链结算合作进展显著。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注区块链支付技术的演变",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付",
-                "tickers": [
-                    "Chainlink",
-                    "Bottomline"
-                ]
-            },
-            {
-                "id": "2026-09-08-industry-33",
-                "title": "Irish Gangs Are Renting Private Vaults to Hide Crypto Keys",
-                "source": "Decrypt",
-                "date": "2026-09-08",
-                "url": "https://decrypt.co/377546/irish-gangs-are-renting-private-vaults-to-hide-crypto-keys",
-                "category": "industry",
-                "summary": "爱尔兰黑帮租用保险箱隐藏加密密钥。",
-                "threatLevel": "medium",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注加密货币安全监管动态",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-08-industry-34",
-                "title": "WasabiCard Scales Global Creator Payouts with Stablecoin-Powered Infrastructure - FF News",
-                "source": "Google News (stablecoin payment)",
-                "date": "2026-09-08",
-                "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWllWbGRma3k0RHFOWENkV3BxR2lDa3VDU2Y3cXZmU3FKcm9MR3BtSWpBanJQcmFid2NGQWJITTZWUkVaNVNWajktZTNXb0x1Zlo0TVoyd0tKU3JpRmN5SktvTXBuMHRVcTlvTC0wRGVGWkxaOFB3cDcxOUszeFNrejJzUWMtYkNBSTdSaFpQS21scHJ3eHNCZS1lWXNpcXk3cm40Tkdn?oc=5",
-                "category": "industry",
-                "summary": "WasabiCard 利用稳定币基础设施扩大创作者支付规模。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注稳定币在支付领域的应用趋势。",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            },
-            {
-                "id": "2026-09-08-industry-35",
-                "title": "Fipto and Circle Payments Network: Regulated Stablecoin-Powered Payouts from Europe to Latin America",
-                "source": "Google News (stablecoin payment)",
-                "date": "2026-09-08",
-                "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYWFjQWp5Y2hkWEwxUWhlMUhHaDQyUHNtN3h1WHBLbGw0VHlXLV9IdFR1MTRSa0tvRzFLbi1TTEVXT0gyWWs0bEhPaHhOLW82SFREc0VLdFFXZ0JMSXRyVGl0akVJaGszSk5GSllvMkc0QjRQeDRHU0ZRYnVSRmV5Uzg1U3JUczJobl82aHJBTVpoTjcxbzZJNzd5OERycE1CaW1jTDRtN2NkaU9CdlJvOHRKY2R4WEtsUmF4OERB?oc=5",
-                "category": "industry",
-                "summary": "Fipto与Circle合作推动稳定币支付业务。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注稳定币支付市场动态",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付",
-                "tickers": [
-                    "Fipto",
-                    "Circle"
-                ]
-            },
-            {
-                "id": "2026-09-08-industry-36",
-                "title": "Ethereum's EIP-8141 Would Let You Pay Gas Fees in Stablecoins Instead of ETH. Will It Actually Launc",
-                "source": "Google News (stablecoin payment)",
-                "date": "2026-09-08",
-                "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNTY1cS1sdnJscGwwSzVHYVk0QVR0MV96Y1h5bzFGZUp2YXo5dmhaWENhWTU0N1J1eUtsdDlUU0JSMnhJcm1CZFFhalRTemU0MVhOdTEwTmJJWl8waUxpT0poX2RuRkdZVjJhNTExSVVaR3M5TUdYRS1PSzNjSDFEVllPWlhlcnFKbjU3TzY4Qkhjc0Nvd3hWTGVDN1FQWWk0Q3lEQmEwakJoRXBFODcxbm9FVnpjbTIwWFhBNjE3aFJNZjJEMFhENnBma3F2M29kcDUyd2RFX2VQRTVZSEhZUk1LcEtCWTBZX1Uta1ZDZ21fMVFpQUJIUUp2bUxySmR6cGpsTm9mcDBjQQ?oc=5",
-                "category": "industry",
-                "summary": "以稳定币支付以太坊燃料费的提案。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注稳定币在支付领域的应用进展。",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            },
-            {
-                "id": "2026-09-08-industry-37",
-                "title": "Ethereum Plans to Allow Stablecoin Gas Payments: Will ETH Demand Be Weakened? - 深潮TechFlow",
-                "source": "Google News (stablecoin payment)",
-                "date": "2026-09-08",
-                "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UZEtKa05jRHhYWWtfOUNrTzVZWTdUd0ZqSnNqcEVmNlZFM1pBaDhXZWxIREM1dHRvbU1XcGR1QkdKT09JTVBPVEdNVzYwZEZ5NkNmc3F2MTYtWExD?oc=5",
-                "category": "industry",
-                "summary": "以太坊计划允许稳定币支付燃料费，影响ETH需求。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展",
-                    "竞争格局"
-                ],
-                "action": "关注稳定币支付对市场的影响。",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            },
-            {
-                "id": "2026-09-08-industry-38",
-                "title": "Swiss stablecoin project enters testing phase, adds SIX and TWINT as partners - Global Banking & Fin",
-                "source": "Google News (stablecoin payment)",
-                "date": "2026-09-08",
-                "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0hlc2ZiTWFUb1VxalN3MU00OHlIb1BNVUpfcHc2Nzk0UExaNjZ3Nk5xZDVRcS0zUkdKdUFXa3QtUVlEUjVTY3J3SUtTZ3M1ZTU2Wkc5cXE3TEY4aFBLNG5LSDk0V1JRVlBnV0cxXzJGOVdzQ2l6WlpKY0lhc29iN2stS2RzOG83XzlUNGxPR0x3NXJmY3NJckVIRHdCVHhHU0xZ?oc=5",
-                "category": "industry",
-                "summary": "瑞士稳定币项目进入测试阶段，新增合作伙伴。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注稳定币市场动态，评估潜在影响。",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付",
-                "tickers": [
-                    "SIX",
-                    "TWINT"
-                ]
-            },
-            {
-                "id": "2026-09-08-industry-39",
-                "title": "What DBS & Citi’s Tokenized Move Means for Stablecoin Payments - OneSafe",
-                "source": "Google News (stablecoin payment)",
-                "date": "2026-09-08",
-                "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWldxTVFQYjF3Wi03QkJ0WjRhdGFSZTJ4b21sMERrcWxyblZsWnhoYkZqa3gzVXFWVnB0aGxtZlB5YmxvVmcxUG05Q1AzZWViZk91SDFuTGlJUDMtdWpaZEJOQXpUaVkyWHFNTHBCZkR4TWxpSUhocXJkSDllLXYyNQ?oc=5",
-                "category": "industry",
-                "summary": "DBS和Citi的代币化举措影响稳定币支付市场。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展",
-                    "竞争格局"
-                ],
-                "action": "关注稳定币支付的技术进展与市场动态",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付",
-                "tickers": [
-                    "DBS",
-                    "Citi"
-                ]
-            },
-            {
-                "id": "2026-09-08-industry-40",
-                "title": "Stablecoins, Crypto Dominate Digital Assets Thoughts Of The Week - crowdfundinsider.com",
-                "source": "Google News (stablecoin settlement)",
-                "date": "2026-09-08",
-                "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOHJUWU5vc3FVSUJobzlRSmRGZk9mMFlUaC1rTXh2UHVHUXdRVHRIRHFMTXJJOFVTcEdjVXN0NzVNYzNBUGFxODN4RnpRSV9NRHBWM2Jfd3ppaWRpbDVPVTBkSm1wOUVDam5ZdWZReUFLOEZGdUxOSkQtTHZ4Z1R6dExST3NXQVNVclRxRHhvU29JbERhcmpRVXZ6dTM5Zi10elJuOFoyRTV5Vl9qa1JxMXZR?oc=5",
-                "category": "industry",
-                "summary": "稳定币和加密货币在数字资产中的主导地位引发关注。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "监管影响"
-                ],
-                "action": "关注稳定币监管政策变化",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-08-industry-41",
-                "title": "Hotcoin Officially Launches TradFi, Enabling 24/7 Trading of U.S. Stock-Linked Products with Stablec",
-                "source": "Google News (stablecoin settlement)",
-                "date": "2026-09-08",
-                "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNY2ZldkpmbEh0MXhBODFvV1h0UHFYOURpeHRLcGxYU1BlTUVXOHZMVDR0VXBxdjFaTUxpbXFGTGswOHZYNGF1Qkp3VGZuZkxSbHY1ZFRCSTBEQXJRMnVjSWpYQnFlUWdrUjdnMUp0UEFFWS1PU2xBYjdWakc3U09pWXl3dDQ4by1JaVhYMWd5aEQxMDhYbTdlQlNJeFBqS2tIMUxLLTI3RFNGSGJJd092WF9hN0c3Mkg2ejFCTEt5djBFUXp3WURGeE9KWXFHZWVoc2VfT3JlTkhiZVBNUGs0SkdKR0JHS1o5bFNHbjg4ancyUUM3OGxicWVUR1I4UkEwZTNHYW1RalNVZWlQME13dQ?oc=5",
-                "category": "industry",
-                "summary": "Hotcoin推出稳定币交易美股产品。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注稳定币在传统金融中的应用",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            },
-            {
-                "id": "2026-09-08-industry-42",
-                "title": "Stablecoins Cannot Bypass Banks: The Real Bottleneck to Scaling Is Regulated Banking Infrastructure ",
-                "source": "Google News (stablecoin settlement)",
-                "date": "2026-09-08",
-                "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JNXplcjFBbEZNbW1Ydnp6TXQySEtzeUJaUDhxRHZqVlRJVWRHYll1UHNOTjg3TGVhVlNlRXhsWjZydW5FSFlFdWtscF9EYWlNVV9heUpLeWZXUEdY?oc=5",
-                "category": "industry",
-                "summary": "稳定币的发展受限于银行基础设施",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注银行监管政策变化",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            }
-        ],
-        "stats": {
-            "totalThreats": 0,
-            "highThreats": 0,
-            "mediumThreats": 0,
-            "lowThreats": 0,
-            "competitorUpdates": 0,
-            "customerUpdates": 0,
-            "industryUpdates": 43
-        },
-        "dailySummary": {
-            "competitorThreat": "今日暂无竞争对手相关动态。",
-            "industryTrend": "今日行业热点主要集中在比特币网络的安全问题上，尤其是Liquid侧链因黑客攻击导致320亿美元的资金被盗，随后暂停运营。这一事件突显了加密资产托管和支付基础设施的脆弱性，可能促使行业对安全性的重视加剧。同时，亚太金融科技论坛的召开也预示着监管讨论将成为重要趋势，可能影响稳定币的合规性和市场接受度。随着对安全和合规性的关注加深，稳定币行业可能会加速推动更加稳健的托管解决方案和风险管理机制。"
-        },
-        "highlights": {
-            "competitors": [],
-            "clients": [],
-            "industry": [
-                {
-                    "id": "2026-09-08-industry-0",
-                    "title": "How do you keep a deer water trough clean?",
-                    "source": "Lifesciencesworld.com",
-                    "date": "2026-09-08",
-                    "url": "https://www.lifesciencesworld.com/how-do-you-keep-a-deer-water-trough-clean/",
-                    "category": "industry",
-                    "summary": "",
-                    "threatLevel": "neutral",
-                    "impact": [],
-                    "action": "",
-                    "subcategory": "other",
-                    "subcategoryName": "其他"
-                },
-                {
-                    "id": "2026-09-08-industry-1",
-                    "title": "‘White hats’ take 4000 BTC from Liquid, ETFs see best week of 2026: Hodler’s Digest",
-                    "source": "Cointelegraph",
-                    "date": "2026-09-08",
-                    "url": "https://cointelegraph.com/magazine/white-hats-take-4000-btc-from-liquid-btc-etfs-best-week-of-2026-hodlers-digest",
-                    "category": "industry",
-                    "summary": "白帽黑客从Liquid提取比特币的新闻。",
-                    "threatLevel": "medium",
-                    "impact": [
-                        "市场趋势",
-                        "竞争格局"
-                    ],
-                    "action": "关注市场动态和安全事件。",
-                    "subcategory": "other",
-                    "subcategoryName": "其他"
-                },
-                {
-                    "id": "2026-09-08-industry-2",
-                    "title": "Bitcoin network says $320 million stolen in latest crypto hack",
-                    "source": "Bloomberg",
-                    "date": "2026-09-08",
-                    "url": "https://www.bloomberg.com/news/articles/2026-09-07/bitcoin-network-says-320-million-stolen-in-latest-crypto-hack",
-                    "category": "industry",
-                    "summary": "比特币网络遭遇3.2亿美元黑客攻击。",
-                    "threatLevel": "high",
-                    "impact": [
-                        "市场趋势",
-                        "竞争格局"
-                    ],
-                    "action": "关注加密安全政策的变化",
-                    "subcategory": "regulation_licensing",
-                    "subcategoryName": "监管牌照"
                 }
             ]
         }
