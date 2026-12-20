@@ -1,0 +1,592 @@
+{
+  "policy": [
+    {
+      "id": "news_f71938b318de",
+      "title": "CZ Converted $2B in USD1 to Bitcoin Before $3B in Withdrawals",
+      "content": "Binance Founder Converted $2 Billion in USD1 Before Stablecoin Contraction Binance founder Changpeng Zhao, known as CZ, converted $2 billion in USD1 stablecoin into Bitcoin and other assets before the Trump family-backed digital token began contracting, accor…",
+      "url": "https://www.naturalnews.com/2026-12-19-binance-founder-converted-2b-usd1-to-bitcoin.html",
+      "source": "Naturalnews.com",
+      "source_type": "news",
+      "author": "Sterling Ashworth",
+      "published_at": "2026-12-19T06:00:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Naturalnews.com"
+        },
+        "author": "Sterling Ashworth",
+        "title": "CZ Converted $2B in USD1 to Bitcoin Before $3B in Withdrawals",
+        "description": "Binance Founder Converted $2 Billion in USD1 Before Stablecoin Contraction Binance founder Changpeng Zhao, known as CZ, converted $2 billion in USD1 stablecoin into Bitcoin and other assets before the Trump family-backed digital token began contracting, accor…",
+        "url": "https://www.naturalnews.com/2026-12-19-binance-founder-converted-2b-usd1-to-bitcoin.html",
+        "urlToImage": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/crypto-bitcoin-motherboard.jpg",
+        "publishedAt": "2026-12-19T06:00:00Z",
+        "content": "Binance Founder Converted $2 Billion in USD1 Before Stablecoin Contraction\r\nBinance founder Changpeng Zhao, known as CZ, converted $2 billion in USD1 stablecoin into Bitcoin and other assets before t… [+6009 chars]",
+        "priority_weight": 1.5,
+        "search_keyword": "BitGo",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "CZ在大规模提款前转换了大量资金为比特币。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币市场动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注市场动态，评估潜在影响。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_a62bab898f4a",
+      "title": "How 2026 Turned B2B Payments Into a Distribution Business",
+      "content": "This was a big year for B2B payments. For a landscape still cutting and signing countless paper checks, B2B payments in 2026 started to show signs of becoming a distribution business and not just a payment processing function. Payment incumbents like Masterca…",
+      "url": "https://www.pymnts.com/news/b2b-payments/2026/how-2026-turned-b2b-payments-into-a-distribution-business/",
+      "source": "pymnts.com",
+      "source_type": "news",
+      "author": "PYMNTS",
+      "published_at": "2026-12-19T00:44:55Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "pymnts.com"
+        },
+        "author": "PYMNTS",
+        "title": "How 2026 Turned B2B Payments Into a Distribution Business",
+        "description": "This was a big year for B2B payments. For a landscape still cutting and signing countless paper checks, B2B payments in 2026 started to show signs of becoming a distribution business and not just a payment processing function. Payment incumbents like Masterca…",
+        "url": "https://www.pymnts.com/news/b2b-payments/2026/how-2026-turned-b2b-payments-into-a-distribution-business/",
+        "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/b2b-payments-international-business.jpeg",
+        "publishedAt": "2026-12-19T00:44:55Z",
+        "content": "This was a big year for B2B payments. For a landscape still cutting and signing countless paper checks, B2B payments in 2026 started to show signs of becoming a distribution business and not just a p… [+5236 chars]",
+        "priority_weight": 1.5,
+        "search_keyword": "BVNK",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "2026年B2B支付业务转型为分销业务的趋势分析。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到B2B支付业务",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注B2B支付市场动态，调整策略。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "id": "news_02bebb31e4a0",
+      "title": "Binance hack: How the biggest crypto heist unfolded — the mystery firm, North Korea links behind $6.3 billion theft",
+      "content": "Binance earlier disclosed that hackers lured a software engineer into downloading malware during a fake job interview conducted by a “fictitious company.”",
+      "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
+      "source": "Livemint",
+      "source_type": "news",
+      "author": "Livemint",
+      "published_at": "2026-12-19T03:25:43Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Livemint"
+        },
+        "author": "Livemint",
+        "title": "Binance hack: How the biggest crypto heist unfolded — the mystery firm, North Korea links behind $6.3 billion theft",
+        "description": "Binance earlier disclosed that hackers lured a software engineer into downloading malware during a fake job interview conducted by a “fictitious company.”",
+        "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
+        "urlToImage": "https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/BINANCE-SECURITY--0_1797650172389_F3Rq_1797650234287_9APy_5d66f9e1-3de8-4ae1-846a-13dd40116bdd_JaOw.JPG",
+        "publishedAt": "2026-12-19T03:25:43Z",
+        "content": "Binance suffered the biggest crypto heist on record in October this year, with hackers stealing a hefty $6.3 billion from the crypto exchange. A Bloomberg report shared details of how the record heis… [+13458 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "报道了Binance被黑事件及其影响。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币安全事件",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注安全措施和合规性提升",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_e1f5807735ac",
+      "title": "The mystery firm behind a record $6.3 billion heist at Binance",
+      "content": "North Korean hackers used a fake Singapore startup, CITA Lab, to trick a Binance software engineer into downloading malware before stealing $6.3 billion in the biggest cryptocurrency heist on record. The elaborate recruitment scam involved fake job interviews…",
+      "url": "https://m.economictimes.com/news/international/business/binance-crypto-heist-how-a-fake-company-helped-north-korean-hackers-steal-6-3-billion-worlds-largest-crypto-exchange/articleshow/136867440.cms",
+      "source": "Economictimes.com",
+      "source_type": "news",
+      "author": "Ben Weiss",
+      "published_at": "2026-12-19T05:21:08Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Economictimes.com"
+        },
+        "author": "Ben Weiss",
+        "title": "The mystery firm behind a record $6.3 billion heist at Binance",
+        "description": "North Korean hackers used a fake Singapore startup, CITA Lab, to trick a Binance software engineer into downloading malware before stealing $6.3 billion in the biggest cryptocurrency heist on record. The elaborate recruitment scam involved fake job interviews…",
+        "url": "https://m.economictimes.com/news/international/business/binance-crypto-heist-how-a-fake-company-helped-north-korean-hackers-steal-6-3-billion-worlds-largest-crypto-exchange/articleshow/136867440.cms",
+        "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-153290,resizemode-75,msid-136867440/news/international/business/binance-crypto-heist-how-a-fake-company-helped-north-korean-hackers-steal-6-3-billion-worlds-largest-crypto-exchange.jpg",
+        "publishedAt": "2026-12-19T05:21:08Z",
+        "content": "In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a little-known startup called CITA Lab published advice on how companies could strengthen their defenses… [+13133 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Binance"
+      ],
+      "importance_score": 7,
+      "ai_summary": "Binance遭遇创纪录的黑客事件。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币交易所动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注安全性提升和市场反应。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_3035a27e1173",
+      "title": "Fake startup CITA Lab linked to record $6.3 billion Binance crypto heist",
+      "content": "The FBI identified CITA Lab as a front for North Korea's TraderTraitor hacking group, which allegedly tricked a Binance engineer into downloading malware through a fake job interview",
+      "url": "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html",
+      "source": "Business Standard",
+      "source_type": "news",
+      "author": "Bloomberg",
+      "published_at": "2026-12-19T03:19:17Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Business Standard"
+        },
+        "author": "Bloomberg",
+        "title": "Fake startup CITA Lab linked to record $6.3 billion Binance crypto heist",
+        "description": "The FBI identified CITA Lab as a front for North Korea's TraderTraitor hacking group, which allegedly tricked a Binance engineer into downloading malware through a fake job interview",
+        "url": "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html",
+        "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/19/full/1797649937-5178.jpg",
+        "publishedAt": "2026-12-19T03:19:17Z",
+        "content": "The FBI identified CITA Lab as a front for North Korea's TraderTraitor hacking group, which allegedly tricked a Binance engineer into downloading malware through a fake job interview\r\nSince 2023, hac… [+13494 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Binance"
+      ],
+      "importance_score": 7,
+      "ai_summary": "CITA Lab与Binance的加密盗窃事件有关，影响行业安全性。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币安全事件",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注加密安全监管政策的变化",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_ab23c70a5a7b",
+      "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+      "content": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocea…",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+      "source": "Science Daily",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-19T02:35:19Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Science Daily"
+        },
+        "author": null,
+        "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+        "description": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocea…",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+        "urlToImage": "https://www.sciencedaily.com/images/1920/double-subduction-zone-locations.webp",
+        "publishedAt": "2026-12-19T02:35:19Z",
+        "content": "Nearly 12 million years ago, the Baja California peninsula began separating from mainland Mexico, eventually forming the Gulf of California. New research suggests that powerful geological forces oper… [+4747 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "funding",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_36623fae29c2",
+      "title": "Jalen Suggs drops career-high 45 points as Nets lose vs. shorthanded Magic",
+      "content": "Final: Magic 101, Nets 97.",
+      "url": "https://www.netsdaily.com/nets-scores-results/117696/brooklyn-nets-orlando-magic-recap-nba-score-barclays-center-december-18-2026",
+      "source": "NetsDaily",
+      "source_type": "news",
+      "author": "Anthony Puccio",
+      "published_at": "2026-12-19T03:52:43Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "NetsDaily"
+        },
+        "author": "Anthony Puccio",
+        "title": "Jalen Suggs drops career-high 45 points as Nets lose vs. shorthanded Magic",
+        "description": "Final: Magic 101, Nets 97.",
+        "url": "https://www.netsdaily.com/nets-scores-results/117696/brooklyn-nets-orlando-magic-recap-nba-score-barclays-center-december-18-2026",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/02e081ac9997f71db9595b0f05a97f133dde8ee8f4f8363298a63759b6c87974/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fa557a1d448fda33d1ef51d3fdb0df3ad.jpg",
+        "publishedAt": "2026-12-19T03:52:43Z",
+        "content": "The Nets felt the need for speed on 80s Night, right up until the third quarter reminded everyone why they entered Friday 2-9 at Barclays Center. Now make it 2-10.\r\nBrooklyn had another opportunity t… [+6095 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "merger",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_ada4dc689987",
+      "title": "memecoin-api added to PyPI",
+      "content": "Python client for memecoinapi.com: pump.fun launches, bonding curves, holders, bundles, dev history, rug checks, wallet PnL and trending memecoins.",
+      "url": "https://pypi.org/project/memecoin-api/",
+      "source": "Pypi.org",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-19T03:25:08Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Pypi.org"
+        },
+        "author": null,
+        "title": "memecoin-api added to PyPI",
+        "description": "Python client for memecoinapi.com: pump.fun launches, bonding curves, holders, bundles, dev history, rug checks, wallet PnL and trending memecoins.",
+        "url": "https://pypi.org/project/memecoin-api/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-19T03:25:08Z",
+        "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "wallet",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "memecoin-api 被添加到 PyPI，涉及加密技术发展。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密货币相关技术",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "description": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "source": "Decrypt",
+      "source_category": "media",
+      "published_at": "2026-12-19T15:01:03",
+      "data_type": "rss",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "以太坊扩展网络正在推动量子抗性升级。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到区块链技术发展",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "竞争格局"
+      ],
+      "industry_action": "关注量子抗性技术的进展",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "title": "Infinite taps Socure to automate compliance decisions for B2B stablecoin payments - Biometric Update",
+      "description": "Infinite taps Socure to automate compliance decisions for B2B stablecoin payments&nbsp;&nbsp;Biometric Update",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMXpuWDBJLUJMUHFKakx2emxpVEdUZElCYU5IYXgxWTBmaTBLLTQxTGZtbDVidzNPSFVlUlJ1WHVtcldmQlg4eXNaOTRONGFTZ1ZuVm5pQ3FVNllObkJhbGFXSE1RTHRuUjcyQjl1aUZ4OWlldUpHSzNGd0cyVHphUHNSSkQ5Z21aNjJ0cUV6RzZ0cUlBMk41RVByRUlmRE5fcmxFSGpIMGpXdTE0aXgwZUFvbGFlRDdITllQZw?oc=5",
+      "source": "Google News (stablecoin payment)",
+      "source_category": "google_news",
+      "published_at": "2026-12-19T20:52:00",
+      "data_type": "rss",
+      "search_keyword": "stablecoin payment",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [
+        "Socure"
+      ],
+      "importance_score": 8,
+      "ai_summary": "Infinite与Socure合作自动化稳定币支付合规决策。",
+      "business_relevance": 0.9,
+      "relevance_reason": "涉及稳定币支付合规",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势",
+        "技术发展"
+      ],
+      "industry_action": "关注稳定币合规技术的发展动态。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "title": "The Right to Request a Stablecoin Payment Is Not the Right to Spend a Customer’s Money - KoreaTechDesk",
+      "description": "The Right to Request a Stablecoin Payment Is Not the Right to Spend a Customer’s Money&nbsp;&nbsp;KoreaTechDesk",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUl6bWxFQUc2YW1MakRBeGtXOHhjQW1GSU1WaWZ3VWNGNUZkZ09lU1dGR1E4RTZzZmpSYURqOHZHQjktbnRlWjN3dUFOQnFSVGVKTDByUDAtSGlfcWhLYUhoa3hIcjNlN3RXQlE0NFhXaFdZMzZsYWVmY3g3bE85T09qUVo?oc=5",
+      "source": "Google News (stablecoin payment)",
+      "source_category": "google_news",
+      "published_at": "2026-12-19T21:00:00",
+      "data_type": "rss",
+      "search_keyword": "stablecoin payment",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "稳定币支付权利的讨论影响行业监管",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到稳定币支付",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注稳定币相关监管动态",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "title": "Societe Generale First to Use In-House Stablecoin for Internal Settlements - bloomingbit",
+      "description": "Societe Generale First to Use In-House Stablecoin for Internal Settlements&nbsp;&nbsp;bloomingbit",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81TkM2aU1wakhhRVBxd1g0Nmo5MWtGQW96c1cycFNKaERzWnRuS1dzUnc0U1l5S2V6UkhDZmRNWlNfYjU0RmdOeW02SlhsQmNyVWRkUw?oc=5",
+      "source": "Google News (stablecoin settlement)",
+      "source_category": "google_news",
+      "published_at": "2026-12-20T05:05:23",
+      "data_type": "rss",
+      "search_keyword": "stablecoin settlement",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [
+        "Societe Generale"
+      ],
+      "importance_score": 8,
+      "ai_summary": "法国兴业银行首次使用内部稳定币进行结算。",
+      "business_relevance": 0.9,
+      "relevance_reason": "提到稳定币内部结算",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "技术发展"
+      ],
+      "industry_action": "关注稳定币在金融行业的应用趋势。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    }
+  ],
+  "company": [],
+  "funding": []
+}
