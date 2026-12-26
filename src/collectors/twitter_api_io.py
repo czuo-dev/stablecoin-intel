@@ -1,9 +1,7 @@
 # src/collectors/twitter_api_io.py
 """
 TwitterAPI.io 数据收集器
-使用第三方 API 替代官方 Twitter API，成本降低 96%
-价格: $0.15/1000条推文
-文档: https://docs.twitterapi.io/
+兼容读取费率：https://blipbird.com/docs/twitterapi-io
 """
 
 import os
@@ -18,8 +16,7 @@ DEFAULT_DAILY_BUDGET = 0.2  # $0.20/天
 
 class TwitterAPIioCollector:
     """
-    使用 TwitterAPI.io 收集推文数据
-    比官方 API 便宜 96%，无需 Twitter 开发者账号
+    收集关键词搜索结果和指定账号的时间线。
     """
 
     BASE_URL = "https://api.twitterapi.io/twitter"
@@ -33,9 +30,15 @@ class TwitterAPIioCollector:
             api_key: TwitterAPI.io 的 API Key，可从环境变量 TWITTERAPI_IO_KEY 读取
             daily_budget: 每日预算上限（美元），默认 $0.20
         """
-        self.api_key = api_key or os.getenv('TWITTERAPI_IO_KEY')
+        new_key = os.getenv('BLIPBIRD_API_KEY', '').strip() if not api_key else ''
+        self.api_key = new_key or api_key or os.getenv('TWITTERAPI_IO_KEY')
+        self.base_url = "https://api.blipbird.com/twitter" if new_key else self.BASE_URL
+        self.search_rate = 0.00030 if new_key else self.COST_PER_TWEET
+        self.search_count = 0
+        self._page_minimum_adjustment = 0.0
+        self._blipbird = bool(new_key)
         if not self.api_key:
-            raise ValueError("需要设置 TWITTERAPI_IO_KEY 环境变量或传入 api_key")
+            raise ValueError("请配置 BLIPBIRD_API_KEY 或传入原服务 api_key")
 
         self.headers = {
             "X-API-Key": self.api_key,
@@ -43,7 +46,7 @@ class TwitterAPIioCollector:
         }
 
         # 每日预算（从环境变量或参数读取）
-        self.daily_budget = daily_budget or float(os.getenv('TWITTER_DAILY_BUDGET', DEFAULT_DAILY_BUDGET))
+        self.daily_budget = daily_budget if daily_budget is not None else float(os.getenv('TWITTER_DAILY_BUDGET', DEFAULT_DAILY_BUDGET))
 
         # 统计
         self.request_count = 0
@@ -81,9 +84,24 @@ class TwitterAPIioCollector:
 
         return None
 
+    @property
+    def estimated_cost(self) -> float:
+        timeline_count = self.tweet_count - self.search_count
+        return round(self.search_count * self.search_rate + timeline_count * self.COST_PER_TWEET
+                     + self._page_minimum_adjustment, 6)
+
+    def _record_page(self, count: int, *, search: bool) -> None:
+        self.tweet_count += count
+        if search:
+            self.search_count += count
+        if self._blipbird:
+            rate = self.search_rate if search else self.COST_PER_TWEET
+            minimum = 0.00030 if search else 0.00020
+            self._page_minimum_adjustment += max(0, minimum - count * rate)
+
     def _check_budget(self) -> bool:
         """检查是否超出预算"""
-        current_cost = self.tweet_count * self.COST_PER_TWEET
+        current_cost = self.estimated_cost
         if current_cost >= self.daily_budget:
             if not self.budget_exceeded:
                 print(f"\n⚠️  已达到每日预算上限 ${self.daily_budget:.2f}，停止收集")
@@ -93,7 +111,7 @@ class TwitterAPIioCollector:
 
     def _get_remaining_budget(self) -> float:
         """获取剩余预算"""
-        current_cost = self.tweet_count * self.COST_PER_TWEET
+        current_cost = self.estimated_cost
         return max(0, self.daily_budget - current_cost)
 
     def search_tweets(self, query: str, max_results: int = 100,
@@ -110,10 +128,11 @@ class TwitterAPIioCollector:
         Returns:
             推文列表
         """
-        url = f"{self.BASE_URL}/tweet/advanced_search"
+        url = f"{self.base_url}/tweet/advanced_search"
 
         all_tweets = []
         cursor = None
+        seen = set()
 
         while len(all_tweets) < max_results:
             # 检查预算
@@ -128,26 +147,31 @@ class TwitterAPIioCollector:
                 params["cursor"] = cursor
 
             try:
-                response = requests.get(url, headers=self.headers, params=params, timeout=30)
+                response = requests.get(url, headers=self.headers, params=params, timeout=30, allow_redirects=False)
                 self.request_count += 1
 
                 if response.status_code != 200:
-                    print(f"  ✗ API 错误: {response.status_code} - {response.text[:200]}")
+                    print(f"  ✗ API 错误: {response.status_code}")
                     break
 
                 data = response.json()
-                tweets = data.get("tweets", [])
-
+                if data.get("error") or data.get("status") in ("failed", "error"):
+                    print("  ✗ 搜索请求失败")
+                    break
+                tweets = data.get("tweets")
+                if not isinstance(tweets, list):
+                    break
+                self._record_page(len(tweets), search=True)
                 if not tweets:
                     break
 
                 all_tweets.extend(tweets)
-                self.tweet_count += len(tweets)
 
                 # 获取下一页游标
                 cursor = data.get("next_cursor")
-                if not cursor:
+                if not cursor or cursor in seen or data.get("has_next_page") is False:
                     break
+                seen.add(cursor)
 
                 # 避免请求过快
                 time.sleep(0.5)
@@ -169,7 +193,7 @@ class TwitterAPIioCollector:
         Returns:
             推文列表
         """
-        url = f"{self.BASE_URL}/user/last_tweets"
+        url = f"{self.base_url}/user/last_tweets"
 
         # 检查预算
         if not self._check_budget():
@@ -180,7 +204,7 @@ class TwitterAPIioCollector:
         }
 
         try:
-            response = requests.get(url, headers=self.headers, params=params, timeout=30)
+            response = requests.get(url, headers=self.headers, params=params, timeout=30, allow_redirects=False)
             self.request_count += 1
 
             if response.status_code != 200:
@@ -188,13 +212,18 @@ class TwitterAPIioCollector:
                 return []
 
             data = response.json()
+            if data.get("error") or data.get("status") in ("failed", "error"):
+                print("  ✗ 时间线请求失败")
+                return []
             # 用户推文 API 返回结构: {"data": {"tweets": [...]}}
             # 搜索 API 返回结构: {"tweets": [...]}
             if "data" in data and isinstance(data["data"], dict):
-                tweets = data["data"].get("tweets", [])
+                tweets = data["data"].get("tweets")
             else:
-                tweets = data.get("tweets", [])
-            self.tweet_count += len(tweets)
+                tweets = data.get("tweets")
+            if not isinstance(tweets, list):
+                return []
+            self._record_page(len(tweets), search=False)
 
             return tweets[:max_results]
 
@@ -247,7 +276,7 @@ class TwitterAPIioCollector:
         Returns:
             去重后的推文列表
         """
-        print(f"🐦 TwitterAPI.io: 开始收集 {len(keywords)} 个关键词...")
+        print(f"🐦 X: 开始收集 {len(keywords)} 个关键词...")
         print(f"   💰 每日预算: ${self.daily_budget:.2f}")
 
         cutoff_time = datetime.utcnow() - timedelta(hours=hours_back)
@@ -306,7 +335,7 @@ class TwitterAPIioCollector:
         Returns:
             推文列表
         """
-        print(f"🐦 TwitterAPI.io: 收集 {len(accounts)} 个账号的推文（仅 {hours_back}h 内）...")
+        print(f"🐦 X: 收集 {len(accounts)} 个账号的推文（仅 {hours_back}h 内）...")
 
         cutoff_time = datetime.utcnow() - timedelta(hours=hours_back)
         all_tweets = []
@@ -380,12 +409,12 @@ class TwitterAPIioCollector:
                 seen_ids.add(tweet["id"])
                 all_tweets.append(tweet)
 
-        current_cost = self.tweet_count * self.COST_PER_TWEET
+        current_cost = self.estimated_cost
         print("=" * 60)
         print(f"✅ 收集完成")
         print(f"   总推文: {len(all_tweets)} 条")
         print(f"   API 请求: {self.request_count} 次")
-        print(f"   💰 本次成本: ${current_cost:.4f} / 预算 ${self.daily_budget:.2f}")
+        print(f"   💰 本次估算费用: ${current_cost:.4f} / 预算 ${self.daily_budget:.2f}")
         if self.budget_exceeded:
             print(f"   ⚠️  已达预算上限，部分数据未收集")
         print("=" * 60 + "\n")
