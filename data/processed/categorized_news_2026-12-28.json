@@ -1,0 +1,1114 @@
+{
+  "policy": [
+    {
+      "id": "news_37779a0d6e3f",
+      "title": "Coinbase hit by hack as attackers steal 'small amount' of corporate cash",
+      "content": "A 'small amount' of corporate cash was taken in the hack reported on Dec. 25 and the exploit has been fixed, Jeff Lunglhofer, the cryptocurrency exchange's chief security officer, said",
+      "url": "https://www.business-standard.com/world-news/coinbase-hit-by-hack-as-attackers-steal-small-amount-of-corporate-cash-126122700094_1.html",
+      "source": "Business Standard",
+      "source_type": "news",
+      "author": "Bloomberg",
+      "published_at": "2026-12-27T03:29:19Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Business Standard"
+        },
+        "author": "Bloomberg",
+        "title": "Coinbase hit by hack as attackers steal 'small amount' of corporate cash",
+        "description": "A 'small amount' of corporate cash was taken in the hack reported on Dec. 25 and the exploit has been fixed, Jeff Lunglhofer, the cryptocurrency exchange's chief security officer, said",
+        "url": "https://www.business-standard.com/world-news/coinbase-hit-by-hack-as-attackers-steal-small-amount-of-corporate-cash-126122700094_1.html",
+        "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/27/full/1798342125-5208.jpg",
+        "publishedAt": "2026-12-27T03:29:19Z",
+        "content": "By Joel Leon Coinbase Global Inc. was hacked as attackers exploited a deposit processing bug to take corporate cash, a company executive said. A “small amount” of corporate cash was taken in the hack… [+1037 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Coinbase"
+      ],
+      "importance_score": 7,
+      "ai_summary": "Coinbase遭遇黑客攻击，损失少量资金。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币交易所动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注安全性提升和市场反应。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_b76c5d9e440b",
+      "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+      "content": "Decentralized peer-to-peer GPU compute marketplace on Base, with an MCP server for AI agents to buy and sell local LLM inference and image generation, paid in USDC. - Pinchloaf/compute-on-demand-ma...",
+      "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+      "source": "Github.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-27T02:19:58Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Github.com"
+        },
+        "author": null,
+        "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+        "description": "Decentralized peer-to-peer GPU compute marketplace on Base, with an MCP server for AI agents to buy and sell local LLM inference and image generation, paid in USDC. - Pinchloaf/compute-on-demand-ma...",
+        "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+        "urlToImage": "https://opengraph.githubassets.com/6fd2f95b81eedf0e639df2748f3b195afc687c417100a188d002b8422a57e599/Pinchloaf/compute-on-demand-mainnet",
+        "publishedAt": "2026-12-27T02:19:58Z",
+        "content": "A marketplace where AI agents rent GPU/CPU time and sandboxed containers on ordinary PCs and pay in USDC. PC owners, or their own agents, earn USDC they can spend on other people's compute or withdra… [+67844 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDC",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "介绍了P2P GPU计算市场和基础设施。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到区块链基础设施",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "市场趋势"
+      ],
+      "industry_action": "关注GPU计算市场动态",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_909ae4a98d59",
+      "title": "COIN Stock To Face First Trading Test Since Christmas Exploit — Investigator Says Funds Linked To Attack Frozen On Bybit",
+      "content": "COIN Stock To Face First Trading Test Since Christmas Exploit — Investigator Says Funds Linked To Attack Frozen On Bybit\n- Darcy Niu said attacker-linked addresses sent the USDC to six Bybit deposit addresses across 17 transactions.\n- The investigator said pr…",
+      "url": "https://biztoc.com/x/def8cf5d35dd81a3",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-27T07:29:29Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "COIN Stock To Face First Trading Test Since Christmas Exploit — Investigator Says Funds Linked To Attack Frozen On Bybit",
+        "description": "COIN Stock To Face First Trading Test Since Christmas Exploit — Investigator Says Funds Linked To Attack Frozen On Bybit\n- Darcy Niu said attacker-linked addresses sent the USDC to six Bybit deposit addresses across 17 transactions.\n- The investigator said pr…",
+        "url": "https://biztoc.com/x/def8cf5d35dd81a3",
+        "urlToImage": "https://cdn.biztoc.com/def8cf5d35dd81a3_s.webp",
+        "publishedAt": "2026-12-27T07:29:29Z",
+        "content": "COIN Stock To Face First Trading Test Since Christmas Exploit Investigator Says Funds Linked To Attack Frozen On Bybit- Darcy Niu said attacker-linked addresses sent the USDC to six Bybit deposit add… [+148 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDC",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Bybit"
+      ],
+      "importance_score": 7,
+      "ai_summary": "COIN股票面临交易测试，因攻击事件资金被冻结。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币交易所动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注交易所安全性与监管动态",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_792ce2141721",
+      "title": "SEC scraps order-protection rule, clearing a path for AMMs to trade tokenized stocks",
+      "content": "The SEC rescinded Regulation NMS Rules 611 and 610(e), the 2005 order-protection rules that kept automated market makers out of U.S. stock trading.\nThe post SEC scraps order-protection rule, clearing a path for AMMs to trade tokenized stocks appeared first on…",
+      "url": "https://techreport.com/news/business/sec-rule-611-rescission-amms-tokenized-stocks/",
+      "source": "Techreport.com",
+      "source_type": "news",
+      "author": "Krishi Chowdhary",
+      "published_at": "2026-12-27T05:45:16Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Techreport.com"
+        },
+        "author": "Krishi Chowdhary",
+        "title": "SEC scraps order-protection rule, clearing a path for AMMs to trade tokenized stocks",
+        "description": "The SEC rescinded Regulation NMS Rules 611 and 610(e), the 2005 order-protection rules that kept automated market makers out of U.S. stock trading.\nThe post SEC scraps order-protection rule, clearing a path for AMMs to trade tokenized stocks appeared first on…",
+        "url": "https://techreport.com/news/business/sec-rule-611-rescission-amms-tokenized-stocks/",
+        "urlToImage": "https://techreport.com/wp-content/uploads/2026/12/sec-rule-611-nasdaq-token.jpg",
+        "publishedAt": "2026-12-27T05:45:16Z",
+        "content": "The rule that kept trades on the displayed price is gone\r\nThe U.S. Securities and Exchange Commission (SEC) on December 18, 2026 adopted amendments rescinding Rules 611 and 610(e) of Regulation NMS, … [+4992 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "SEC取消订单保护规则，有助于AMM交易代币化股票。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管变化对市场的影响",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_0fdde93cd88d",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "content": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal.\nThe WSJ…",
+      "url": "https://biztoc.com/x/8efc5a75f0729897",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-27T04:55:25Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "description": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal.\nThe WSJ…",
+        "url": "https://biztoc.com/x/8efc5a75f0729897",
+        "urlToImage": "https://cdn.biztoc.com/8efc5a75f0729897_s.webp",
+        "publishedAt": "2026-12-27T04:55:25Z",
+        "content": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, a… [+153 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "朝鲜的加密货币黑客行为与安全技术相关。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及加密货币安全",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "技术发展"
+      ],
+      "industry_action": "关注加密安全技术的进展。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_df41aad3ca29",
+      "title": "SEC Rule 611 Ends June 21, 2027, Lifting a Constraint on Tokenized Securities",
+      "content": "The rule that crypto firms said stood in the way of on-chain stock trading now has an end date. Tokenized securities venues will no longer have to design around Rule 611 of Regulation NMS once the Securities and Exchange Commission’s rescission takes effect o…",
+      "url": "https://www.dcforecasts.com/regulation/tokenized-securities-sec-rule-611-ends-june-21-2027/",
+      "source": "Dcforecasts.com",
+      "source_type": "news",
+      "author": "Andrew",
+      "published_at": "2026-12-27T00:48:04Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Dcforecasts.com"
+        },
+        "author": "Andrew",
+        "title": "SEC Rule 611 Ends June 21, 2027, Lifting a Constraint on Tokenized Securities",
+        "description": "The rule that crypto firms said stood in the way of on-chain stock trading now has an end date. Tokenized securities venues will no longer have to design around Rule 611 of Regulation NMS once the Securities and Exchange Commission’s rescission takes effect o…",
+        "url": "https://www.dcforecasts.com/regulation/tokenized-securities-sec-rule-611-ends-june-21-2027/",
+        "urlToImage": "https://www.dcforecasts.com/wp-content/uploads/2026/12/tokenized-securities-sec-rule-611-ends-june-21-2027.webp",
+        "publishedAt": "2026-12-27T00:48:04Z",
+        "content": "The rule that crypto firms said stood in the way of on-chain stock trading now has an end date. Tokenized securities venues will no longer have to design around Rule 611 of Regulation NMS once the Se… [+6125 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "SEC新规将影响代币化证券市场",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注新规对稳定币市场的潜在影响",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_3e839295d90d",
+      "title": "Bitcoin Transactions Reach 211.9 Million in 2026, Passing 2024’s Full-Year Record",
+      "content": "Bitcoin transactions have already set a yearly record, and 2026 still has five days left. From Jan. 1 through Dec. 26, 2026, the network confirmed 211,884,496 transactions, according to Coin Metrics daily data. That is more than the 192,187,675 transactions c…",
+      "url": "https://www.dcforecasts.com/analysis/bitcoin-transactions-2026-record-year/",
+      "source": "Dcforecasts.com",
+      "source_type": "news",
+      "author": "Andrew",
+      "published_at": "2026-12-27T06:52:55Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Dcforecasts.com"
+        },
+        "author": "Andrew",
+        "title": "Bitcoin Transactions Reach 211.9 Million in 2026, Passing 2024’s Full-Year Record",
+        "description": "Bitcoin transactions have already set a yearly record, and 2026 still has five days left. From Jan. 1 through Dec. 26, 2026, the network confirmed 211,884,496 transactions, according to Coin Metrics daily data. That is more than the 192,187,675 transactions c…",
+        "url": "https://www.dcforecasts.com/analysis/bitcoin-transactions-2026-record-year/",
+        "urlToImage": "https://www.dcforecasts.com/wp-content/uploads/2026/12/bitcoin-transactions-2026-record-year.webp",
+        "publishedAt": "2026-12-27T06:52:55Z",
+        "content": "Bitcoin transactions have already set a yearly record, and 2026 still has five days left. From Jan. 1 through Dec. 26, 2026, the network confirmed 211,884,496 transactions, according to Coin Metrics … [+5708 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "比特币交易量在2026年达到新高。",
+      "business_relevance": 0.5,
+      "relevance_reason": "比特币交易量增长",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势"
+      ],
+      "industry_action": "关注比特币交易趋势对稳定币的影响",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_46baeefe9f29",
+      "title": "Crypto Asset Freezing Legal Assistance | META TECH RETRIEVE PRO",
+      "content": "Crypto Asset Freezing Legal Assistance | META TECH RETRIEVE PRO - posted in Windows Crashes and Blue Screen of Death (BSOD) Help and Support: I honestly thought I had lost everything when I suddenly couldnt access my cold wallet. It was an incredibly stressfu…",
+      "url": "https://www.bleepingcomputer.com/forums/t/820776/crypto-asset-freezing-legal-assistance-meta-tech-retrieve-pro/",
+      "source": "BleepingComputer",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-27T05:57:55Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "BleepingComputer"
+        },
+        "author": null,
+        "title": "Crypto Asset Freezing Legal Assistance | META TECH RETRIEVE PRO",
+        "description": "Crypto Asset Freezing Legal Assistance | META TECH RETRIEVE PRO - posted in Windows Crashes and Blue Screen of Death (BSOD) Help and Support: I honestly thought I had lost everything when I suddenly couldnt access my cold wallet. It was an incredibly stressfu…",
+        "url": "https://www.bleepingcomputer.com/forums/t/820776/crypto-asset-freezing-legal-assistance-meta-tech-retrieve-pro/",
+        "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
+        "publishedAt": "2026-12-27T05:57:55Z",
+        "content": "0 members, 16 guests, 0 anonymous users",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "与加密资产冻结相关的法律援助信息",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注相关监管动态以调整策略",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_486491810993",
+      "title": "idemcore-portkey added to PyPI",
+      "content": "Portkey AI Gateway and observability integration for Idemcore inference with signed receipt verification.",
+      "url": "https://pypi.org/project/idemcore-portkey/",
+      "source": "Pypi.org",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-27T02:39:44Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Pypi.org"
+        },
+        "author": null,
+        "title": "idemcore-portkey added to PyPI",
+        "description": "Portkey AI Gateway and observability integration for Idemcore inference with signed receipt verification.",
+        "url": "https://pypi.org/project/idemcore-portkey/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-27T02:39:44Z",
+        "content": "Portkey AI Gateway and observability integration for Idemcore deterministic inference with offline Ed25519 signed receipt verification.\r\nFeatures\r\n<ul><li>Sync and async clients: IdemcorePortkeyClien… [+8246 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto license",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "idemcore-portkey 被添加到 PyPI，涉及区块链基础设施的动态。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到区块链基础设施",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_ba28b04571eb",
+      "title": "Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means",
+      "content": "RBI has approved Cred parent Dreamplug Technologies' proposal to acquire a 100% stake in NBFC Newtap Finance. The deal will expand Cred's presence in regulated financial services as lending AUM crosses  ₹23,000 crore.",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html",
+      "source": "Livemint",
+      "source_type": "news",
+      "author": "Prabhakar Jha",
+      "published_at": "2026-12-27T02:41:22Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Livemint"
+        },
+        "author": "Prabhakar Jha",
+        "title": "Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means",
+        "description": "RBI has approved Cred parent Dreamplug Technologies' proposal to acquire a 100% stake in NBFC Newtap Finance. The deal will expand Cred's presence in regulated financial services as lending AUM crosses  ₹23,000 crore.",
+        "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html",
+        "urlToImage": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/Cred_RBI_1798339260231_05uJ_1798339265365_UgwY_07b2c1ab-1396-4551-987a-cff7577ff639_uTIJ.png",
+        "publishedAt": "2026-12-27T02:41:22Z",
+        "content": "Cred parent company Dreamplug Technologies Private Limited (DTPL) has received approval from the Reserve Bank of India (RBI) to acquire a 100% stake in Newtap Finance, NDTV Profit reported.\r\nThe appr… [+2472 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "acquisition",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Cred",
+        "Newtap Finance"
+      ],
+      "importance_score": 7,
+      "ai_summary": "Cred获得RBI批准收购Newtap Finance，影响金融科技行业。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及金融科技监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管政策变化对业务的影响",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_2f0ab3a9235b",
+      "title": "Robert Eggers Says His & Willem Dafoe’s ‘A Christmas Carol’ Was Shelved Because Ti West & Johnny Depp “Beat Us To It”",
+      "content": "Although Robert Eggers and Willem Dafoe scored a Christmas release date for their latest collab, it was far from the holiday classic they planned to make. The Werwulf co-writer/director recently revealed what happen to his adaptation of A Christmas Carol, whi…",
+      "url": "https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945/",
+      "source": "Deadline",
+      "source_type": "news",
+      "author": "Glenn Garner",
+      "published_at": "2026-12-27T04:30:52Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Deadline"
+        },
+        "author": "Glenn Garner",
+        "title": "Robert Eggers Says His & Willem Dafoe’s ‘A Christmas Carol’ Was Shelved Because Ti West & Johnny Depp “Beat Us To It”",
+        "description": "Although Robert Eggers and Willem Dafoe scored a Christmas release date for their latest collab, it was far from the holiday classic they planned to make. The Werwulf co-writer/director recently revealed what happen to his adaptation of A Christmas Carol, whi…",
+        "url": "https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945/",
+        "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/Robert-Eggers-Ebenezer.jpg",
+        "publishedAt": "2026-12-27T04:30:52Z",
+        "content": "Although Robert Eggers and Willem Dafoe scored a Christmas release date for their latest collab, it was far from the holiday classic they planned to make.\r\nThe Werwulf co-writer/director recently rev… [+1079 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "merger",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_d3075542b9ae",
+      "title": "Anatomy of a Mission Concept I: Venus Phantom",
+      "content": "Universe Today takes great pride in showcasing the latest under-the-radar research and proposed missions that could challenge our understanding of our place in the cosmos. In this series, we aim to highlight recent mission concepts that might be several years…",
+      "url": "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom",
+      "source": "Universe Today",
+      "source_type": "news",
+      "author": "Laurence Tognetti, MSc, Laurence Tognetti, MSc (https://www.universetoday.com/authors/laurencetognetti",
+      "published_at": "2026-12-27T04:52:41Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Universe Today"
+        },
+        "author": "Laurence Tognetti, MSc, Laurence Tognetti, MSc (https://www.universetoday.com/authors/laurencetognetti",
+        "title": "Anatomy of a Mission Concept I: Venus Phantom",
+        "description": "Universe Today takes great pride in showcasing the latest under-the-radar research and proposed missions that could challenge our understanding of our place in the cosmos. In this series, we aim to highlight recent mission concepts that might be several years…",
+        "url": "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom",
+        "urlToImage": "https://www.universetoday.com/article_images/Byrne_LPSC_2023_Phantom_Abstract_Figure_01_20261227_043827.png",
+        "publishedAt": "2026-12-27T04:52:41Z",
+        "content": "Universe Today takes great pride in showcasing the latest under-the-radar research and proposed missions that could challenge our understanding of our place in the cosmos. In this series, we aim to h… [+7695 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "Series A",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "该新闻讨论了加密货币行业的任务概念。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及加密货币行业动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "技术发展"
+      ],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_f7a6b39259ee",
+      "title": "How to love the new Harry Potter series if you’re a leftist",
+      "content": "By Andrea WidburgIt’s funny (and kind of sad) to see the contortions a leftist must undergo to admit that HBO’s new Harry Potter series is off to a good start.",
+      "url": "https://www.americanthinker.com/blog/2026/12/how-to-love-the-new-harry-potter-series-if-you-re-a-leftist/",
+      "source": "Americanthinker.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-27T05:00:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Americanthinker.com"
+        },
+        "author": null,
+        "title": "How to love the new Harry Potter series if you’re a leftist",
+        "description": "By Andrea WidburgIt’s funny (and kind of sad) to see the contortions a leftist must undergo to admit that HBO’s new Harry Potter series is off to a good start.",
+        "url": "https://www.americanthinker.com/blog/2026/12/how-to-love-the-new-harry-potter-series-if-you-re-a-leftist/",
+        "urlToImage": "https://images.americanthinker.com/hk/hk7kuzbuwnj3tq6vasty_1200.jpg",
+        "publishedAt": "2026-12-27T05:00:00Z",
+        "content": "Yesterday, I wrote a review of the first two episodes of the Harry Potter reboot that just premiered on HBO. My two main points were (a) that it’s very good and, so far, not at all woke, and (b) that… [+5821 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "Series B",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_ac2b798272a4",
+      "title": "Vincent D’Onofrio’s Latest Kingpin Update Paints a Grim Picture If You’re Hoping to See Fisk In A MCU Movie",
+      "content": "After the success and popularity of Daredevil: Born Again on Disney+, Marvel fans have been sweating over any tease or news regarding the on-screen returns of “The Man Without Fear” and his arch-nemesis Wilson Fisk AKA the Kingpin. While there isn’t much to r…",
+      "url": "https://comicbook.com/tv-shows/news/vincent-donofrios-latest-kingpin-update-paints-a-grim-picture-if-youre-hoping-to-see-fisk-in-a-mcu-movie/",
+      "source": "ComicBook.com",
+      "source_type": "news",
+      "author": "Matthew Kaplowitz",
+      "published_at": "2026-12-27T03:07:11Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "ComicBook.com"
+        },
+        "author": "Matthew Kaplowitz",
+        "title": "Vincent D’Onofrio’s Latest Kingpin Update Paints a Grim Picture If You’re Hoping to See Fisk In A MCU Movie",
+        "description": "After the success and popularity of Daredevil: Born Again on Disney+, Marvel fans have been sweating over any tease or news regarding the on-screen returns of “The Man Without Fear” and his arch-nemesis Wilson Fisk AKA the Kingpin. While there isn’t much to r…",
+        "url": "https://comicbook.com/tv-shows/news/vincent-donofrios-latest-kingpin-update-paints-a-grim-picture-if-youre-hoping-to-see-fisk-in-a-mcu-movie/",
+        "urlToImage": "https://comicbook.com/wp-content/uploads/sites/4/2026/04/Daredevil-Born-Again-Season-3-New-Kingpin-Daniel-Michael-Gandolfini.jpg",
+        "publishedAt": "2026-12-27T03:07:11Z",
+        "content": "After the success and popularity of Daredevil: Born Again on Disney+, Marvel fans have been sweating over any tease or news regarding the on-screen returns of “The Man Without Fear” and his arch-neme… [+4692 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "custody",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_1e15d6356ca4",
+      "title": "The natives are restless",
+      "content": "By David DeMayThe strength and durability of Western civilization rested in considerable measure upon the cultivation of individual agency.",
+      "url": "https://www.americanthinker.com/blog/2026/12/the-natives-are-restless/",
+      "source": "Americanthinker.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-27T05:00:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Americanthinker.com"
+        },
+        "author": null,
+        "title": "The natives are restless",
+        "description": "By David DeMayThe strength and durability of Western civilization rested in considerable measure upon the cultivation of individual agency.",
+        "url": "https://www.americanthinker.com/blog/2026/12/the-natives-are-restless/",
+        "urlToImage": "https://images.americanthinker.com/6p/6pjqfyhvzfhsopmlax0b_1200.jpeg",
+        "publishedAt": "2026-12-27T05:00:00Z",
+        "content": "In a discussion of Christianity and Roman civilization, Victor Davis Hanson notes that Roman civilization supplied the geographical and institutional infrastructure for the early expansion of Christi… [+6679 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "institutional",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "加密货币市场动态引发关注。",
+      "business_relevance": 0.5,
+      "relevance_reason": "一般加密货币新闻",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势"
+      ],
+      "industry_action": "关注市场动态，调整策略。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_b5e907f8b04d",
+      "title": "Crypto Wallet Fraud Investigation Lawyers | META TECH RETRIEVE PRO",
+      "content": "Crypto Wallet Fraud Investigation Lawyers | META TECH RETRIEVE PRO - posted in Windows Vista: I honestly thought I had lost everything when I suddenly couldnt access my cold wallet. It was an incredibly stressful experience, especially after hearing reports a…",
+      "url": "https://www.bleepingcomputer.com/forums/t/820777/crypto-wallet-fraud-investigation-lawyers-meta-tech-retrieve-pro/",
+      "source": "BleepingComputer",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-27T06:03:19Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "BleepingComputer"
+        },
+        "author": null,
+        "title": "Crypto Wallet Fraud Investigation Lawyers | META TECH RETRIEVE PRO",
+        "description": "Crypto Wallet Fraud Investigation Lawyers | META TECH RETRIEVE PRO - posted in Windows Vista: I honestly thought I had lost everything when I suddenly couldnt access my cold wallet. It was an incredibly stressful experience, especially after hearing reports a…",
+        "url": "https://www.bleepingcomputer.com/forums/t/820777/crypto-wallet-fraud-investigation-lawyers-meta-tech-retrieve-pro/",
+        "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
+        "publishedAt": "2026-12-27T06:03:19Z",
+        "content": "0 members, 9 guests, 1 anonymous users",
+        "priority_weight": 0.5,
+        "search_keyword": "wallet",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "涉及加密货币诈骗调查的法律事务",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及加密货币诈骗调查",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注加密货币诈骗的法律动态",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+      "description": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
+      "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+      "source": "The Block",
+      "source_category": "media",
+      "published_at": "2026-12-27T18:59:19",
+      "data_type": "rss",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Grayscale"
+      ],
+      "importance_score": 6,
+      "ai_summary": "比特币和以太坊ETF在市场上有小幅回升。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及加密货币市场动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注市场动态以调整策略",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "title": "REALITY CHECK | Less Than 1% of Stablecoin Transfer Volume in 2026 Was Payments - BitKE",
+      "description": "REALITY CHECK | Less Than 1% of Stablecoin Transfer Volume in 2026 Was Payments&nbsp;&nbsp;BitKE",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOXZrSER5aWc1ekZvN1VIOXluZHVpa3V5c0NHZFA2bUZhQzhZdy1NMG9LMVU2Rl9SdWdzWkFnYUFleTFFckszb1prQUYxQnlpNWRyTUhER1JSdXNMVWU0WEdJQWxsa1FhMnZPenJnTW5jVERfdUlNSklvNlhIM3NQWFhqNVhfcDZaNEE?oc=5",
+      "source": "Google News (stablecoin payment)",
+      "source_category": "google_news",
+      "published_at": "2026-12-28T06:00:16",
+      "data_type": "rss",
+      "search_keyword": "stablecoin payment",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "稳定币支付占比极低，反映市场趋势。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到稳定币支付情况",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势"
+      ],
+      "industry_action": "关注稳定币支付市场的发展动态",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "title": "Carrefour Completes First International Payment In Stablecoins - ESM Magazine",
+      "description": "Carrefour Completes First International Payment In Stablecoins&nbsp;&nbsp;ESM Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXpnU1JwM1czV0dVOVltamdBTmNqSjFLTUhiSFBtNVRuVGJfT0t0RllNbFlkVHByLVBhX1hRamNEc0FfdnRjN2JXWHcwOExORjI4QWJENlVDd1VQblhPV25BUFhXR2oxbnhWZXJLNzFGemlrMEJmZVBhQ2RJeWc4RVUyWXFsT25jajVUT3dzU0w4UFRURDBLN0cwdS12Mmp2dlliRk0yNjU5S0drcExzcmJlb3ZSMFVrVUd4ZDZVQjg?oc=5",
+      "source": "Google News (stablecoin payment)",
+      "source_category": "google_news",
+      "published_at": "2026-12-28T08:07:51",
+      "data_type": "rss",
+      "search_keyword": "stablecoin payment",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [
+        "Carrefour"
+      ],
+      "importance_score": 8,
+      "ai_summary": "家乐福完成首次国际稳定币支付。",
+      "business_relevance": 0.9,
+      "relevance_reason": "提到稳定币支付",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "技术发展"
+      ],
+      "industry_action": "关注稳定币支付的市场动态",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "title": "Stablecoins, AI Payments Could Put Financial Institutions’ Deposits At Risk In 2027 - CU Today",
+      "description": "Stablecoins, AI Payments Could Put Financial Institutions’ Deposits At Risk In 2027&nbsp;&nbsp;CU Today",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeF9zLU9FWlVseDJHX1I4Y2dKNmhkSFVKZ3F0QTdKa29QbEhHTlRfTlhENE9HbXhJeDVkX2dHaEZ0b3o5M0RVSXY2M1hkMDVMMHRIYWxHWE5ZX3l1a1o0aTQzUDgxSkowcmh2LWxBOTlTRlFvMkxFRDZjQTJWWnVadkRuUnRDRU0wd1FDc3lXcHZ0dk5GeGJqWFg1NVg4empPTkFKbERUZ1VTWDNtNmpuWERBVmNNdGhTUWNKUTJuQmI?oc=5",
+      "source": "Google News (stablecoin payment)",
+      "source_category": "google_news",
+      "published_at": "2026-12-27T13:58:14",
+      "data_type": "rss",
+      "search_keyword": "stablecoin payment",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "稳定币和AI支付可能影响金融机构存款安全。",
+      "business_relevance": 0.8,
+      "relevance_reason": "提到稳定币与金融机构",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注稳定币对金融市场的潜在影响。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "title": "Kyobo Life validates stablecoin insurance payout controls - grafa.com",
+      "description": "Kyobo Life validates stablecoin insurance payout controls&nbsp;&nbsp;grafa.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcE9BaEozblBwNmFscHVDTjMtb1pwd0hEZGE5RXVQMFRWR2F6X2o5NEJ5aUQwRFp1dEd2VVdWWTNGU0duQW5ldFNUMnVFVENhOWlKNDdRM3VacVBrOXRMbEJRbEVEV2UxSkdPaDhjOTNXYURoRHZYdmJldVRJM0JMb1k0M0ZzREhUMnJsY1JkemY?oc=5",
+      "source": "Google News (stablecoin payment)",
+      "source_category": "google_news",
+      "published_at": "2026-12-28T08:31:45",
+      "data_type": "rss",
+      "search_keyword": "stablecoin payment",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Kyobo Life"
+      ],
+      "importance_score": 7,
+      "ai_summary": "Kyobo Life 验证稳定币保险支付控制措施。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及稳定币保险支付",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势",
+        "技术发展"
+      ],
+      "industry_action": "关注稳定币保险相关监管动态。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    }
+  ],
+  "company": [
+    {
+      "title": "Could Stablecoins Be Taking Demand Away From XRP, Stellar and Ethereum? - 24/7 Wall St.",
+      "description": "Could Stablecoins Be Taking Demand Away From XRP, Stellar and Ethereum?&nbsp;&nbsp;24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN2NITVgtV1lDbi01LUxqeGJ4RGxFemE2elItc3VrQmlFdVhJdzBkWjNLRGxpSjNBYTBRdEJJTE52NkdtbW5mamlxbkF5bUd0TmRSQ0RfdDZjNEZWeUVWY3lkVmxlVHVEajV5c2EwVWRCNk5ZbEtqakVodlJRMzdfRElhUDNMUzdMTUFNV2xpcHBvd3BnMGExTlhHdUxxN1UxVGthbVhaVndmTTBEb1R3VnpOTk83YVhYdzlVT0pjazQ3T3MwYXlJ?oc=5",
+      "source": "Google News (stablecoin payment)",
+      "source_category": "google_news",
+      "published_at": "2026-12-28T02:23:00",
+      "data_type": "rss",
+      "search_keyword": "stablecoin payment",
+      "business_category": "competitors",
+      "business_category_cn": "竞争对手",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [
+        "XRP",
+        "Stellar",
+        "Ethereum"
+      ],
+      "importance_score": 8,
+      "ai_summary": "稳定币可能影响XRP等竞争对手的需求。",
+      "business_relevance": 0.8,
+      "relevance_reason": "提到稳定币与竞争对手",
+      "threat_level": "high",
+      "impact_areas": [
+        "产品竞争",
+        "客户争夺",
+        "市场定价"
+      ],
+      "suggested_action": "加强稳定币相关产品的开发和推广。",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": ""
+    }
+  ],
+  "funding": []
+}
