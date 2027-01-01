@@ -1,0 +1,24 @@
+{
+  "week": "2027-01-01",
+  "period": {
+    "start": "2026-12-26",
+    "end": "2027-01-01",
+    "days": 7
+  },
+  "generated_at": "2027-01-01T21:33:10.117347",
+  "stats": {
+    "total_news": 234,
+    "total_tweets": 0,
+    "total_items": 234,
+    "by_category": {
+      "policy": 227,
+      "company": 6,
+      "funding": 1
+    }
+  },
+  "version": "v2",
+  "model": "gpt-4o-mini",
+  "mode": "single",
+  "total_tokens": 8289,
+  "estimated_cost": 0.00335205
+}
