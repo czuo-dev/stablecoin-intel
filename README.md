@@ -58,7 +58,8 @@ pip install -r requirements.txt
 
 ```env
 OPENAI_API_KEY=sk-xxx          # 必需 - AI 分析
-TWITTERAPI_IO_KEY=xxx          # 可选 - Twitter 数据
+BLIPBIRD_API_KEY=              # 可选，日报付费搜索及账号时间线
+# 旧 TWITTERAPI_IO_KEY 只用于已停服的原服务，新变量优先
 NEWSAPI_KEY=xxx                # 可选 - 新闻数据
 ```
 
@@ -149,3 +150,9 @@ python3 scripts/daily_job_v2.py
 ## 许可证
 
 MIT License
+
+### 日报的 X 数据源
+
+本地运行 `scripts/daily_job_v2.py` 时可单独配置 `BLIPBIRD_API_KEY`。在 GitHub Actions 中，还需在采集步骤显式传入同名 Secret，不能把新密钥填入旧变量。停用时移除新变量。两种密钥均未配置时跳过 X 采集。
+
+按[兼容接口费率](https://blipbird.com/docs/twitterapi-io)分别估算搜索和时间线费用。每次成功请求按整页计费，搜索最低 0.00030 美元，时间线最低 0.00020 美元，空页也计费。预算在每次请求前检查，按返回整页计数，先于去重和本地截取。最后一页可能使估算值超过阈值，多个任务不会共享计数。

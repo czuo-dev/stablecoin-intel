@@ -1,7 +1,7 @@
 # scripts/daily_job_v2.py
 """
 每日完整数据收集和AI分析流程 V2.2
-- 使用 TwitterAPI.io 替代官方 API（成本降低96%）
+- 使用兼容接口读取 X 搜索和时间线
 - 新增 RSS 订阅收集（媒体 + Google News）
 - 新分类体系：竞争对手 / 客户进展 / 行业进展
 - 支持新配置结构 V1.1：competitors.tier_0/tier_1, customers.layer_a
@@ -42,7 +42,7 @@ load_dotenv()
 
 # 配置
 OPENAI_API_KEY = os.getenv('OPENAI_API_KEY')
-TWITTERAPI_IO_KEY = os.getenv('TWITTERAPI_IO_KEY')
+X_READS_ENABLED = bool(os.getenv('BLIPBIRD_API_KEY', '').strip() or os.getenv('TWITTERAPI_IO_KEY'))
 
 
 def load_keywords_config():
@@ -272,14 +272,14 @@ def daily_pipeline_v2(date_str=None):
         raw_news = []
 
     # ===== STEP 2: 收集 Twitter 数据（使用 TwitterAPI.io）=====
-    print("📡 STEP 2: 收集 Twitter 数据 (TwitterAPI.io)")
+    print("📡 STEP 2: 收集 Twitter 数据")
     print("-" * 70)
 
     raw_tweets = []
 
-    if TWITTER_AVAILABLE and TWITTERAPI_IO_KEY:
+    if TWITTER_AVAILABLE and X_READS_ENABLED:
         try:
-            twitter_collector = TwitterAPIioCollector(api_key=TWITTERAPI_IO_KEY)
+            twitter_collector = TwitterAPIioCollector()
 
             # 从配置获取关键词和账号（使用新的提取函数）
             keywords = extract_search_keywords(config)
@@ -310,9 +310,8 @@ def daily_pipeline_v2(date_str=None):
             print(f"⚠️  Twitter 收集失败: {e}")
             print(f"   ⏭️  继续使用 NewsAPI 数据\n")
     else:
-        if not TWITTERAPI_IO_KEY:
-            print("⚠️  未配置 TWITTERAPI_IO_KEY，跳过 Twitter 收集")
-            print("   💡 获取 API Key: https://twitterapi.io/\n")
+        if not X_READS_ENABLED:
+            print("⚠️  未配置 X 读取密钥，跳过 Twitter 收集")
         elif not TWITTER_AVAILABLE:
             print("⚠️  TwitterAPI.io 模块未安装\n")
 
